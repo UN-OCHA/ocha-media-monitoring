@@ -1,0 +1,440 @@
+{
+  "date": "2026-11-29",
+  "printed_time": "6:17 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An exponentially spreading Ebola epidemic in the Democratic Republic of the Congo has caused over 2,500 deaths, with half of all fatalities occurring within the last 20 days amidst ongoing conflict.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "A series of military airstrikes targeting a school, a wedding venue, and a market across Myanmar killed dozens of civilians, including at least five children.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 3,
+      "text": "An armed gang attack in Kenscoff on the outskirts of Port-au-Prince killed at least 47 people, including five children, and resulted in the kidnapping of more than 50 others.",
+      "region": "Americas"
+    },
+    {
+      "rank": 4,
+      "text": "An explosion near a school in Kunar Province, Afghanistan, killed at least 10 students and injured 110 others in a major mass-casualty event.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "A ongoing cholera epidemic across 20 provinces in Yemen has killed at least 859 people and caused over 116,700 suspected cases as armed conflict hampers health infrastructure.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "A rapidly accelerating Ebola epidemic in the Democratic Republic of the Congo has claimed over 2,500 lives, with half of the deaths reported in the last 20 days amid ongoing conflict and critical response funding shortages.",
+    "label": "AFRICA — Rapidly Escalating Ebola Outbreak in DRC"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "OPT/Gaza — Israeli Airstrike Kills Two MSF Personnel Outside Gaza City Clinic",
+        "score": 8.0,
+        "body": "Médecins Sans Frontières and the World Health Organization denounced an Israeli airstrike that struck near an MSF clinic in Gaza City late Friday, killing two security guards. MSF reported that the clinic was clearly marked with logos and that its geographic coordinates had been communicated to Israeli forces. The attack brings the total number of MSF staff members killed during the conflict in Gaza to 17. The Israeli military claimed the security guards were members of Hamas.",
+        "verified_figures": [
+          "2 staff members killed",
+          "17 total MSF staff killed in Gaza conflict"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Cholera Outbreak Kills Over 800 Amid Decimated Health Infrastructure",
+        "score": 8.5,
+        "body": "A cholera epidemic in Yemen has killed at least 859 people and caused more than 116,700 suspected cases across 20 provinces since late April, according to the World Health Organization. The UN agency warned that two years of armed conflict have devastated the national health sector, severely limiting capacity to manage the outbreak. Yemen has remained in a state of civil war since 2014, when Houthi rebels seized control of major territory, including Sanaa.",
+        "verified_figures": [
+          "At least 859 deaths",
+          "Over 116,700 suspected cholera cases across 20 provinces"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/cholera-epidemic-kills-859-in-yemen-who-2713553"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — NRC Warns of Severe Hunger and Access Restrictions in Houthi-Controlled North",
+        "score": 7.5,
+        "body": "The Norwegian Refugee Council warned of deteriorating humanitarian conditions in northern Houthi-controlled areas of Yemen, where millions face hunger amid falling aid funding and severe operational restrictions on humanitarian workers. NRC Secretary-General Jan Egeland highlighted a widening gap between government-held southern regions and the north, where few relief agencies remain operational. Additionally, FAO and WFP designated Yemen among 16 global critical hunger zones where acute food insecurity is projected to deteriorate significantly between December 2026 and May 2027.",
+        "verified_figures": [
+          "Millions of residents facing acute hunger"
+        ],
+        "sources": [
+          {
+            "name": "la Repubblica",
+            "url": "https://www.repubblica.it/en/global-development/food-and-environment/2026/11/28/news/food_crisis_the_16_critical_hunger_zones_in_sudan_south_sudan_somalia_nigeria_and_yemen-425756694/"
+          }
+        ]
+      },
+      {
+        "headline": "Kuwait/Yemen — Drone Strike Kills Defense Workers in Kuwait; Airstrikes Cause Casualties in Yemen",
+        "score": 5.0,
+        "body": "A drone attack on a military site in Kuwait killed two Italian employees of a European defense firm on Thursday. Iran denied involvement, characterizing the incident as a false-flag operation intended to pull European states deeper into regional military tensions involving the United States and Israel. Separately, strikes reported by Houthi authorities in Sanaa wounded at least 15 people and started a fire at a Red Sea port power plant.",
+        "verified_figures": [
+          "2 defense company staff killed in Kuwait",
+          "At least 15 people wounded in Sanaa"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Gang attack in Kenscoff leaves dozens dead and kidnapped",
+        "score": 9.0,
+        "body": "Armed men launched an attack in Kenscoff, on the outskirts of Port-au-Prince, killing at least 47 people and kidnapping more than 50 others, according to United Nations officials. The deceased include at least five children in what is considered one of the largest mass kidnappings in Haiti in recent years. A gang leader threatened on social media to execute hostages if national police harm any of his members during rescue operations. The UN Secretary-General condemned the assault as violence by armed groups continues to devastate civilian communities in the capital region.",
+        "verified_figures": [
+          "at least 47 people killed",
+          "at least 5 children killed",
+          "more than 50 people kidnapped"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "Peru & Ecuador — Severe El Niño downpours trigger flooding and fatalities",
+        "score": 7.0,
+        "body": "Relentless storms driven by an exceptionally strong El Niño climate phenomenon have caused widespread flooding along coastal Ecuador and northern Peru. Heavy rains have killed at least 34 people in Ecuador since August, with overflowing rivers prompting water rescues, evacuations, and road closures. In Piura, northern Peru, 12 hours of downpours submerged city streets in waist-high water, impacting approximately 2,000 families according to civil defense officials. Weather forecasters warn that heavy precipitation will continue across the region, sustaining flood risks.",
+        "verified_figures": [
+          "at least 34 people killed in Ecuador since August",
+          "approximately 2,000 families impacted in Piura, Peru"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Mexico — Heavy storm causes flooding and transport disruption in Mexico City",
+        "score": 2.0,
+        "body": "A severe storm brought heavy rainfall, sleet, and strong winds to Mexico City, flooding major roads and knocking down trees across the capital. Municipal authorities activated a high-level Red Alert for overnight rain and falling temperatures, particularly affecting southern highland areas. Major transport routes experienced extreme traffic congestion, though no casualties or major structural damages were immediately reported by local emergency services.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Demokratis.co.id",
+            "url": "https://demokratis.co.id/en/mexico-city-winter-storm-flooding"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Rapidly Escalating Ebola Epidemic",
+        "score": 9.0,
+        "body": "The Ebola epidemic in the Democratic Republic of the Congo, caused by the Bundibugyo virus strain, is expanding exponentially across an area larger than France. UN officials reported over 2,500 deaths among more than 5,000 confirmed cases, with half of all fatalities occurring within the last 20 days alone. Local mortality analyses indicate the true death toll may be significantly higher due to widespread unregistered burials in areas such as Mongbwalu. Ongoing armed conflict and critical funding shortages continue to hamper containment efforts. International health panels are calling for accelerated clinical trials of candidate vaccines and therapeutics to control the outbreak.",
+        "verified_figures": [
+          "over 2,500 deaths",
+          "over 5,000 infections",
+          "half of the 2,500 deaths reported in the last 20 days"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian Drone Attacks Cause Civilian Casualties Across Country",
+        "score": 7.0,
+        "body": "Russian forces launched extensive air attacks involving a near-record number of drones, resulting in at least 10 reported civilian deaths across Ukraine. The widespread strikes hit multiple regions, highlighting persistent protection concerns and severe risks to human life. Ukrainian air defense systems engaged incoming aerial threats as Moscow intensified its campaign of long-range bombardments against populated areas.",
+        "verified_figures": [
+          "at least 10 reported killed"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Restrictions Placed on Reporting Infrastructure Strikes",
+        "score": 5.0,
+        "body": "Ukrainian authorities announced restrictions barring media outlets from reporting specific details on the operational impacts of Russian strikes against critical infrastructure. The policy aims to complicate Russian assessment of strike accuracy as Moscow steps up attacks on key energy installations ahead of winter. The move reflects heightened concerns over winter energy supply and essential service security for civilian populations.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+          }
+        ]
+      },
+      {
+        "headline": "Russia — Magnitude 6.7 Earthquake Strikes Off Kamchatka Coast",
+        "score": 2.0,
+        "body": "A magnitude 6.7 earthquake struck off the eastern coast of Russia's Kamchatka Peninsula. No immediate reports of casualties, structural damage, or severe operational disruption were made available in initial reporting following the seismic activity. Monitoring agencies continue to observe the region for potential secondary impacts or aftershocks affecting nearby coastal areas.",
+        "verified_figures": [
+          "magnitude 6.7 earthquake"
+        ],
+        "sources": [
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.com/world/magnitude-67-earthquake-strikes-near-east-coast-of-russias-kamchatka-3014409"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan — Blast near Kunar school kills 10 students, injures 110",
+        "score": 9.0,
+        "body": "An explosion near a school in eastern Afghanistan's Kunar Province killed at least 10 students and injured 110 others. Details regarding the cause of the blast or responsible parties were not immediately reported. The mass-casualty event underscores severe ongoing protection concerns for children and educational infrastructure in the country.",
+        "verified_figures": [
+          "at least 10 students killed",
+          "110 injured"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/explosion-reported-school-afghanistan-official-says-2026-11-28/"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Widespread airstrikes hit school, wedding venue, and market, killing dozens",
+        "score": 9.0,
+        "body": "A series of military airstrikes across Myanmar has caused heavy civilian casualties. In Magway Region's Sinbaungwe Township, a military air attack on a school and monastery complex during a religious gathering killed at least 30 people, including an infant and schoolchildren. In Moe Bye along the Shan-Karenni border, an airstrike hit a venue where displaced people were preparing for a wedding, killing between six and 21 people, including five children. A separate strike in Rakhine State reportedly killed nine people.",
+        "verified_figures": [
+          "at least 30 killed in Magway school airstrike",
+          "between 6 and 21 killed in Moe Bye wedding venue airstrike",
+          "5 children killed in Moe Bye airstrike",
+          "9 killed in Rakhine State airstrike"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/three-myanmar-airstrikes-3-days-leave-scores-dead"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Global — WHO Reports Historic Low in Measles Mortality Despite Vaccination Gaps",
+        "score": 5.0,
+        "body": "The World Health Organization reported that global measles deaths dropped to a historic low in 2025, with an estimated 72,000 deaths and 9.8 million cases worldwide. This represents a 91 percent reduction in fatalities and a 74 percent decline in total cases compared to 2000, when an estimated 769,000 deaths and 37.8 million cases were recorded. However, health officials warned that progress remains fragile as millions of children continue to miss routine immunization, allowing localized outbreaks to persist across dozens of countries.",
+        "verified_figures": [
+          "9.8 million estimated cases in 2025",
+          "72,000 estimated deaths in 2025",
+          "74% decline in cases since 2000",
+          "91% decline in deaths since 2000"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/world-health-organization-sounds-alarm-as-measles-fight-stalls"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Kogi State Confirms Cholera Outbreak in Lokoja",
+        "score": 4.0,
+        "body": "Health authorities in Kogi State, Nigeria, confirmed a cholera outbreak in the Shaayagi community of Lokoja after laboratory tests detected Vibrio cholerae in 11 members of a single family. The patients developed symptoms of diarrhea and vomiting on November 21 and were treated and discharged from a local health facility. State officials deployed a rapid response team on November 25 to investigate the source and implement containment measures.",
+        "verified_figures": [
+          "11 confirmed cholera cases"
+        ],
+        "sources": [
+          {
+            "name": "Kogi State Government",
+            "url": "https://kogistate.gov.ng/kogi-confirms-cholera-outbreak-treats-11-in-lokoja-distributes-7200-tablets/"
+          }
+        ]
+      },
+      {
+        "headline": "United States — Magnitude 5.0 Earthquake Strikes Off Los Angeles Coast",
+        "score": 2.0,
+        "body": "A preliminary 5.0 magnitude earthquake struck off the coast of Manhattan Beach, California, on Saturday morning, triggering dozens of aftershocks across the Los Angeles metropolitan area. Shaking dislodged ceiling tiles and shattered glass at Los Angeles International Airport, but emergency response agencies and fire departments reported no major structural damage, severe injuries, or tsunami risk following local surveys.",
+        "verified_figures": [
+          "5.0 magnitude earthquake"
+        ],
+        "sources": [
+          {
+            "name": "CNN",
+            "url": "https://www.cnn.com/2026/11/28/us/earthquake-california"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Haiti (Port-au-Prince region)",
+      "score": 8.5,
+      "trigger": "National police operations targeting armed gangs following public execution threats against over 50 kidnapped hostages.",
+      "potential_impact": "Mass hostage executions, heightened urban combat, and further civilian displacement across the capital region.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+        }
+      ]
+    },
+    {
+      "location": "Ukraine (Nationwide)",
+      "score": 7.5,
+      "trigger": "Intensified Russian aerial bombardments targeting critical energy infrastructure ahead of winter.",
+      "potential_impact": "Widespread failure of essential winter heating, water, and power services for urban civilian populations.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2"
+        },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes"
+        }
+      ]
+    },
+    {
+      "location": "Ecuador and Peru (Coastal and Northern Regions)",
+      "score": 7.0,
+      "trigger": "Continued extreme rainfall driven by the ongoing El Niño weather phenomenon over the coming days.",
+      "potential_impact": "Widespread flooding and river overflows causing additional evacuations, displacement, and severe damage to residential areas.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Al Jazeera",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 3
+      },
+      {
+        "name": "France 24 English",
+        "count": 3
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "DW.com",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Arab News",
+        "count": 1
+      },
+      {
+        "name": "CNN",
+        "count": 1
+      },
+      {
+        "name": "Demokratis.co.id",
+        "count": 1
+      },
+      {
+        "name": "Kogi State Government",
+        "count": 1
+      },
+      {
+        "name": "Yeni Safak English",
+        "count": 1
+      },
+      {
+        "name": "la Repubblica",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "2 item(s) had no extractable figures in available reporting.",
+      "Corroboration check added 1 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 1/1 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1010,
+      "sources_cited": 15
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
