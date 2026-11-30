@@ -1,0 +1,354 @@
+{
+  "date": "2026-11-30",
+  "printed_time": "6:26 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An unprecedented Ebola epidemic originating in the Democratic Republic of the Congo has killed over 6,000 people and expanded into Uganda, Kenya, and Nigeria, with active conflict obstructing emergency health responses.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "A series of Myanmar military airstrikes on wedding venues, markets, and displacement sites killed between 50 and over 70 people and wounded dozens more across Shan, Rakhine, and Magway regions.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 3,
+      "text": "Armed gang members launched a massive attack on Kenscoff near Port-au-Prince, killing at least 47 people and kidnapping over 50 others.",
+      "region": "Americas"
+    },
+    {
+      "rank": 4,
+      "text": "Airstrikes on an informal gold mining site along the Sudan-Egypt border killed at least 72 workers, highlighting extreme protection risks in remote border areas.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "A severe shortage of international funding combined with operational restrictions has left over 20 million people in northern Yemen without basic survival assistance.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "An unprecedented Ebola outbreak originating in the Democratic Republic of the Congo has killed more than 6,000 people and expanded to four African nations, with active armed conflict severely impeding tracking and containment operations.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Sudan/Egypt — Air Strikes on Border Gold Mine Kill 72 Workers",
+        "score": 9.0,
+        "body": "Air strikes targeted an informal gold mining site at Jabal al-Uqaydat on the Sudan-Egypt border, killing at least 72 workers, according to the Emergency Lawyers rights organization. The group attributed the attack to the Egyptian air force, though Egyptian authorities issued no official comment. A similar strike on the same mining area in June killed 23 workers during operations against illegal mining. The attack highlights severe protection risks for informal workers operating in remote border areas affected by regional tensions.",
+        "verified_figures": [
+          "at least 72 workers killed",
+          "23 workers killed in June strike"
+        ],
+        "sources": [
+          {
+            "name": "Genocide Watch",
+            "url": "https://www.genocidewatch.com/single-post/miners-killed-in-air-strikes-on-egypt-sudan-border"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Deepening Hunger Crisis Affects Over 20 Million Amid Aid Shortfalls",
+        "score": 8.0,
+        "body": "Humanitarian leadership warned of a rapidly deteriorating hunger crisis in Yemen driven by falling international aid funding and operational restrictions imposed by Houthi authorities. According to the Norwegian Refugee Council, more than 20 million people in northern Yemen currently lack sufficient assistance to meet basic daily survival requirements. UN agencies simultaneously warned that thousands of internally displaced families across the country face acute shortages of food, shelter, and essential supplies as aid cuts deepen operational challenges.",
+        "verified_figures": [
+          "more than 20 million people in northern Yemen lack sufficient assistance"
+        ],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/special-reports/14676"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen/Saudi Arabia — Cross-Border Airstrikes Target Fuel Port and Regional Infrastructure",
+        "score": 7.0,
+        "body": "Escalating hostilities between Houthi forces and the Saudi-led coalition led to mutual airstrikes across the region. Houthi media reported coalition attacks on the Ras Isa port in Hodeidah Governorate, a critical entry point for fuel supplies into northern Yemen, following coalition warnings for civilians to evacuate the area. Houthi forces launched retaliatory strikes against the Saudi port city of Jeddah, as well as gas and military targets across Saudi Arabia. The coalition stated its operation targeted facilities supporting Houthi military actions.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force"
+          }
+        ]
+      },
+      {
+        "headline": "Syria — Displaced Families Face Prolonged Hardship in Border Camps",
+        "score": 5.0,
+        "body": "Internally displaced Syrian families living in makeshift shelters at the al-Karama camp near the Turkish border face prolonged displacement due to extensive war damage to their home villages and a lack of financial resources to rebuild. The ongoing reduction in international humanitarian assistance has further reduced access to essential goods and services, exacerbating vulnerability for families unable to leave the camp setting.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://www.union-bulletin.com/news/world/photos-show-daily-life-in-a-syrian-displacement-camp-as-families-struggle-to-return-home/article_b95fadd0-0539-5b3c-a052-86cec1d2a543.html"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Mass attack and kidnappings in Kenscoff",
+        "score": 9.0,
+        "body": "Armed men attacked Kenscoff on the outskirts of Port-au-Prince, killing at least 47 people, including five children, and kidnapping more than 50 others. The United Nations confirmed the attack, which represents one of the largest mass kidnappings in Haiti in recent years. A gang leader released a video threatening to murder all hostages if Haitian National Police kill any gang members during rescue attempts. Local residents reported family members among those abducted.",
+        "verified_figures": [
+          "at least 47 people killed",
+          "at least 5 children killed",
+          "more than 50 people kidnapped"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Escalating anti-gang operations by Salvadoran forces",
+        "score": 6.5,
+        "body": "Salvadoran military forces have deployed to Haiti, conducting security operations independently of the UN-approved Gang Suppression Force. Salvadoran President Nayib Bukele demanded Haitian gangs disarm and return missing technicians, threatening severe action if they refuse. Security campaigns involving targeted drone strikes and specialized raids have eliminated key gang leaders in Port-au-Prince. However, concerns remain that removing gang leadership will fail to halt violence, as gangs continue recruiting vulnerable children into their ranks to sustain operations.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVh5OFhucDNMV2lyNjlrVzBIWGs3OGpiNTVQdTZ3TllOWTVQZjBXT293a2RoTlhzaU9DdFdBVDFLdlVsUjVqVUY4b3dQRDBRekVRemFhWFY4WU1UM3hna0VYamQwQzlXTFhQXzZIWWZ5Y2RaQjN5WGVSTzhhWklaQlZmU1F1X3c1empxazBDNnpyWWFPQUZldlJ2OFFBZjlaLUlWYmtqWDRkMjJvRjNYNU5kUHc3TmFX?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Surpasses 6,000 Deaths Across Region",
+        "score": 9.0,
+        "body": "Official figures indicate the Ebola outbreak in the Democratic Republic of the Congo has killed 6,025 people out of 12,254 recorded cases, making it the country's deadliest epidemic on record. Caused by the Bundibugyo virus variant, for which no approved vaccine or treatment exists, the disease has affected 68 health zones, with 94.5 percent of confirmed infections concentrated in conflict-affected Ituri and North Kivu provinces. Confirmed cases have also reached Uganda, Kenya, and Nigeria, making it the most geographically widespread Ebola outbreak in Africa's history. Ongoing armed conflict severely hampers patient tracking and emergency health operations.",
+        "verified_figures": [
+          "6,025 deaths",
+          "12,254 recorded cases",
+          "94.5% of confirmed infections in Ituri and North Kivu",
+          "48.9% fatality rate across 68 health zones"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+          }
+        ]
+      },
+      {
+        "headline": "Somalia — Secret US-UAE Drone Strikes Reportedly Cause Civilian Casualties",
+        "score": 5.5,
+        "body": "An investigation by The Guardian reveals that covert drone strikes conducted jointly by the United States and the United Arab Emirates in northern Somalia have killed civilians. Operating from a shared airbase, the undeclared air campaign targets Islamic State militants without public disclosure or acknowledgment from either government. The undocumented strikes highlight growing protection risks for civilians in regions subject to undisclosed foreign military intervention.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Disappearances and Detentions Worsen Humanitarian Protection Crisis",
+        "score": 5.0,
+        "body": "Ongoing conflict in Sudan continues to drive widespread disappearances, arbitrary detentions, and family separations, particularly in Khartoum. Civilians report relatives vanishing without warning during daily routines as armed fighting disrupts communities. The disappearances compound severe humanitarian distress caused by conflict-driven displacement, while active fighting and broken infrastructure impede efforts to locate missing persons or deliver protection support.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine/Russia — Escalating Cross-Border Attacks Cause Civilian Casualties, Damage Healthcare and Grain Facilities",
+        "score": 6.5,
+        "body": "Attacks across Ukraine and Russia killed at least six people as Moscow claimed to have intercepted over 1,000 Ukrainian drones amid escalating hostilities. In central Ukraine, Russian forces struck the city of Vinnytsia, damaging hospital departments and four vehicles, which required emergency responders to relocate patients and medical personnel. The strike injured two women, while an earlier attack in the surrounding Vinnytsia region killed two people and injured another. In the Odesa region, a Russian strike hit a grain storage facility, destroying stored crops and damaging agricultural infrastructure, heightening concerns over food security.",
+        "verified_figures": [
+          "at least 6 killed in Ukraine and Russia",
+          "over 1,000 drones claimed downed by Moscow",
+          "2 women injured in Vinnytsia hospital strike",
+          "2 killed and 1 injured in broader Vinnytsia region",
+          "4 vehicles damaged at Vinnytsia hospital"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-drones-attack-7402f1781700ef73454a2042c18c89ea"
+          }
+        ]
+      },
+      {
+        "headline": "Libya/Ukraine — Ukrainian Naval Drones Capsize Russian Warship in Benghazi Port",
+        "score": 5.0,
+        "body": "Ukrainian naval forces launched a long-range drone attack against the Russian corvette Merkury docked at the port of Benghazi in eastern Libya, capsizing the warship and disabling a Russian cargo vessel. Two Libyan naval officers died from wounds sustained during the operation, which reportedly involved seven naval drones launched from a mother ship. Benghazi is controlled by eastern-based authorities affiliated with the Libyan National Army, outside the control of the UN-recognized Government of National Unity. Moscow accused Kyiv of expanding conflict into the Mediterranean, noting a Russian military cargo convoy reversed course near the Strait of Sicily following the incident.",
+        "verified_figures": [
+          "2 Libyan naval officers killed",
+          "7 naval drones used in operation"
+        ],
+        "sources": [
+          {
+            "name": "Just Security",
+            "url": "https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Myanmar — Military airstrikes hit wedding and market, killing dozens",
+        "score": 9.0,
+        "body": "Myanmar’s military carried out a series of airstrikes over several days targeting Shan State, Rakhine State, Magway Region, and Moe Bye township. Local rescue officials, opposition groups, and witnesses reported that the strikes hit a wedding venue, a market, schools, and displacement areas. Opposition sources and observers report between 50 and over 70 people were killed, including at least five children, and more than 70 others were wounded. In Moe Bye, an airstrike on a wedding killed up to 21 people. Strikes in Rakhine State killed at least 29 people, including 10 market shoppers. The military stated it targets only legitimate military objectives and accused resistance forces of terrorism.",
+        "verified_figures": [
+          "50 to over 70 people killed",
+          "Over 70 people wounded",
+          "At least 5 children killed",
+          "21 killed at Moe Bye wedding venue",
+          "29 killed in Rakhine State, including 10 at a market"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/de/node/3855260"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Nigeria — Lagos State issues Ebola preparedness directive to private hospitals",
+        "score": 3.0,
+        "body": "The Lagos State Government has instructed private health facilities to strengthen preparedness for potential disease outbreaks, particularly Ebola. Health officials directed facility owners to comply strictly with infection prevention standards, maintain proper waste management systems, and ensure the availability and use of personal protective equipment. Private healthcare operators were also urged to promptly report any suspected infections or unsafe medical practices to regulatory authorities to protect patient safety.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Punch Newspapers",
+            "url": "https://punchng.com/ebola-lagos-tasks-private-hospitals-on-outbreak-preparedness/"
+          }
+        ]
+      },
+      {
+        "headline": "United States — Magnitude 5.0 earthquake and aftershocks rattle Southern California",
+        "score": 2.0,
+        "body": "A magnitude 5.0 earthquake struck off the coast of Southern California near Manhattan Beach, followed by nearly 100 aftershocks, including a 4.5–4.6 magnitude shock and a subsequent 3.6 quake near Hermosa Beach. The seismic activity caused light damage and temporary operational disruptions, including shattered glass and fallen ceiling tiles at Los Angeles International Airport, precautionary runway inspections, and a burst pipe that flooded part of Universal Studios Hollywood. No major building damage or major injuries were reported.",
+        "verified_figures": [
+          "at least 90 aftershocks",
+          "no major injuries reported"
+        ],
+        "sources": [
+          {
+            "name": "AOL.com",
+            "url": "https://www.aol.com/articles/breaking-los-angeles-rattled-earthquake-014215000.html"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Haiti (Port-au-Prince / Kenscoff)",
+      "score": 8.5,
+      "trigger": "Haitian police or security forces launching armed rescue operations against gang members holding more than 50 abducted civilians.",
+      "potential_impact": "Gang leaders may execute all hostages as threatened, precipitating mass civilian deaths and further armed violence across the capital.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+        }
+      ]
+    },
+    {
+      "location": "Yemen (Hodeidah / Red Sea Coast)",
+      "score": 7.5,
+      "trigger": "Sustained airstrikes on the fuel port of Ras Isa or retaliatory Houthi attacks on Saudi energy facilities.",
+      "potential_impact": "Destruction of critical fuel entry points could halt commercial and humanitarian imports, severely aggravating the ongoing acute food crisis for millions in northern Yemen.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "AFP",
+      "Associated Press",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "Al Jazeera",
+        "count": 3
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "DW.com",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "AOL.com",
+        "count": 1
+      },
+      {
+        "name": "Genocide Watch",
+        "count": 1
+      },
+      {
+        "name": "Just Security",
+        "count": 1
+      },
+      {
+        "name": "Punch Newspapers",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "The Washington Post",
+        "count": 1
+      },
+      {
+        "name": "Yemen Online",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "6 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 3/3 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 993,
+      "sources_cited": 12
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
