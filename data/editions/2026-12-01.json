@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-01",
+  "printed_time": "6:27 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The Bundibugyo Ebola virus outbreak in the Democratic Republic of the Congo has claimed over 6,000 lives while ongoing armed conflict hampers healthcare delivery.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 2,
+      "text": "Recent Israeli military strikes across Gaza killed at least 82 Palestinians, including dozens targeted while gathering to access humanitarian assistance.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Myanmar military airstrikes killed more than 70 civilians across Shan and Rakhine states, targeting a school during a wedding and a public market.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 4,
+      "text": "Deepening gang violence and severe funding shortfalls in Haiti have left an estimated 781,000 children displaced.",
+      "region": "Americas"
+    },
+    {
+      "rank": 5,
+      "text": "Escalating combat between government forces and Houthi rebels in Yemen has displaced over 370,000 people as 5.4 million face severe hunger.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "The deadliest Ebola outbreak on record in the Democratic Republic of the Congo has surpassed 6,000 deaths as ongoing conflict severely restricts healthcare delivery and case tracking.",
+    "label": "DEMOCRATIC REPUBLIC OF THE CONGO — Health Crisis"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza/OPT — Israeli strikes kill at least 82 Palestinians, including aid seekers",
+        "score": 9.0,
+        "body": "Recent Israeli military operations across Gaza have killed at least 82 Palestinians and injured at least 34 others, according to local hospital reports. Strikes targeted homes and gatherings in central, southern, and Gaza City areas. Dozens of victims were killed while attempting to access humanitarian aid, including 23 people in central Gaza, 11 in southern Gaza, and 23 in Gaza City. The attacks underscore severe protection risks for civilians seeking basic relief amidst ongoing hostilities.",
+        "verified_figures": [
+          "at least 82 Palestinians killed",
+          "at least 34 Palestinians wounded",
+          "23 aid seekers killed in central Gaza",
+          "11 aid seekers killed in southern Gaza",
+          "23 killed in Gaza City"
+        ],
+        "sources": [
+          {
+            "name": "Bol News",
+            "url": "https://bolnews.com/world/dozens-of-aid-seekers-among-82-palestinians-killed-in-israeli-attacks-on-gaza"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Escalating conflict displaces over 370,000 amidst rising hunger",
+        "score": 8.0,
+        "body": "Escalating conflict between Yemeni government forces and Houthi rebels since early September has displaced over 370,000 people, nearly 40 percent of whom are women and children. The fighting has pushed displaced populations toward southern areas, with Taiz, Lahj, and Aden hosting the largest numbers. In government-controlled areas, around 5.4 million people—more than half the population—are facing severe food insecurity. In response, the UN World Food Programme is scaling up emergency food and nutrition assistance while calling for the protection of humanitarian infrastructure and sustained access.",
+        "verified_figures": [
+          "over 370,000 people displaced",
+          "nearly 40 percent of displaced are women and children",
+          "around 5.4 million people facing severe hunger in government-controlled areas"
+        ],
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/11/1168898"
+          }
+        ]
+      },
+      {
+        "headline": "Kuwait — UN Secretary-General condemns drone attack killing foreign nationals",
+        "score": 3.0,
+        "body": "UN Secretary-General António Guterres condemned a drone attack in Kuwait that killed two Italian nationals and injured a Kuwaiti and a Pakistani national. Expressing condolences to the victims' families, Guterres voiced grave concern regarding continued regional military escalation. He called on all involved parties to exercise restraint and refrain from actions that could further destabilize regional peace and security.",
+        "verified_figures": [
+          "2 Italian nationals killed",
+          "1 Kuwaiti national injured",
+          "1 Pakistani national injured"
+        ],
+        "sources": [
+          {
+            "name": "The European Sting",
+            "url": "https://europeansting.com/2026/11/30/world-news-in-brief-un-chief-condemns-kuwait-drone-attacks-hunger-hotspots-kordofan-displacement-albanese-denied-costa-rica-entry/"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Mexico — 6.8-Magnitude Earthquake Hits Southern Region Triggering Aftershocks",
+        "score": 7.0,
+        "body": "A 6.8-magnitude earthquake struck southern Mexico near Arriaga in Chiapas state at 7:36 am local time, triggering multiple aftershocks across the region. According to the National Seismological Service, at least 12 aftershocks were recorded, with the strongest measuring 4.0 magnitude. Tremors were felt across the state and wider region. Preliminary assessments indicate no major damage or casualties reported immediately following the quake.",
+        "verified_figures": [
+          "6.8-magnitude earthquake",
+          "at least 12 aftershocks",
+          "strongest aftershock measured 4.0 in magnitude"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mexico-earthquake-quake-southern-c15263eb16ace908046101ae5d461cb0"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Over 780,000 Children Displaced Amid Escalating Gang Violence",
+        "score": 8.5,
+        "body": "An estimated 781,000 children are currently displaced in Haiti as the country faces deepening security, malnutrition, and access crises, according to a UNICEF report covering July to September 2026. Insufficient funding threatens the delivery of essential humanitarian assistance. Security conditions remain precarious as gang violence continues. El Salvador President Nayib Bukele demanded Haitian gangs surrender and release four Salvadoran technicians abducted on October 18 while serving with a UN-backed mission, warning El Salvador would withdraw its nearly 2,500 personnel if gangs refuse.",
+        "verified_figures": [
+          "781,000 children displaced",
+          "4 Salvadoran technicians kidnapped",
+          "nearly 2,500 Salvadoran military personnel deployed"
+        ],
+        "sources": [
+          {
+            "name": "Caribbean National Weekly",
+            "url": "https://www.caribbeannationalweekly.com/posts/more-than-780000-children-displaced-in-haiti-as-humanitarian-crisis-deepens"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Border Restrictions Extended for DRC, Uganda, and South Sudan Over Ebola Outbreak",
+        "score": 3.0,
+        "body": "Canada has extended its temporary border and travel restrictions linked to the Ebola outbreak in the Democratic Republic of Congo for an additional 90 days, maintaining measures through February 25, 2027. The policy applies to residents of or visitors to the DRC, Uganda, and South Sudan, as well as transit passengers. Under the policy, foreign nationals residing in or visiting these three countries are barred from entering Canada. Other foreign nationals who visited the DRC within the prior 21 days are also prohibited from entry.",
+        "verified_figures": [
+          "90-day extension",
+          "restrictions through February 25, 2027",
+          "21-day window for DRC visits"
+        ],
+        "sources": [
+          {
+            "name": "Open Jaw",
+            "url": "https://openjaw.com/newsroom/travel-alerts/2026/11/30/canada-extends-ebola-travel-restrictions-until-february-2027/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak Surpasses 6,000 Deaths Amid Vaccine Trial Launch",
+        "score": 9.0,
+        "body": "Official data indicates that the 17th Ebola outbreak in the Democratic Republic of the Congo has killed 6,025 people out of 12,254 recorded cases since being declared six months ago. The epidemic, caused by the Bundibugyo species, is the country's deadliest on record. Tracking and healthcare delivery remain hampered by ongoing conflict and attacks on health workers in affected areas. In response, a clinical trial for the ChAdOx1 BDBV candidate vaccine began in Ituri province. Beyond the DRC, cases linked to the outbreak have been confirmed in Kenya (9 cases, 2 deaths), Uganda (20 confirmed cases, 2 deaths), Nigeria (1 case), and France (1 case).",
+        "verified_figures": [
+          "12,254 recorded cases in DRC",
+          "6,025 deaths in DRC",
+          "3,387 recoveries in DRC",
+          "9 cases and 2 deaths in Kenya",
+          "20 confirmed cases and 2 confirmed deaths in Uganda",
+          "1 confirmed case in Nigeria",
+          "1 confirmed case in France"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/ebola-congo-beni-attack-deaths-disease-outbreak-65c53256ebeb80fa1156072517622a4a"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine/Libya — Ukrainian Maritime Strikes Extend into Mediterranean and Baltic Seas",
+        "score": 5.5,
+        "body": "Ukrainian attacks targeting Russian naval vessels in the Baltic and Mediterranean Seas have raised concerns among European nations regarding the geographic expansion of the conflict. Recent long-range operations included an attack on the Russian corvette Merkury while docked in the civilian section of Benghazi port in eastern Libya, adjacent to its naval base. Eastern Libya is controlled by General Khalifa Haftar's forces, which maintain ties with Moscow. European officials warn that expanding military engagements into international maritime zones heightens the risk of broader security escalation.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Statesman",
+            "url": "https://www.thestatesman.com/opinion/mediterranean-strike-ups-the-ante-in-ukraine-war-1503669137.html"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar/Russia — Moscow Delivers First Batch of T-90S Main Battle Tanks to Myanmar Military",
+        "score": 5.0,
+        "body": "Russian tank manufacturer Uralvagonzavod confirmed the delivery of a first batch of at least ten T-90S main battle tanks to the Myanmar Army. The 46.5-tonne armored vehicles feature modifications to armor, armament, sighting, and communications systems that incorporate lessons learned from combat operations in Ukraine. The delivery marks the T-90 platform's first export shipment to a new foreign customer in eight years, augmenting the Myanmar military's heavy armored fleet amid ongoing domestic conflict.",
+        "verified_figures": [
+          "at least ten T-90S main battle tanks"
+        ],
+        "sources": [
+          {
+            "name": "Envanter Medya",
+            "url": "https://envantermedya.com/en/en-russia-first-t90s-tanks-myanmar/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Fourth Anniversary Statements Highlight Risks of Expanding Global Conflict",
+        "score": 4.5,
+        "body": "Ukrainian President Volodymyr Zelensky stated during the fourth anniversary of Russia's full-scale invasion that wider global conflict has already begun. The statement reflects growing concerns over expanding military operations beyond primary combat zones and the increasing strategic overlap between the war in Ukraine and regional military confrontations in the Middle East involving the United States, Israel, and Iran. Analysts note that these intersecting conflicts escalate risks to broader international security.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Demokratis.co.id",
+            "url": "https://demokratis.co.id/en/ukraine-middle-east-global-conflict"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Myanmar — Military Airstrikes Kill Over 70 Civilians Across Shan and Rakhine States",
+        "score": 9.0,
+        "body": "A series of Myanmar military airstrikes killed more than 70 civilians and injured dozens across multiple regions over five days. In Pekon Township, southern Shan State, fighter jets dropped 500-pound bombs on a school in Lakyilone village where residents were gathered for a wedding ceremony, killing at least 21 people—including young children—and injuring over 60. In Rakhine State, airstrikes in Mrauk-U killed 29 civilians, targeting a market and surrounding locations. Local groups accused the military of intentionally targeting civilian infrastructure. Human rights organizations called the escalated bombardment an urgent warning regarding ongoing military violence against civilians following recent international court rulings on genocide.",
+        "verified_figures": [
+          "over 70 civilians killed in airstrikes over five days",
+          "21 civilians killed and more than 60 injured in Lakyilone village school attack",
+          "29 civilians killed in Mrauk-U market attacks"
+        ],
+        "sources": [
+          {
+            "name": "Amnesty International",
+            "url": "https://www.amnesty.org/en/latest/news/2026/11/myanmar-wave-of-deadly-air-strikes-a-wake-up-call-on-ongoing-military-violence/"
+          }
+        ]
+      },
+      {
+        "headline": "Philippines — ICC Trial Opens for Former President Duterte Over Drug War Killings",
+        "score": 3.0,
+        "body": "Former Philippine President Rodrigo Duterte pleaded not guilty as his trial opened at the International Criminal Court in The Hague. The 81-year-old faces charges of crimes against humanity connected to his administration's anti-drug campaign, during which police and vigilante forces killed thousands of people. Duterte was arrested in Manila last year and transferred to the Netherlands for trial. He is the first Asian leader to face trial at the ICC, representing a major landmark in international legal efforts to establish accountability for state-sanctioned extrajudicial killings and severe human rights violations.",
+        "verified_figures": [
+          "thousands killed during anti-drug campaign"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — Bundibugyo Ebola Outbreak Claims Over 6,000 Lives",
+        "score": 9.0,
+        "body": "An outbreak of the Bundibugyo Ebola virus strain in the Democratic Republic of the Congo has caused 6,025 deaths out of 12,254 recorded cases over six months, marking a fatality rate of roughly 50 percent. Humanitarian sources warn the actual toll could be higher due to armed conflict restricting access and case tracking. No approved vaccines or treatments currently exist for this strain, though two clinical trials have begun. In response, the International Organization for Migration supported over 3.65 million traveller screenings across 279 points of entry between 16 and 22 November, bringing cumulative screenings to over 83.4 million across affected and priority preparedness countries.",
+        "verified_figures": [
+          "6,025 deaths",
+          "12,254 cases",
+          "3,387 recoveries",
+          "3,657,807 traveller screenings (16-22 November)",
+          "83,489,689 cumulative traveller screenings"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.mtv.com.lb/en/news/1763276"
+          }
+        ]
+      },
+      {
+        "headline": "Zambia — Cholera Outbreak Exceeds 3,700 Cases and 83 Deaths",
+        "score": 5.0,
+        "body": "An ongoing cholera outbreak in Zambia has resulted in at least 83 deaths as total reported cases surpassed 3,700. The acute waterborne bacterial infection poses sustained public health risks, highlighting the urgent need for enhanced water, sanitation, and hygiene interventions across affected communities.",
+        "verified_figures": [
+          "83 deaths",
+          "over 3,700 cases"
+        ],
+        "sources": [
+          {
+            "name": "İlke Haber Ajansı",
+            "url": "https://ilkha.com/english/world/zambias-cholera-outbreak-claims-83-lives-as-cases-surpass-3700-579218"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Haiti",
+      "score": 8.0,
+      "trigger": "Refusal by armed gangs to release four kidnapped Salvadoran technicians could lead El Salvador to withdraw its nearly 2,500 military personnel from the UN-backed mission.",
+      "potential_impact": "The abrupt withdrawal of security personnel would exacerbate widespread violence and further obstruct humanitarian operations for hundreds of thousands of displaced children.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Caribbean National Weekly",
+          "url": "https://www.caribbeannationalweekly.com/posts/more-than-780000-children-displaced-in-haiti-as-humanitarian-crisis-deepens"
+        }
+      ]
+    },
+    {
+      "location": "Mediterranean / Libya",
+      "score": 5.5,
+      "trigger": "Further Ukrainian maritime operations against Russian naval vessels docked in civilian ports like Benghazi could trigger broader military escalation in international maritime zones.",
+      "potential_impact": "Expanding hostilites into commercial shipping hubs and Mediterranean waters poses growing security risks for regional stability and maritime supply routes.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "url": "https://www.thestatesman.com/opinion/mediterranean-strike-ups-the-ante-in-ukraine-war-1503669137.html"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "AFP",
+      "Associated Press",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "Caribbean National Weekly",
+        "count": 2
+      },
+      {
+        "name": "The Statesman",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Amnesty International",
+        "count": 1
+      },
+      {
+        "name": "Bol News",
+        "count": 1
+      },
+      {
+        "name": "Demokratis.co.id",
+        "count": 1
+      },
+      {
+        "name": "Envanter Medya",
+        "count": 1
+      },
+      {
+        "name": "Open Jaw",
+        "count": 1
+      },
+      {
+        "name": "The European Sting",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "UN News",
+        "count": 1
+      },
+      {
+        "name": "İlke Haber Ajansı",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "2 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 1/1 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1212,
+      "sources_cited": 13
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
