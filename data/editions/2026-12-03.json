@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-03",
+  "printed_time": "6:29 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The rains in Gaza have flooded about 20,000 tents for displaced people due to the Israeli offensive.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 2,
+      "text": "Hundreds of thousands of displaced people in the Gaza Strip are facing the repercussions of a severe weather depression, which is doubling the scale of humanitarian suffering in light of the occupation's ongoing policies and tight siege.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "A new UN report says Israel may have committed war crimes and crimes against humanity during this year's war in Lebanon, including mass displacement and deadly strikes on medics. #dwnews.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December .",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says.",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "The rains in Gaza have flooded about 20,000 tents for displaced people due to the Israeli offensive.",
+    "label": "MIDDLE EAST — The rains in Gaza have flooded about 20,000 tents for displaced people due to th"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "The rains in Gaza have flooded about 20,000 tents for displaced people due to the Israe...",
+        "score": 10.0,
+        "body": "The rains in Gaza have flooded about 20,000 tents for displaced people due to the Israeli offensive.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Demócrata",
+            "url": "https://www.democrata.es/en/international/the-rains-in-gaza-have-flooded-about-20-000-tents-for-displaced-people-due-to-the-israeli-offensive/"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza faces a harsh weather depression: Thousands of tents flooded and the suffering of ...",
+        "score": 10.0,
+        "body": "Hundreds of thousands of displaced people in the Gaza Strip are facing the repercussions of a severe weather depression, which is doubling the scale of humanitarian suffering in light of the occupation's ongoing policies and tight siege. Government sources in the Strip reported that the last few hours witnessed the flooding and damage of more than 20,000 tents housing bereaved families in various areas of forced displacement, as a result of heavy rains and strong winds that struck the dilapidated tents. The sources confirmed that this recurring catastrophe is a direct result of the occupation army preventing the entry of more than a million tents, tarps, and mobile homes for many months. The",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "جريدة القدس",
+            "url": "https://alquds.com/en/posts/281543-gaza-faces-a-harsh-weather-depression-thousands-of-tents-flooded-and-the"
+          }
+        ]
+      },
+      {
+        "headline": "A new UN report says Israel may have committed war crimes and crimes against humanity d...",
+        "score": 10.0,
+        "body": "A new UN report says Israel may have committed war crimes and crimes against humanity during this year's war in Lebanon, including mass displacement and deadly strikes on medics. #dwnews.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/deutschewellenews/posts/a-new-un-report-says-israel-may-have-committed-war-crimes-and-crimes-against-hum/1626684459486862/"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+        "score": 10.0,
+        "body": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used by Israel’s military to indicate the number of civilians that it expects will be killed in an airstrike.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti: UN chief condemns Haiti attack that killed 47",
+        "score": 8.5,
+        "body": "At least 47 people, including at least five children, were killed and more than 50 others kidnapped by armed men in Haiti on Sunday, the United Nations confirmed on Tuesday. The incident, which took place in Kenscoff on the outskirts of the capital, Port-au-Prince, is believed to be one of the largest mass kidnappings in the troubled Caribbean country in recent years. In a video posted on social media, a gang leader threatened to murder hostages if Haiti's National Police kill any of his men in an attempt to rescue people. \"If any of our soldiers are hurt, I will kill all of them,\" he said.",
+        "verified_figures": [
+          "47 people"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "EU pledges €4.5m for Haiti as gang violence fuels mass displacement",
+        "score": 7.0,
+        "body": "The EU has allocated an additional €4.5 million in humanitarian aid for Haiti as violence and insecurity continue to disrupt daily life and force people from their homes. The new funding will support communities affected by ongoing gang violence, which has driven mass displacement and disrupted essential services, the European Commission informed on Tuesday. EU-funded humanitarian partners are expected to use the money to help provide access to clean water and sanitation, healthcare, education and protection services, including support for victims of violence. The funding will also contribute to disaster preparedness, with the EU warning that El Niño — a climate pattern linked to shifts in w",
+        "verified_figures": [
+          "4.5 million in humanitarian aid"
+        ],
+        "sources": [
+          {
+            "name": "The Brussels Times",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDMyb1RSOXRnMlRWTm9ia1FJTmJIVWVtNDZmNGVjTFUxQU5SVTFqNHlNbll1QUxaLXRZNXlvVlR0QWcyR0UzMTlENkZ6UFFEcU5KWVdjYUNSbW1rLXNUWlI5Tkw4T05sU3JqSzJONG5vTUU3SWlWUElkalk3RmNtM01ySHBfaWVjeXBtSlNwak1TcjhXaVdVcmhVU2NsWXZ3WDNjR2VRV2M?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti displacement reaches record 1.5 million as humanitarian crisis deepens",
+        "score": 7.0,
+        "body": "Haiti displacement reaches record 1.5 million as humanitarian crisis deepens Key Points(5) - Nearly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 Haitians have been forcibly returned from neighboring countries this year alone. - “Despite everything they have endured, many Haitians still believe a different future is possible,” he said. - Goodstein stressed that the statistics do not fully capture the human cost of the crisis, highlighting the experience of a mother of three who has been living at a displacement site in Port-au-Prince for the past two years. - Before rec",
+        "verified_figures": [
+          "1.5 million as humanitarian crisis",
+          "1.5 million people are internally"
+        ],
+        "sources": [
+          {
+            "name": "Caribbean National Weekly",
+            "url": "https://www.caribbeannationalweekly.com/posts/haiti-displacement-reaches-record-15-million-as-humanitarian-crisis-deepens"
+          }
+        ]
+      },
+      {
+        "headline": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+        "score": 7.0,
+        "body": "Record 1.5 million displaced in Haiti, UN migration agency reports.",
+        "verified_figures": [
+          "1.5 million displaced in Haiti"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/world/430373/record-15-million-displaced-in-haiti-un-migration-agency-reports?amp=1"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says",
+        "score": 10.0,
+        "body": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzh1ejdrX1FsdG1xaEFYRjgzaC1kN2RsMS1DV0lsRXA4bC1DSmxNUUlVZVJjc0pkc0hIZW9hMy1DQ2pmMV9oTlBHZjY1bk95Q3hWcUlXSWticWFWM2pQNkM2M3ZjTEExaC1WNHAwT1RPZ0NKbkdONC1aRmZoa0VzWWt1cE05NHdNWVhySGl6Y2hhMUc4QmdibFZRV2M3Nkh5QklzQ0kzcTRJUXMtTXpuQzNpR1VKZ1k0TlBVT3Q2Vy1wbW15U0pYLUZaOVJIbGFFZmEzQURuTW8xbmpBSTF3?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      },
+      {
+        "headline": "DR Congo Ebola outbreak: community deaths rise to 75%, WHO says",
+        "score": 10.0,
+        "body": "The Ebola outbreak in the Democratic Republic of the Congo (DRC) is becoming “increasingly heterogeneous”, with transmission trends diverging across affected provinces and health zones, the World Health Organization (WHO) has said. In its latest external situation report, the WHO said transmission was declining in some areas while intensifying and continuing to spread geographically in others. “The trends reinforce an increasingly heterogeneous epidemic, with declining transmission in some areas occurring alongside intensification and continued geographic spread elsewhere,” the report, published on Tuesday (local time), said. The WHO also highlighted a sharp rise in the proportion of deaths",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/dr-congo-ebola-outbreak-community-deaths-rise-to-75-who-says/"
+          }
+        ]
+      },
+      {
+        "headline": "DRC Begins Trial Of Experimental Ebola Vaccine As Outbreak Deaths Exceed 6,000 -",
+        "score": 10.0,
+        "body": "The Democratic Republic of the Congo (DRC) has administered the first doses of an experimental vaccine specifically developed against the Bundibugyo strain of Ebola, as the country’s outbreak death toll exceeds 6,000. The vaccinations began on Monday in Bunia under a clinical trial named Tumaini, a Swahili word meaning hope, raising prospects of a new tool against a strain for which no approved vaccine or specific treatment currently exists. Footage obtained by Viory News shows healthcare workers briefing volunteers, preparing syringes and administering the experimental vaccine as part of the trial. ADVERTISEMENT Some participants said they faced discouragement from members of their communit",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "TVC News",
+            "url": "https://www.tvcnews.tv/drc-begins-trial-of-experimental-ebola-vaccine-as-outbreak-deaths-exceed-6000/"
+          }
+        ]
+      },
+      {
+        "headline": "Ebola Death Toll Reaches Record Numbers in DR Congo’s Deadliest Outbreak",
+        "score": 10.0,
+        "body": "Health workers in northeastern Democratic Republic of Congo administered the first doses of experimental vaccines Monday against the Bundibugyo strain of Ebola, offering a potential breakthrough in the country’s worst outbreak of the disease, which has already killed more than 6,000 people. Congolese authorities reported 12,254 confirmed cases and 6,025 deaths as of late November, with a case fatality rate near 50 percent and more than 3,300 recoveries. The true toll is likely higher due to challenges tracking cases in conflict zones. The outbreak, declared in mid-May 2026 in Ituri province, is the 17th recorded in the DRC and the second-largest Ebola epidemic on record after the 2014-2016 W",
+        "verified_figures": [
+          "50 percent",
+          "6,000 people",
+          "6,025 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Hetty's Media",
+            "url": "https://www.hettysmedia.com/ebola-death-toll-reaches-record-numbers-in-dr-congos-deadliest-outbreak/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
+        "score": 10.0,
+        "body": "Debris ​from ​a Russian drone sparked fires ​in ‌central ⁠Kyiv ‌on Wednesday, ⁠the mayor said, ​following loud explosions. Thick black smoke billowed over the city’s opera house, a treasured landmark in the historic Old Town. Russia ‌has been attacking ‌Kyiv ​with jet-powered drones throughout the day, ​with ​at ​least four ​people killed, officials said. FRANCE 24's Gulliver Cragg reports from Kyiv, Ukraine.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
+          }
+        ]
+      },
+      {
+        "headline": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
+        "score": 9.0,
+        "body": "A Russian strike on a bus station in the Ukrainian city of Kharkiv killed six people and wounded at least 13 others on Wednesday, President Volodymyr Zelenskiy said, urging ​tougher sanctions ‌against Moscow. The strike on the busy station came in the morning, when many people ⁠were waiting for buses to depart, he said. The bus station and a nearby apartment building were damaged and dozens of buses and cars were burned or ‌wrecked.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions"
+          }
+        ]
+      },
+      {
+        "headline": "Russian attack on Ukrainian bus station leaves 6 dead and 12 wounded",
+        "score": 8.0,
+        "body": "The strike on Kharkiv highlights a mounting pattern of attacks on Ukraine’s transport and logistics facilities in recent weeks. Russian forces have increasingly targeted railway networks, bridges, and other critical infrastructure as the conflict continues, a strategy analysts say is intended to disrupt crucial connectivity and supply lines across the country. The attack comes amid what Ukrainian officials describe as escalating efforts by Moscow to cripple both civilian and military mobility in Ukraine. This incident in Kharkiv follows a deadly barrage of missile strikes on Kyiv just a day earlier. On Tuesday, Ukrainian authorities said at least five people were killed and 58 injured in the",
+        "verified_figures": [
+          "6 dead",
+          "12 wounded",
+          "58 injured"
+        ],
+        "sources": [
+          {
+            "name": "FlipItMoney",
+            "url": "https://flipit.money/flips/russian-attack-on-ukrainian-bus-station-leaves-6-dead-and-12-wounded"
+          }
+        ]
+      },
+      {
+        "headline": "Russian strikes on Ukraine leave 24 dead, German embassy hit",
+        "score": 8.0,
+        "body": "Russian strikes on Ukraine leave 24 dead, German embassy hit. At least 24 people were killed in Russian drone and missile attacks across Ukraine on Wednesday that started a fire near the Ukrainian capital's landmark opera house and damaged the German embassy.",
+        "verified_figures": [
+          "24 dead",
+          "24 people"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/russian-strikes-ukraine-leave-24-dead-german-embassy-hit"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "UNICEF statement on deadly airstrikes in Myanmar deepening the suffering of children al...",
+        "score": 10.0,
+        "body": "UNICEF statement on deadly airstrikes in Myanmar deepening the suffering of children already enduring years of conflict UNICEF calls for the protection of children and the essential services they depend on NEW YORK/BANGKOK, 1 December 2026 – “A series of deadly airstrikes across Myanmar in recent days have had deadly consequences for children, as escalating violence continues across the country. “In Magway Region alone, 12 children were reportedly killed and several others injured in an airstrike near a school in Sinbaungwe on 26 November. Further airstrikes across Shan and Rakhine states on 28 November struck a wedding venue, a local market, and residential areas, reportedly killing and inj",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "UNICEF",
+            "url": "https://www.unicef.org/asia-pacific/press-releases/deadly-airstrikes-across-myanmar-deepen-suffering-children"
+          }
+        ]
+      },
+      {
+        "headline": "More Than 21 Civilians Killed in Military Airstrikes on Wedding Gathering in Mong Pai",
+        "score": 9.0,
+        "body": "More Than 21 Civilians Killed in Military Airstrikes on Wedding Gathering in Mong Pai.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Shan Herald Agency for News",
+            "url": "https://english.shannews.org/archives/30563"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar wedding and market air strikes leave dozens dead",
+        "score": 8.0,
+        "body": "Air strikes on a wedding venue in eastern Myanmar and a market and residential areas in western Rakhine State have left dozens of people dead, with provisional casualty figures putting the combined toll at around 50. The attacks took place on Saturday 28 November. Children were among those killed at the wedding venue, where preparations were under way near a school and camps for people displaced by fighting. In Mrauk-U, two strikes hit the same area at different times of the day. The wedding death toll has been put at 21, while an updated count in Mrauk-U reached 29. These remain provisional figures rather than final confirmed counts. Dozens of people were also injured. There was no immediat",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "London Daily News",
+            "url": "https://www.londondaily.news/myanmar-wedding-and-market-air-strikes-leave-dozens-dead/"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar airstrikes kill children as UNICEF demands protection",
+        "score": 8.0,
+        "body": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children's Fund (UNICEF) said on Wednesday, urging all parties to strengthen protections for children as violence continues to escalate across the country. Twelve children were reportedly killed and several others injured in an airstrike near a school in Sinbaungwe township in the Magway region last Thursday. Two days later, further airstrikes in Shan and Rakhine states hit a wedding venue, a market and residential areas, reportedly killing and injuring several people, including children. Wider pattern of violence UNICEF said the latest attacks were part of a broader pattern of violence that had taken a devas",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Bangladesh Post",
+            "url": "https://bangladeshpost.net/posts/myanmar-airstrikes-kill-children-as-unicef-demands-protection-176164"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Ebola outbreak exposes deadly cost of cuts to humanitarian aid",
+        "score": 10.0,
+        "body": "Ebola outbreak exposes deadly cost of cuts to humanitarian aid A team from the International Federation of Red Cross and Red Crescent Societies prepares to bury the body of an orphan who died from Ebola at the Mbiyo Cemetery, in Bunia, Ituri Province, Democratic Republic of the Congo, June 19, 2026. /VCG Years of underinvestment and cuts to humanitarian funding weakened critical water and sanitation systems in the Democratic Republic of the Congo, contributing to the deadliest Ebola outbreak in the country's history, according to a new Oxfam report. The report noted that the collapse of community water systems, sanitation facilities and health infrastructure left vulnerable populations expos",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Big News Network.com",
+            "url": "https://www.bignewsnetwork.com/news/279480535/ebola-outbreak-exposes-deadly-cost-of-cuts-to-humanitarian-aid"
+          }
+        ]
+      },
+      {
+        "headline": "More than 260,000 evacuated as Typhoon Bavi brings severe floods",
+        "score": 10.0,
+        "body": "The most powerful storm to strike mainland China this year forced more than 260,000 people to evacuate their homes in northeastern Liaoning province, as Typhoon Bavi brought intense flooding. Heavy rain is expected to persist through Tuesday, with extreme downpours in some areas, authorities said as Bavi draws vast amounts of tropical moisture northward, creating a sustained flow of humid air into northern China. In Shenyang, Liaoning’s provincial capital, a lighthouse severed its high-voltage power line and began drifting through floodwaters along main roads and crossing under a bridge, according to videos posted on Chinese social media. All schools and training institutions have been order",
+        "verified_figures": [
+          "260,000 people"
+        ],
+        "sources": [
+          {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/more-than-260000-evacuated-as-typhoon-bavi-brings-severe-floods/"
+          }
+        ]
+      },
+      {
+        "headline": "Kogi Trains Disease Surveillance Officers on Ebola Preparedness, Outbreak Response",
+        "score": 9.5,
+        "body": "By Rotimi Odofin The Kogi State Ministry of Health has trained Disease Surveillance and Notification Officers (DSNOs) from the 21 local government areas of the state on preparedness and response to Ebola Virus Disease and other priority diseases. The training, held on Tuesday, December 1, 2026, at the Emergency Operations Centre (EOC) Hall of the Ministry in Lokoja, was aimed at strengthening disease surveillance, early detection and emergency response capabilities across the state. The State Coordinating Commissioner for Health, Dr Abdulazeez Adams Adeiza, represented by the Permanent Secretary, Mr Maji Enoch, declared the training open. Speaking at the event, Enoch described disease survei",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Kogi State Government",
+            "url": "https://kogistate.gov.ng/kogi-trains-disease-surveillance-officers-on-ebola-preparedness-outbreak-response/"
+          }
+        ]
+      },
+      {
+        "headline": "Oxfam report shows neglect and missing aid gave Ebola outbreak a head start",
+        "score": 9.5,
+        "body": "A new Oxfam report shows neglect and foreign aid cuts gave the Ebola outbreak in the Democratic Republic of Congo (DRC) a two-month head start, with 800 people dying before water latrines and sanitation stations were restored to pre-pandemic levels in the initial weeks of the current outbreak. Throughout 2025, funding for sanitation, water, and hygiene was halved, the report shows, with critical infrastructure in DRC already in a state of collapse before the Ebola outbreak was declared in May of 2026. Between 2018 and 2020, the country received almost $1 billion from international donors in response to a previous Ebola crisis, and that money helped develop critical water, sanitation, and hyg",
+        "verified_figures": [
+          "1 billion from international donors",
+          "800 people"
+        ],
+        "sources": [
+          {
+            "name": "CIDRAP",
+            "url": "https://www.cidrap.umn.edu/ebola/oxfam-report-shows-neglect-and-missing-aid-gave-ebola-outbreak-head-start"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "DR Congo Ebola outbreak: community deaths rise to 75%, WHO s",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "DD News",
+          "url": "https://ddnews.gov.in/en/dr-congo-ebola-outbreak-community-deaths-rise-to-75-who-says/"
+        }
+      ]
+    },
+    {
+      "location": "DRC Begins Trial Of Experimental Ebola Vaccine As Outbreak D",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "TVC News",
+          "url": "https://www.tvcnews.tv/drc-begins-trial-of-experimental-ebola-vaccine-as-outbreak-deaths-exceed-6000/"
+        }
+      ]
+    },
+    {
+      "location": "Ebola Death Toll Reaches Record Numbers in DR Congo’s Deadli",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Hetty's Media",
+          "url": "https://www.hettysmedia.com/ebola-death-toll-reaches-record-numbers-in-dr-congos-deadliest-outbreak/"
+        }
+      ]
+    },
+    {
+      "location": "'People are extremely scared': Deadly Russian drone attack h",
+      "score": 10.0,
+      "trigger": "Continued armed clashes, strikes, or offensive operations in the area.",
+      "potential_impact": "Further civilian harm and infrastructure damage could deepen humanitarian needs.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "France 24 English",
+      "The Guardian",
+      "UNICEF"
+    ],
+    "all_sources": [
+      {
+        "name": "France 24 English",
+        "count": 4
+      },
+      {
+        "name": "DD News",
+        "count": 3
+      },
+      {
+        "name": "Hetty's Media",
+        "count": 2
+      },
+      {
+        "name": "TVC News",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Bangladesh Post",
+        "count": 1
+      },
+      {
+        "name": "Big News Network.com",
+        "count": 1
+      },
+      {
+        "name": "CIDRAP",
+        "count": 1
+      },
+      {
+        "name": "Caribbean National Weekly",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "Demócrata",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "FlipItMoney",
+        "count": 1
+      },
+      {
+        "name": "Kogi State Government",
+        "count": 1
+      },
+      {
+        "name": "London Daily News",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "Shan Herald Agency for News",
+        "count": 1
+      },
+      {
+        "name": "The Brussels Times",
+        "count": 1
+      },
+      {
+        "name": "The Eastleigh Voice",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "UNICEF",
+        "count": 1
+      },
+      {
+        "name": "جريدة القدس",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "15 item(s) had no extractable figures in available reporting.",
+      "5 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 21/21 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 0/6 region(s) with candidate material generated via Gemini (LLM), 6 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): rule-based."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1058,
+      "sources_cited": 22
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
