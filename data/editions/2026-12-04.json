@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-04",
+  "printed_time": "6:16 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An Ebola outbreak in the Democratic Republic of the Congo has claimed 6,162 lives among more than 12,000 confirmed cases, with humanitarian funding cuts causing the virus to spread five times faster than in previous outbreaks.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Official government statistics in Venezuela confirm 6,509 fatalities following major earthquakes, with thousands of damaged structures leaving displaced populations reliant on emergency relief months later.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "Nepali authorities have officially declared nearly 4,000 missing individuals dead following a August high-altitude glacier collapse and massive valley flooding, bringing total fatalities past 5,000.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 4,
+      "text": "Internal displacement in Haiti has reached a record 1.5 million people due to gang violence and instability, compounded by the forced return of over 283,000 citizens from neighboring countries.",
+      "region": "Americas"
+    },
+    {
+      "rank": 5,
+      "text": "United Nations officials warned of acute famine risks across Sudan, South Sudan, and Somalia driven by ongoing armed conflict, severe climate shocks, and reduced aid funding.",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "An Ebola outbreak in the Democratic Republic of the Congo has killed 6,162 people among more than 12,000 confirmed cases, as severe cuts to humanitarian funding for health and sanitation infrastructure accelerate transmission.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza/OPT — Winter Storm Floods Displaced Camps and Drives Outbreak Risks",
+        "score": 7.0,
+        "body": "A severe winter storm in the Gaza Strip has killed a five-year-old Palestinian boy and affected thousands of displaced families residing in temporary shelters. Heavy rainfall and high winds flooded at least 20,000 to 22,500 tents across displacement sites, including in Gaza City. Local emergency officials and health authorities expressed growing concerns over potential disease outbreaks, including meningitis, as living conditions deteriorate rapidly for displaced populations facing prolonged winter weather without adequate protection.",
+        "verified_figures": [
+          "1 fatality (5-year-old child)",
+          "nearly 5,000 displaced families affected",
+          "at least 20,000 tents flooded"
+        ],
+        "sources": [
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza/OPT — US Outlines International Deployment Plan Amid Continued Attacks and Aid Limits",
+        "score": 7.0,
+        "body": "The United States military announced potential plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January to establish security and facilitate demilitarisation. The plan comes as Israeli military actions have killed over 1,400 Palestinians since a nominal ceasefire agreement over a year ago. Essential reconstruction work remains stalled, while ongoing Israeli restrictions on humanitarian aid shipments continue to exacerbate severe hardship for Palestinians experiencing a fourth winter of displacement.",
+        "verified_figures": [
+          "500 international troops proposed",
+          "more than 1,400 Palestinians killed since nominal ceasefire"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen/Saudi Arabia/Syria — Syrian Naval Commander Killed in Strike Claimed by Houthis",
+        "score": 5.0,
+        "body": "Syrian officials reported that a Syrian naval chief was killed during a military exercise inside Saudi Arabia following a strike by Yemen's Houthi movement. Houthi forces claimed responsibility for the attack, stating they targeted two military bases in Saudi Arabia. The incident underscores escalating regional military cross-border engagements involving Yemeni non-state actors and regional armed forces.",
+        "verified_figures": [
+          "2 Saudi bases targeted"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Syria/France — Former Senior Aide Detained in France Over 2013 Chemical Weapons Attack",
+        "score": 4.0,
+        "body": "Bassam al-Hassan, a former Syrian general and adviser to former president Bashar al-Assad, was extradited from Lebanon and placed under formal investigation in France for war crimes. French judicial authorities remanded Hassan in detention regarding his alleged role in 2013 chemical weapons attacks in Syria that resulted in the deaths of hundreds of civilians.",
+        "verified_figures": [
+          "hundreds killed in 2013 chemical attack"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/lebanon-syria-france-bassam-alhassan-chemical-attack-a79ca5493f35baf1d7c7d6d5d8c4d970"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Venezuela — Severe Casualties and Ongoing Displacement Following Earthquakes",
+        "score": 9.0,
+        "body": "Official government statistics confirm 6,509 fatalities and 6,462 live rescues following twin magnitude 7.2 and 7.5 earthquakes that struck north-central Venezuela on June 24. Over 226,600 people received treatment through the national hospital network, while structural evaluations of nearly 60,800 buildings identified 11,001 as high risk. More than five months after the disaster, displaced families continue to face long-term recovery challenges. Around 350 people remain housed at a temporary shelter on a former golf course in La Guaira, where World Central Kitchen recently resumed emergency food assistance.",
+        "verified_figures": [
+          "6,509 fatalities",
+          "6,462 people rescued alive",
+          "226,696 people assisted through hospital network",
+          "11,001 buildings classified as high risk",
+          "around 350 people remaining at La Guaira shelter"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/iom-venezuela-flash-appeal-2026-earthquake-response-july-december-2026-0"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Record 1.5 Million Internally Displaced Amid Escalating Violence",
+        "score": 8.5,
+        "body": "Internal displacement in Haiti has reached a record 1.5 million people, according to the International Organization for Migration. The agency attributed the unprecedented surge to widespread gang violence, severe economic decline, political instability, and recurring natural disasters. Concurrently, neighboring countries have forcibly returned more than 283,000 Haitian citizens during 2026. The UN migration agency called for sustained international humanitarian backing to support affected populations facing severe protection concerns and lack of essential services across the country.",
+        "verified_figures": [
+          "1.5 million internally displaced people",
+          "more than 283,000 citizens forcibly returned in 2026"
+        ],
+        "sources": [
+          {
+            "name": "Caribbean Today",
+            "url": "https://www.caribbeantoday.com/sections/regional/un-migration-agency-says-record-1-5-million-people-displaced-in-haiti"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Violence Displaces Over 10,000 in Artibonite Department",
+        "score": 6.0,
+        "body": "Armed violence in Gros-Morne commune displaced 10,000 people (2,436 households), according to tracking by the International Organization for Migration. Approximately 99 percent of the displaced population is staying with host families in nearby communities. Operational access and aid coverage remain severely restricted; healthcare provider Zanmi Lasante delivered primary medical care to 480 displaced people, but mobile clinics reached only three of 14 host sites in Petite-Rivière-de-l’Artibonite and Verrettes. Additionally, emergency cash assistance was distributed to 1,603 households through the Rapid Response Mechanism.",
+        "verified_figures": [
+          "more than 10,000 people (2,436 households) displaced",
+          "99 per cent of displaced staying with host families",
+          "480 displaced people received primary health care",
+          "1,603 displaced households provided cash assistance"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-gros-morne-commune-artibonite-situation-report-no-1-25-november-2026"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak",
+        "score": 9.0,
+        "body": "An Ebola outbreak in the Democratic Republic of the Congo has resulted in 6,162 deaths, with confirmed cases exceeding 12,000 as of 1 December. Data released by health authorities indicates a case fatality rate of 49.4 percent. The Africa Centres for Disease Control and Prevention warned that the crisis risks wider regional transmission to neighboring countries. According to an Oxfam report, severe cuts to humanitarian funding damaged critical water, sanitation, and health infrastructure, causing the virus to spread approximately five times faster in eastern DR Congo than during previous outbreaks.",
+        "verified_figures": [
+          "6,162 deaths",
+          "over 12,000 confirmed cases",
+          "49.4% case fatality rate"
+        ],
+        "sources": [
+          {
+            "name": "Qazinform",
+            "url": "https://qazinform.com/news/ebola-death-toll-in-dr-congo-rises-to-6162-as-confirmed-cases-exceed-12000-fed97d/amp"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan, South Sudan & Somalia — Deepening Famine Risks",
+        "score": 7.8,
+        "body": "United Nations Secretary-General António Guterres warned that indicators of mass starvation are flashing red across Sudan, South Sudan, and Somalia. Analysis from the Food and Agriculture Organization and the World Food Programme identified the three nations among the regions facing the greatest risk of worsening food insecurity. Official assessments attribute the escalating hunger crisis to ongoing armed conflict, climate shocks, economic instability, and reduced international humanitarian funding. The UN called for urgent international funding and intervention to halt further deterioration.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Africa Sustainability Matters",
+            "url": "https://africasustainabilitymatters.com/hunger-crisis-deepens-across-sudan-south-sudan-and-somalia-as-famine-risks-intensify/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian aerial strikes cause civilian casualties across Kyiv and regional centers",
+        "score": 7.5,
+        "body": "Russian forces launched a third consecutive day of daylight aerial attacks across Ukraine, striking a shopping mall in Kyiv's Obolon district without prior air raid warnings. The strikes on the capital killed five civilians and injured up to 26 people, following attacks the previous day that left 24 civilians dead. Bombardments also hit regional centers on December 2–3, with strikes in the Zaporizhzhia region killing six people and injuring 14, while a drone strike in Kharkiv wounded nine. Amid intensifying missile and drone attacks targeting civilian infrastructure, Ukrainian officials are urging allies for air defense support, with the US seeking European assistance to supply interceptors amid shortages.",
+        "verified_figures": [
+          "5 civilians killed in Kyiv strikes",
+          "Up to 26 people injured in Kyiv strikes",
+          "24 civilians killed in previous day strikes",
+          "6 civilians killed in Zaporizhzhia region strikes",
+          "14 people injured in Zaporizhzhia strike",
+          "9 people wounded in Kharkiv drone strike"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Nepal — Glacier Collapse Flood Death Toll Surpasses 5,000 as Missing Declared Dead",
+        "score": 9.0,
+        "body": "Nepali authorities have declared thousands of missing people dead following a catastrophic flood in August, raising the disaster's total death toll to more than 5,000. The devastation occurred when a high-altitude glacier collapsed on the Nepal-China border, sending a immense wave of water, ice, and debris sweeping down a valley. Government officials had spent months attempting to identify bodies recovered from the disaster before officially declaring the missing deceased.",
+        "verified_figures": [
+          "more than 5,000 dead"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Deepening Socioeconomic Crisis Leaves 28 Million in Poverty Amid Security Warnings",
+        "score": 7.5,
+        "body": "A United Nations Development Programme report indicates that approximately 28 million people in Afghanistan were living in poverty in 2025. The country's humanitarian situation has been severely strained by prolonged drought, reduced foreign aid, and the return of nearly 2.9 million Afghans over the course of the year, which drove an additional 1.4 million people into hardship. Meanwhile, the International Crisis Group warned of heightened insecurity stemming from Taliban-Pakistan border clashes, opposition activity, and economic instability.",
+        "verified_figures": [
+          "28 million living in poverty",
+          "2.9 million returned",
+          "1.4 million pushed into hardship"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — At Least 38 Killed in Papua Independence Anniversary Violence",
+        "score": 7.0,
+        "body": "At least 38 people have been killed in violent unrest across Indonesia's Papua region linked to demonstrations marking the area's 1961 declaration of independence. Attackers set fire to homes, businesses, and vehicles in multiple locations. In the provincial capital of Jayapura, arson attacks shortly after midnight resulted in six deaths, including civilians trapped inside burning structures and a police officer assisting with emergency evacuations.",
+        "verified_figures": [
+          "at least 38 killed",
+          "6 killed in Jayapura"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Health Authorities Detect First Mpox Case",
+        "score": 3.5,
+        "body": "Bangladesh has identified its first confirmed case of Mpox in a male foreign national in his late forties who recently returned from the Middle East. Health officials have isolated the patient in a specialized hospital facility. Contact tracing operations are currently underway by national health authorities and international monitoring partners to locate and evaluate individuals who came into contact with the patient.",
+        "verified_figures": [
+          "1 confirmed case"
+        ],
+        "sources": [
+          {
+            "name": "Prothom Alo English",
+            "url": "https://en.prothomalo.com/bangladesh/4f8pxbmbgi"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Nepal — Official Death Toll Declared from August Bhotekoshi Floods",
+        "score": 9.0,
+        "body": "Three months after severe August floods, Nepal's government formally declared 3,915 missing people as dead following cabinet approval. The National Disaster Risk Reduction and Management Authority confirmed the fatalities include 3,292 Nepali citizens and 623 foreign nationals affected by the Bhotekoshi floods. The official declaration resolves legal and administrative limbo for surviving family members seeking official documentation and support.",
+        "verified_figures": [
+          "3,915 missing people declared dead",
+          "3,292 Nepali nationals declared dead",
+          "623 foreign nationals declared dead"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/nepal-declares-dead-thousands-missing-since-august-floods-2026-12-03/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak Accelerated by Aid Cuts",
+        "score": 6.0,
+        "body": "A report by Oxfam highlights that years of reduced humanitarian funding and underinvestment severely weakened essential water, sanitation, and health infrastructure in eastern Democratic Republic of the Congo prior to an Ebola outbreak that resurfaced in May. According to the report, collapsed community water systems enabled the virus to transmit approximately five times faster than during the country's previous outbreak, demonstrating the severe public health risks caused by failing to sustain critical health investments.",
+        "verified_figures": [
+          "Virus spread approximately five times faster than during previous outbreak"
+        ],
+        "sources": [
+          {
+            "name": "Johannesburg Sunday World",
+            "url": "https://sundayworld.co.za/africa/ebola-outbreak-exposes-deadly-cost-of-cuts-to-humanitarian-aid/"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Public Health Agencies Bolster Ebola and Cholera Preparedness",
+        "score": 3.0,
+        "body": "The Nigeria Centre for Disease Control and Prevention, the Federal Capital Territory Public Health Department, the World Health Organization, and the Nigerian Red Cross Society held a two-day stakeholder meeting to enhance national preparedness for potential Ebola and cholera outbreaks. Health officials and partner organizations reviewed existing surveillance, risk communication, and coordination systems to identify operational gaps and strengthen response capacities.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "TVC News",
+            "url": "https://www.tvcnews.tv/ncdc-fct-who-strengthen-preparedness-against-ebola-cholera-outbreaks/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Gaza Strip, Palestine",
+      "score": 7.0,
+      "trigger": "Continued heavy winter rainfall and high winds over thousands of flooded temporary shelters across displacement camps.",
+      "potential_impact": "Rapid outbreaks of infectious diseases, including meningitis, among displaced populations lacking adequate shelter and health services.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+        }
+      ]
+    },
+    {
+      "location": "Kyiv and Regional Centers, Ukraine",
+      "score": 7.5,
+      "trigger": "Sustained daylight aerial bombardment targeting urban civilian infrastructure amid critical air defense interceptor shortages.",
+      "potential_impact": "Increased civilian casualties, widespread power and heating disruptions, and severe damage to residential areas.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russian-strike-kyiv-shopping-mall-kills-four-after-days-deadly-attacks-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "location": "Afghanistan-Pakistan Border",
+      "score": 7.5,
+      "trigger": "Escalation of cross-border military clashes between Taliban forces and Pakistani security services.",
+      "potential_impact": "Heightened physical insecurity and worsening economic strain for millions of impoverished residents and returning migrants.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "thekabultribune.com",
+          "url": "https://thekabultribune.com/en/0008660"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 3
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "ABC News",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 2
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 2
+      },
+      {
+        "name": "Africa Sustainability Matters",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Caribbean Today",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "Johannesburg Sunday World",
+        "count": 1
+      },
+      {
+        "name": "Prothom Alo English",
+        "count": 1
+      },
+      {
+        "name": "Qazinform",
+        "count": 1
+      },
+      {
+        "name": "TVC News",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "2 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 2/2 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1221,
+      "sources_cited": 15
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
