@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-05",
+  "printed_time": "6:15 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "A glacial collapse near the Nepal-Tibet border triggered catastrophic flash floods in central Nepal, killing at least 626 people and leaving over 2,400 missing.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 2,
+      "text": "An Ebola outbreak in the Democratic Republic of the Congo has surpassed 12,500 cases and 6,200 deaths, driven by the rare Bundibugyo strain for which no licensed vaccine exists.",
+      "region": "Africa"
+    },
+    {
+      "rank": 3,
+      "text": "Severe winter storms and flooding flooded displacement camps across Gaza, causing child fatalities and leading local emergency officials to declare displacement sites disaster zones.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Renewed conflict in Yemen has displaced over 380,000 people since August and worsened acute food insecurity for more than 18 million individuals.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Russian missile strikes targeting Kyiv and the surrounding region killed 15 people and injured at least 11 others.",
+      "region": "Europe"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "Catastrophic flash flooding caused by a glacial collapse along the Nepal-Tibet border destroyed entire villages, killing 626 people and leaving more than 2,400 missing in central Nepal.",
+    "label": "GLOBAL / CROSS-CUTTING — Glacial Collapse Flash Floods"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza/OPT — Severe Winter Storms and Flooding Inundate Displacement Camps",
+        "score": 8.0,
+        "body": "Heavy rainfall, high winds, and winter flooding have inundated displacement camps across the Gaza Strip, leading Gaza's Winter Emergency Committee to declare displacement sites disaster zones. Displaced residents report tents submerged in rainwater and sewage, while storm conditions have caused child fatalities, including the drowning of a six-year-old boy in Khan Younis. UN Secretary-General António Guterres urged Israel to immediately lift all restrictions on humanitarian aid, stating that Israeli obstacles to importing shelter materials and essential equipment severely impede relief efforts during the population's fourth winter of conflict.",
+        "verified_figures": [
+          "Thousands of displaced families impacted",
+          "At least 2 child fatalities reported"
+        ],
+        "sources": [
+          {
+            "name": "The Insight International",
+            "url": "https://theinsightinternational.com/guterres-urges-israel-remove-aid-obstacles-gaza-storms-disaster-zones-board-of-peace-december-4/"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Renewed Fighting Triggers Mass Displacement and Hunger Escalation",
+        "score": 8.0,
+        "body": "Intensified hostilities between Saudi-backed southern forces and Ansar Allah in northern Yemen have severely worsened the humanitarian crisis. The World Health Organization reports that more than 380,000 people have been displaced since August, with over 18 million individuals experiencing acute food insecurity. Recent clashes have damaged dozens of medical facilities while a cholera outbreak continues to expand. Humanitarian agencies warn of escalating suffering as major international donors cut funding and access restrictions hamper aid delivery across both northern and southern governorates.",
+        "verified_figures": [
+          "380,000+ people displaced since August",
+          "18+ million people facing acute food insecurity"
+        ],
+        "sources": [
+          {
+            "name": "NationofChange",
+            "url": "https://www.nationofchange.org/2026/12/04/yemen-is-on-countdown-to-horrific-catastrophe-amid-intensifying-war-hunger-displacement/"
+          }
+        ]
+      },
+      {
+        "headline": "Iran/Strait of Hormuz — Increased Shipping Attacks Amid US Naval Blockade",
+        "score": 5.5,
+        "body": "Military tensions between Iran and the United States have escalated in the Strait of Hormuz following an American naval blockade of Iranian ports. Iranian forces have intensified operations against commercial shipping, attacking at least 15 commercial vessels over a two-week period and disabling several ships. While Iranian forces seek to disrupt maritime traffic in the strategic waterway, operations have so far avoided a full-scale direct confrontation with US military forces. The conflict poses growing risks to global commercial shipping and regional stability.",
+        "verified_figures": [
+          "At least 15 commercial vessels attacked over two weeks"
+        ],
+        "sources": [
+          {
+            "name": "cwibc.co.id",
+            "url": "https://cwibc.co.id/en/iran-maritime-attacks-us-blockade"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Salvadoran and Haitian forces launch sea raid on gang stronghold",
+        "score": 6.0,
+        "body": "Salvadoran President Nayib Bukele announced that Salvadoran troops joined Haitian security forces in an overnight sea assault to capture a power plant and coast guard headquarters in Haiti's gang-controlled Carrefour area. According to Bukele, the joint operation involved the Haitian National Police, the Haitian Coast Guard, a task force, and Salvadoran forces. Bukele stated that participating personnel came under fire during the raid but neutralized all threats. Haiti's National Police confirmed the operation against the gang stronghold.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Fox News",
+            "url": "https://www.foxnews.com/world/nayib-bukele-salvadoran-troops-haitian-forces-stormed-coastal-gang-stronghold-sea-raid"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo/Regional — Ebola Outbreak Exceeds 12,000 Cases and 6,000 Deaths",
+        "score": 9.0,
+        "body": "The Democratic Republic of the Congo is confronting a severe Ebola outbreak caused by the rare Bundibugyo strain, for which no licensed vaccine or treatment exists. Official reports indicate infections have surpassed 12,500, with more than 6,200 deaths recorded, making it the second-deadliest Ebola outbreak in history. Response efforts are hampered by an initial multi-week detection gap before laboratory confirmation. Neighboring countries have heightened vigilance and response measures; Kenya reported nine cases with two deaths and seven recoveries, while South Sudan urged border vigilance following confirmed cases in eastern DRC's Ituri Province.",
+        "verified_figures": [
+          "Over 12,500 infections reported in DRC",
+          "More than 6,200 deaths recorded in DRC",
+          "13 of 20 preliminary samples tested positive in Ituri Province",
+          "9 cases and 2 deaths recorded in Kenya"
+        ],
+        "sources": [
+          {
+            "name": "Blavity News",
+            "url": "https://blavity.com/health/congo-ebola-outbreak-cases-exceed-12000"
+          }
+        ]
+      },
+      {
+        "headline": "Somalia — Flooding Worsens Cholera Outbreak to Yearly High",
+        "score": 7.0,
+        "body": "Somalia recorded 2,514 cases of acute watery diarrhoea and suspected cholera in a single week, marking the highest weekly total this year and a 60% surge over three weeks, according to the World Health Organization. Driven primarily by an outbreak in Galkayo, the spread is exacerbated by severe flooding and declining local healthcare capacity. Nine deaths were reported in Baidoa in a single week, bringing total suspected cases of acute watery diarrhoea across Somalia to over 42,000 this year. Health authorities stressed that deaths remain preventable with timely medical treatment.",
+        "verified_figures": [
+          "2,514 cases of acute watery diarrhoea and suspected cholera in one week",
+          "More than 60% increase in cases over three weeks",
+          "9 deaths in Baidoa in a single week",
+          "More than 42,000 suspected cases recorded across Somalia this year"
+        ],
+        "sources": [
+          {
+            "name": "Garowe Online",
+            "url": "https://garoweonline.com/en/news/somalia/somalia-records-highest-weekly-cholera-cases-of-2026-as-floods-worsen-outbreak-who-warns"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian missile strikes cause heavy casualties in Kyiv region",
+        "score": 8.0,
+        "body": "Ukrainian authorities reported significant casualties following Russian missile attacks targeting Kyiv and the surrounding area. Strikes directly hitting the Ukrainian capital killed at least two people and wounded at least 11 others, continuing days of aerial bombardment against the city. Across the broader Kyiv region, Russian strikes reportedly killed 15 people. The renewed strikes highlight sustained protection risks for civilian populations and ongoing destruction of urban infrastructure in heavily populated zones.",
+        "verified_figures": [
+          "15 killed in Kyiv region",
+          "Two killed in Kyiv",
+          "At least 11 wounded"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/fr/node/3854364"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Russia — Fatal explosion occurs at Sarov nuclear research center",
+        "score": 4.5,
+        "body": "Five people were killed following an explosion at a nuclear research facility in Sarov, central Russia. The facility is involved in nuclear weapons development and research. Emergency officials stated that the incident was contained and posed no further threat or safety risk to the surrounding area. Investigations into the circumstances surrounding the fatal industrial accident remain ongoing.",
+        "verified_figures": [
+          "Five killed"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Indonesia — Deadly Violence and Mass Displacement in Papua Unrest",
+        "score": 7.5,
+        "body": "Two days of violent riots linked to the Papua independence movement in Indonesia killed between 62 and 64 people, including more than 50 civilians, and left 69 injured. The unrest was triggered by an attack on a Papuan student residence in Kendari, Sulawesi island, which left one student dead. Police reported that the violence displaced thousands of people across multiple cities.",
+        "verified_figures": [
+          "At least 62 to 64 people killed",
+          "More than 50 civilians killed",
+          "69 people injured",
+          "Thousands displaced"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Over 4 Million Children Projected to Need Malnutrition Treatment in 2027",
+        "score": 8.0,
+        "body": "The United Nations Office for the Coordination of Humanitarian Affairs warns that more than four million children in Afghanistan will require treatment for malnutrition in 2027. This includes approximately one million children expected to suffer from severe acute malnutrition, an increase of hundreds of thousands over current levels. The projections were announced by an OCHA spokesperson following a visit to Ghor province.",
+        "verified_figures": [
+          "More than 4 million children needing malnutrition treatment in 2027",
+          "Around 1 million children suffering from severe acute malnutrition in 2027"
+        ],
+        "sources": [
+          {
+            "name": "KabulNow",
+            "url": "https://kabulnow.com/2026/12/un-warns-more-than-4-million-children-in-afghanistan-will-need-malnutrition-treatment-in-2027/"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — First Suspected Mpox Case Isolated in Dhaka",
+        "score": 2.5,
+        "body": "Health authorities in Bangladesh have isolated a man at a hospital in Dhaka after identifying him as the country's first suspected case of mpox. The patient had recently returned from Saudi Arabia. The development has prompted health officials to highlight transmission risks and precautionary measures regarding the viral infectious disease.",
+        "verified_figures": [
+          "1 suspected case"
+        ],
+        "sources": [
+          {
+            "name": "bdnews24.com",
+            "url": "https://bdnews24.com/health/rveapjkmlh"
+          }
+        ]
+      },
+      {
+        "headline": "Pakistan — Pharmaceutical License Agreed for Worldwide Ebola Drug Supply",
+        "score": 2.0,
+        "body": "Pakistani firm Ferozsons Laboratories has signed a voluntary licensing agreement with US-based Gilead Sciences to manufacture and supply obeldesivir, an investigational oral antiviral for Ebola prevention. If clinical trials and regulatory approvals succeed, the agreement will allow supply to 127 low- and lower-middle-income countries, including African nations impacted by the current Ebola Bundibugyo outbreak.",
+        "verified_figures": [
+          "127 low and lower-middle-income countries included in supply agreement"
+        ],
+        "sources": [
+          {
+            "name": "ProPakistani",
+            "url": "https://propakistani.pk/2026/12/04/pakistani-pharmaceutical-company-to-supply-ebola-drug-worldwide/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Nepal / Tibet — Glacial Collapse Triggers Mass-Casualty Flash Floods",
+        "score": 9.0,
+        "body": "An ice-rock avalanche triggered by a glacial collapse near the Nepal-Tibet border sent flash floods through central Nepal on Wednesday. Mud, water, and debris swept away homes, bridges, roads, and hydropower projects, destroying entire villages. Disaster management authorities report the death toll has reached 626, with more than 2,400 people missing and nearly 2,500 evacuated. Police previously confirmed recovering 157 bodies. Search and rescue operations continue amid warnings of secondary flooding along the Bhotekoshi River.",
+        "verified_figures": [
+          "626 reported fatalities",
+          "More than 2,400 missing",
+          "Nearly 2,500 evacuated",
+          "157 bodies recovered by police"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/nepal-tibet-china-flood-river-mudslide/a-78505576"
+          }
+        ]
+      },
+      {
+        "headline": "Democratic Republic of Congo — Ebola Outbreak Surpasses 12,500 Cases",
+        "score": 8.0,
+        "body": "An Ebola disease outbreak in the Democratic Republic of Congo has been spreading for over six months, with total reported cases exceeding 12,500 according to Africa CDC. Doctors Without Borders (MSF) is responding by constructing treatment centers, setting up isolation units, providing medical care, and delivering supplies. MSF noted that community fear, misinformation, and distrust toward response operations continue to hinder efforts, preventing many affected individuals from seeking timely treatment at health facilities.",
+        "verified_figures": [
+          "Over 12,500 Ebola cases",
+          "Outbreak ongoing for over six months"
+        ],
+        "sources": [
+          {
+            "name": "Doctors Without Borders",
+            "url": "https://www.doctorswithoutborders.org/latest/ebola-disease-outbreak-2026-how-msf-responding"
+          }
+        ]
+      },
+      {
+        "headline": "South Sudan — Cholera Outbreak Reported in Mayom County",
+        "score": 4.5,
+        "body": "Mayom County in South Sudan has recorded 100 cholera cases and two fatalities over a two-week period. The surge highlights ongoing health risks in local communities facing limited access to basic health services and clean water infrastructure.",
+        "verified_figures": [
+          "100 cholera cases recorded in two weeks",
+          "2 cholera deaths"
+        ],
+        "sources": [
+          {
+            "name": "Sudans Post",
+            "url": "https://www.sudanspost.com/mayom-county-records-100-cholera-cases-two-deaths-in-two-weeks/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Papua, Indonesia",
+      "score": 7.5,
+      "trigger": "Renewed civil unrest or retaliatory attacks linked to the independence movement could trigger wider violence following recent riots that killed over 60 people.",
+      "potential_impact": "Further violent clashes would heighten civilian casualty risks and worsen displacement across urban centers.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+        }
+      ]
+    },
+    {
+      "location": "Somalia",
+      "score": 7.0,
+      "trigger": "Ongoing seasonal flooding combined with strained local health infrastructure could further accelerate acute watery diarrhoea and cholera transmission.",
+      "potential_impact": "Extensive disease spread risks driving up preventable mortality among vulnerable and displaced communities.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Garowe Online",
+          "url": "https://garoweonline.com/en/news/somalia/somalia-records-highest-weekly-cholera-cases-of-2026-as-floods-worsen-outbreak-who-warns"
+        }
+      ]
+    },
+    {
+      "location": "Strait of Hormuz / Iran",
+      "score": 5.5,
+      "trigger": "Continued Iranian attacks on commercial shipping in response to a US naval blockade could lead to direct military engagement between US and Iranian forces.",
+      "potential_impact": "A direct military confrontation would severely disrupt vital maritime supply routes and exacerbate regional destabilization.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/iran-maritime-attacks-us-blockade"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "AFP",
+      "BBC",
+      "Al Jazeera English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 3
+      },
+      {
+        "name": "Garowe Online",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "cwibc.co.id",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Blavity News",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "Doctors Without Borders",
+        "count": 1
+      },
+      {
+        "name": "Fox News",
+        "count": 1
+      },
+      {
+        "name": "KabulNow",
+        "count": 1
+      },
+      {
+        "name": "NationofChange",
+        "count": 1
+      },
+      {
+        "name": "ProPakistani",
+        "count": 1
+      },
+      {
+        "name": "Sudans Post",
+        "count": 1
+      },
+      {
+        "name": "The Insight International",
+        "count": 1
+      },
+      {
+        "name": "bdnews24.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1219,
+      "sources_cited": 16
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
