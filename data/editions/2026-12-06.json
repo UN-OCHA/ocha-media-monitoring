@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-06",
+  "printed_time": "6:14 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Two catastrophic earthquakes in Venezuela have resulted in nearly 3,000 confirmed deaths and left tens of thousands missing under collapsed buildings.",
+      "region": "Americas"
+    },
+    {
+      "rank": 2,
+      "text": "An ongoing Ebola outbreak centered in the Democratic Republic of the Congo has surpassed 12,500 confirmed cases and killed over 6,100 people across Africa.",
+      "region": "Africa"
+    },
+    {
+      "rank": 3,
+      "text": "Severe winter flooding across Gaza has submerged forced displacement camps, destroying shelters and worsening conditions for 1.4 million displaced residents.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Deteriorating conditions in Afghanistan have left 28 million in poverty, alongside recent escalations in conflict that killed more than 1,000 civilians, including 27 children in 72 hours.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "Flash flooding in remote valleys across Nepal and Tibet has killed at least 157 people and displaced hundreds of families from high-risk areas.",
+      "region": "Global / Cross-Cutting"
+    }
+  ],
+  "top_story": {
+    "score": 9.5,
+    "quote": "Two major earthquakes in Venezuela have killed nearly 3,000 people and left tens of thousands missing, creating a massive humanitarian disaster as rescue efforts struggle amid widespread structural destruction.",
+    "label": "AMERICAS — Venezuela Earthquakes"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza Strip — Heavy Rains Flood Displaced Camps Across Gaza",
+        "score": 8.0,
+        "body": "Heavy rainfall and severe winter storms have flooded displacement sites across the Gaza Strip, submerging thousands of makeshift shelters and exacerbating living conditions for an estimated 1.4 million displaced residents. Local authorities reported that overnight flooding completely inundated 12 forced displacement camps, directly impacting over 1,000 families comprising more than 4,000 people, mostly children, women, and the elderly. The Gaza Winter Emergency Committee declared displacement sites disaster areas as water invaded tents erected in low-lying basins. The flooding destroyed personal property, damaged sanitation infrastructure, and heightened disease risks amid cold weather and ongoing blockades preventing shelter and relief material imports.",
+        "verified_figures": [
+          "1.4 million displaced people living in flooded tent camps",
+          "20,000 tents damaged or submerged",
+          "12 displacement camps completely flooded",
+          "Over 1,000 families (over 4,000 individuals) directly affected"
+        ],
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://newscord.org/article/heavy-rains-flood-gaza-tent-camps-raising-health-risks-for-14-million-displaced--Story_20261204_Floodingincreasesheaf7cf2e0f"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Civilian Casualties Reported in Houthi Attacks on Taiz",
+        "score": 4.5,
+        "body": "Shelling and sniper fire by Houthi forces in the Jabal Habashi and Saber Al-Mawadim districts of Taiz Governorate killed one child and wounded five civilians, including three children. In a separate incident, a Houthi missile strike hit the Al-Shamasi neighborhood of Taiz city, inflicting structural damage on private residential property. According to local siege affairs officials, civilian deaths and injuries from crossfire, sniper attacks, and artillery strikes have escalated into a daily occurrence in Taiz Governorate over the past two months of military confrontation.",
+        "verified_figures": [
+          "1 child killed",
+          "5 civilians wounded (including 3 children)"
+        ],
+        "sources": [
+          {
+            "name": "يمن مونيتور",
+            "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/189996"
+          }
+        ]
+      },
+      {
+        "headline": "Iran — Influenza B Outbreak Forces Widespread School Closures",
+        "score": 3.5,
+        "body": "An outbreak of influenza B has led Iranian authorities to temporarily close schools for one to two days across 27 of the country's 32 provinces to curb viral transmission. The respiratory virus has resulted in at least 10 confirmed deaths during the current autumn and winter period. Medical experts warn that influenza B can cause severe respiratory complications, while public health containment efforts and healthcare delivery remain constrained by economic pressure and ongoing sanctions imposed by the United States.",
+        "verified_figures": [
+          "At least 10 deaths recorded",
+          "Schools closed in 27 of 32 provinces"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Venezuela — Major Earthquakes Cause Mass Casualties and Widespread Destruction",
+        "score": 9.5,
+        "body": "Two magnitude 7.2 and 7.5 earthquakes that struck Venezuela a week ago have resulted in nearly 3,000 reported deaths, according to national authorities. Emergency workers continue rescue operations amidst collapsed buildings, though prospects for locating survivors under the rubble have significantly diminished. Tens of thousands of people remain missing following the disaster, which severely impacted urban areas including La Guaira.",
+        "verified_figures": [
+          "Nearly 3,000 dead",
+          "Tens of thousands missing"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/venezuela-earthquakes-trigger-widening-crisis/g-77802771"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Mass Gang Attack Kills Dozens and Triggers Mass Abduction in Kenscoff",
+        "score": 7.5,
+        "body": "Armed gang members killed at least 47 people, including five children, and kidnapped over 50 others in Kenscoff, on the outskirts of Port-au-Prince. The United Nations confirmed the attack, marking one of the largest mass abductions in Haiti in recent years. A gang leader publicly threatened to execute all hostages if national police injure or kill gang members during rescue efforts.",
+        "verified_figures": [
+          "At least 47 people killed",
+          "At least 5 children killed",
+          "More than 50 people kidnapped"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Security Forces Launch Joint Offensive with Salvadoran Troops in Carrefour",
+        "score": 5.5,
+        "body": "Haitian national police and military forces, supported by 2,500 Salvadoran soldiers deployed under an international force, launched an anti-gang operation in Carrefour, southwest of Port-au-Prince. Security personnel successfully retook control of critical infrastructure, including a power plant and Haiti's Coast Guard headquarters, from armed groups that had controlled the municipality for years. Concerns persist regarding the long-term capacity of authorities to hold recaptured territories.",
+        "verified_figures": [
+          "2,500 Salvadoran soldiers deployed"
+        ],
+        "sources": [
+          {
+            "name": "Jamaica Observer",
+            "url": "https://www.jamaicaobserver.com/2026/12/06/el-salvador-action-haitian-gangs-spurs-hope-raises-questions/"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador — Intense El Nino Rains Trigger Fatal Flooding and Landslides",
+        "score": 3.5,
+        "body": "Heavy downpours linked to an intensifying El Nino weather pattern caused severe flooding and landslides along Ecuador's coast. National emergency services reported at least one death and three people missing due to the heavy rains, which worsened over the weekend. Experts expect El Nino activity to peak between December and January.",
+        "verified_figures": [
+          "At least 1 person dead",
+          "3 people missing"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak Tops 6,000 Deaths as Candidate Vaccine Trial Begins",
+        "score": 9.0,
+        "body": "Africa's ongoing Ebola outbreak, driven by the Bundibugyo virus species, has reached 12,515 confirmed cases and 6,166 deaths, according to the Africa Centres for Disease Control and Prevention. While containment has progressed in Nigeria and Kenya, active transmission persists in the Democratic Republic of the Congo. In response to the DRC's 17th outbreak, human trials for the candidate vaccine ChAdOx1 BDBV launched in Ituri province. Oxfam highlighted that severe reductions in water, sanitation, and hygiene funding severely weakened community health worker networks and sanitation infrastructure, contributing to nearly 800 deaths in the country.",
+        "verified_figures": [
+          "12,515 confirmed cases",
+          "6,166 deaths",
+          "49.3% case fatality rate",
+          "3,501 patients cured",
+          "nearly 800 Ebola deaths linked to WASH cuts",
+          "25% of toilets usable in assessed areas",
+          "90% reduction in active community health workers"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://edition.mv/world/56297?ref=article-more-on"
+          },
+          {
+            "name": "Xinhua",
+            "url": "https://freepresskashmir.news/2026/12/05/ebola-outbreak-tops-12500-cases-as-africa-cdc-warns-of-continuing-spread/"
+          }
+        ]
+      },
+      {
+        "headline": "South Sudan — Escalating Violence and Abductions Target Humanitarian Workers",
+        "score": 7.0,
+        "body": "Insecurity and operational restrictions are increasingly hindering humanitarian operations in South Sudan, according to the United Nations Office for the Coordination of Humanitarian Affairs. At least 42 aid workers have been killed in the country since January, including three in November. Furthermore, 14 humanitarian personnel, among them nine contractors, were abducted during November. The sustained violence and movement constraints pose significant risks to humanitarian staff and severely impede the delivery of critical aid to affected populations across the country.",
+        "verified_figures": [
+          "42 aid workers killed since January",
+          "3 aid workers killed in November",
+          "14 humanitarian personnel abducted in November",
+          "9 contractors abducted"
+        ],
+        "sources": [
+          {
+            "name": "Addis Standard",
+            "url": "https://addisstandard.com/brief/n-61768/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian Strikes Kill 12 and Target Key Infrastructure",
+        "score": 7.5,
+        "body": "Russian military attacks across Ukraine have killed at least 12 people and targeted a key dam, threatening essential civilian infrastructure and local safety. In Zaporizhzhia, Russian drones struck a public gathering near a Christmas tree in the city's main square, injuring five people, including two young children. Strikes impacting civilian areas and critical infrastructure continue to disrupt basic services and endanger non-combatants across affected Ukrainian regions.",
+        "verified_figures": [
+          "12 killed",
+          "5 injured (including 2 children)"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Humanitarian Ceasefire Facilitates Evacuations and Aid Delivery in Oleshky",
+        "score": 5.5,
+        "body": "A six-day humanitarian ceasefire in occupied Oleshky, southeastern Ukraine, enabled the evacuation of approximately 700 to 800 civilians. The temporary pause also allowed for the delivery of tens of tons of emergency relief, including food, drinking water, medicine, hygiene supplies, and generator fuel to local residents. However, reports indicate that Russian forces used the temporary arrangement to reinforce military positions in the area.",
+        "verified_figures": [
+          "700 to 800 civilians evacuated"
+        ],
+        "sources": [
+          {
+            "name": "Limapagi",
+            "url": "https://www.limapagi.id/en/melania-trump-ukraine-ceasefire"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan — Mass Poverty Worsens Amid Displacement and Escalating Child Casualties",
+        "score": 8.0,
+        "body": "A new United Nations report indicates that 28 million people in Afghanistan were living in poverty in 2025, driven by the return of 2.9 million Afghans, persistent drought, and declining foreign assistance. The returns pushed an additional 1.4 million people into hardship. Simultaneously, UNICEF reported that at least 27 children were killed and 136 injured across Kandahar, Khost, and Paktia provinces over a 72-hour period, amidst broader conflict that killed more than 1,000 civilians over the past month.",
+        "verified_figures": [
+          "28 million people in poverty",
+          "2.9 million Afghans returned",
+          "1.4 million additional people pushed into hardship",
+          "at least 27 children killed in past 72 hours",
+          "136 children injured",
+          "more than 1,000 civilians killed in past month"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Scores Killed in Papua Independence Movement Unrest",
+        "score": 7.0,
+        "body": "Indonesian police reported that at least 62 people were killed during two days of violent clashes linked to an independence movement in the Papua region. The fatal unrest has been fueled by longstanding independence claims alongside rising cost-of-living pressures. The situation highlights worsening protection risks and security concerns for communities in the impacted area.",
+        "verified_figures": [
+          "at least 62 people killed"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Junta Escalates Airstrikes on Civilian Infrastructure",
+        "score": 6.0,
+        "body": "Myanmar's military junta has escalated airstrikes targeting hospitals and civilian infrastructure in rebel-controlled territories over the past two years, drawing widespread allegations of war crimes and international sanctions. Despite international censure, junta chief Min Aung Hlaing has maintained diplomatic engagements in Naypyidaw with foreign officials as multiple foreign governments move to re-establish diplomatic and business ties.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Gulf Times",
+            "url": "https://www.gulf-times.com/article/739587/opinion/myanmar-junta-makes-diplomatic-gains-despite-escalating-airstrikes-on-civilians"
+          }
+        ]
+      },
+      {
+        "headline": "Pakistan — Eight Hostages Killed in Balochistan Mining Camp Attack",
+        "score": 4.5,
+        "body": "Armed militants attacked the Reko Diq copper-gold mining project operated by Barrick Mining in Balochistan, taking dozens of hostages. Eight hostages were killed in the incident, including five Pakistani nationals, two South Africans, and one Australian, while one Australian survived. Pakistani authorities subsequently reported that all of the attackers were killed following the siege.",
+        "verified_figures": [
+          "8 hostages killed",
+          "3 foreign nationals killed",
+          "5 Pakistani nationals killed",
+          "1 Australian killed",
+          "2 South Africans killed"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo / Africa — Ebola Outbreak Tops 12,500 Cases",
+        "score": 9.0,
+        "body": "The Africa Centres for Disease Control and Prevention reported that an ongoing Ebola outbreak, caused by the Bundibugyo virus, has infected 12,515 people and killed 6,166 across Africa, representing a 49.3% case fatality rate. Virus transmission remains complex and ongoing in the Democratic Republic of the Congo, while containment efforts show progress in Nigeria and Kenya. Approximately 3,501 patients have recovered. Officials noted Nigeria could declare an end to its outbreak by December 7 if no new confirmed cases emerge.",
+        "verified_figures": [
+          "12,515 confirmed cases",
+          "6,166 deaths",
+          "49.3% case fatality rate",
+          "3,501 patients cured"
+        ],
+        "sources": [
+          {
+            "name": "Free Press Kashmir",
+            "url": "https://freepresskashmir.news/2026/12/05/ebola-outbreak-tops-12500-cases-as-africa-cdc-warns-of-continuing-spread/"
+          }
+        ]
+      },
+      {
+        "headline": "Nepal / Tibet — Flash Floods Kill Over 150 in Remote Valleys",
+        "score": 8.0,
+        "body": "Flash floods sweeping through remote valleys in Nepal and Tibet have killed at least 157 people, with hundreds more reported missing. Nepali police confirmed the recovery of 157 bodies and stated that emergency operations are underway to evacuate families from high-risk flood areas to safer locations. Nepal Prime Minister Balendra Shah stated that the government is taking full responsibility for rescue efforts, medical treatment, food, and shelter for affected residents.",
+        "verified_figures": [
+          "157 bodies recovered"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/nepal-tibet-china-flood-river-mudslide/a-78505576"
+          }
+        ]
+      },
+      {
+        "headline": "Nepal — Death Toll from August Floods Exceeds 5,000 Following Official Declarations",
+        "score": 7.5,
+        "body": "The official death toll from floods that struck Nepal in August has risen above 5,000 after the country's National Disaster Risk Reduction and Management Authority officially declared dead 3,915 people previously listed as missing. Authorities stated the decision allows families to obtain death certificates, conduct last rites, claim insurance, and settle legal affairs. The declared deceased include 623 foreign nationals from 19 countries.",
+        "verified_figures": [
+          "death toll above 5,000",
+          "3,915 missing people declared dead",
+          "623 foreign nationals among the missing"
+        ],
+        "sources": [
+          {
+            "name": "Egypt Independent",
+            "url": "https://www.egyptindependent.com/thousands-missing-after-nepals-catastrophic-august-floods-officially-declared-dead/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Kenscoff, Haiti",
+      "score": 7.5,
+      "trigger": "A gang leader execution threat may be triggered if national police or international forces attempt rescue operations that injure or kill gang members.",
+      "potential_impact": "More than 50 abducted hostages risk summary execution, significantly compounding recent civilian casualties in Port-au-Prince suburbs.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+        }
+      ]
+    },
+    {
+      "location": "Oleshky, Ukraine",
+      "score": 6.0,
+      "trigger": "Russian military forces could launch renewed offensive strikes using military positions reinforced during the temporary six-day humanitarian ceasefire.",
+      "potential_impact": "Remaining civilian residents could face intense shelling and complete disruption of emergency aid deliveries following the humanitarian pause.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Limapagi",
+          "url": "https://www.limapagi.id/en/melania-trump-ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "location": "Coastal Ecuador",
+      "score": 4.5,
+      "trigger": "Continued intensification of atmospheric El Nino weather patterns may generate additional heavy downpours over saturated coastal terrain.",
+      "potential_impact": "Heightened risks of secondary flash floods and severe landslides threaten to cause further civilian displacement and casualties.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Xinhua English World"
+    ],
+    "all_sources": [
+      {
+        "name": "DW.com",
+        "count": 4
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 2
+      },
+      {
+        "name": "Limapagi",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Addis Standard",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "Egypt Independent",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "Free Press Kashmir",
+        "count": 1
+      },
+      {
+        "name": "Gulf Times",
+        "count": 1
+      },
+      {
+        "name": "Jamaica Observer",
+        "count": 1
+      },
+      {
+        "name": "NewsCord",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "Xinhua",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      },
+      {
+        "name": "يمن مونيتور",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1023,
+      "sources_cited": 19
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
