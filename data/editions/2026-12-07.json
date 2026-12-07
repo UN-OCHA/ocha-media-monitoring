@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-07",
+  "printed_time": "6:21 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Escalating armed violence in the Democratic Republic of the Congo has severely disrupted response efforts for an Ebola outbreak that has killed over 6,200 people.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Escalating fighting in Afghanistan killed at least 27 children within 72 hours and over 1,000 civilians in the past month as Taliban forces captured six regional capitals.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 3,
+      "text": "Severe El Niño-driven flooding and landslides killed at least 36 people and impacted over 151,000 in Ecuador and Peru, heightening mass displacement risks.",
+      "region": "Americas"
+    },
+    {
+      "rank": 4,
+      "text": "The United Nations launched a $37 billion humanitarian appeal for 2027 to assist 148 million people across 41 countries amid growing health epidemics, climate disasters, and armed conflicts.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 5,
+      "text": "Severe winter weather flooded over 20,000 displacement tents in Gaza, leaving 1.36 million people without cold protection as military strikes continue.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "An uncontainable Ebola epidemic in the Democratic Republic of the Congo has claimed over 6,200 lives as ongoing armed attacks target response teams and healthcare personnel.",
+    "label": "AFRICA — Ebola Outbreak & Severe Insecurity"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "OPT/Gaza — Flooding submerges 20,000 tents as airstrikes continue",
+        "score": 7.5,
+        "body": "Severe winter weather and heavy rainfall have flooded over 20,000 tents in displacement camps across Gaza, severely impacting displaced families. Approximately 1.36 million people, or 65 percent of Gaza's population, remain without adequate protection against winter cold, while more than 2,000 damaged structures face risk of collapse. Concurrently, military strikes continue in the enclave. An Israeli air attack targeted the Sheikh Radwan neighborhood in Gaza City, killing at least two Palestinians and wounding several others, while additional strikes were reported on residential property.",
+        "verified_figures": [
+          "at least 20,000 tents flooded",
+          "1.36 million people without cold protection",
+          "2,000 damaged buildings at risk of collapse",
+          "at least 2 Palestinians killed in Sheikh Radwan attack"
+        ],
+        "sources": [
+          {
+            "name": "جريدة القدس",
+            "url": "https://alquds.com/en/posts/283331-two-martyrs-in-an-occupation-raid-on-gaza-and-warnings-of-displaced-persons"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Cholera spreads in displacement camps amid severe aid funding shortfalls",
+        "score": 7.0,
+        "body": "Cholera is spreading through displacement camps in northern Yemen, including sites in Amran province, as humanitarian agencies face severe funding shortfalls. Western donor cuts and sanctions on Houthi authorities have forced several aid organizations to withdraw or reduce operations in the region. The Norwegian Refugee Council confirmed cases across three camps where it maintains operations. Nationwide, over 20 million people require urgent humanitarian assistance amid escalating conflict and rising food and supply costs.",
+        "verified_figures": [
+          "cholera cases reported in 3 displacement camps in Amran province",
+          "more than 20 million people requiring emergency aid"
+        ],
+        "sources": [
+          {
+            "name": "RFI",
+            "url": "https://www.rfi.fr/en/international/20261206-cholera-fears-grow-in-yemen-displacement-camps-as-aid-groups-run-short-of-funds"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Ecuador & Peru — El Niño Floods Cause Fatalities and Heighten Displacement Risks",
+        "score": 7.5,
+        "body": "Heavy rains and severe flooding linked to the El Niño climate phenomenon have caused widespread damage across Ecuador and neighboring Peru. Ecuador’s National Secretariat for Risk Management reported 36 deaths nationwide and 151,171 people impacted by floods and mudslides since late August. Recent incidents include a landslide that killed five children and coastal flooding that caused at least three deaths. The International Organization for Migration warned that displacement risks in Ecuador and Peru are escalating rapidly, with meteorologists projecting intense rainfall to persist through February 2027.",
+        "verified_figures": [
+          "36 deaths nationwide in Ecuador",
+          "151,171 people impacted",
+          "5 children killed in landslide",
+          "at least 3 deaths from coastal flooding"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — State Forces Retake Key Sites Amid Persistent Gang Control",
+        "score": 6.5,
+        "body": "Joint operations by Haitian and Salvadoran security forces have recaptured key infrastructure in Port-au-Prince, including the National Penitentiary, a power plant, and coast guard headquarters. In addition, the Hospital of the State University of Haiti partially reopened an annex on 2 December. The National Penitentiary, empty of inmates since being overrun in 2024, will be used as a military advance post. Despite these advances and reported reductions in gunfire in some districts, armed gangs continue to control an estimated 70 percent of the capital.",
+        "verified_figures": [
+          "gangs control about 70% of Port-au-Prince"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/haiti-gangs-forces-police-soldiers-salvador-bukele-8243e4d3c2fbf32054c9465be115b594"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola outbreak worsens amid armed attacks on health workers",
+        "score": 9.0,
+        "body": "The World Health Organization warned that escalating armed violence in the Democratic Republic of the Congo is severely disrupting efforts to contain an Ebola outbreak. According to WHO figures, the epidemic has killed 6,209 people out of 12,550 confirmed cases across eight provinces since mid-May. Insecurity has directly impacted response operations, highlighted by an armed attack that killed two drivers transporting supplies for WHO. Officials cautioned that continued conflict makes controlling the virus nearly impossible, especially as no vaccine or specific treatment exists for the responsible Bundibugyo strain.",
+        "verified_figures": [
+          "6,209 deaths",
+          "12,550 confirmed cases",
+          "2 drivers killed",
+          "3,512 recoveries"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/congo-ebola-supplies-attack-deaths-cc38471dfc25c1f567fcf495b80f7111"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/c69vw0vj8v13o"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Drone strike kills at least 23 civilians in West Kordofan",
+        "score": 7.5,
+        "body": "A drone strike targeting a passenger bus between Al-Muglad and Al-Debab in West Kordofan state killed at least 23 civilians, according to the Emergency Lawyers monitoring group. The victims included five children and five women, with reports indicating that most belonged to the same family. The attack took place in an area controlled by the Rapid Support Forces (RSF). An RSF-affiliated group noted that the death toll could rise to 30.",
+        "verified_figures": [
+          "23 civilians killed",
+          "5 children killed",
+          "5 women killed"
+        ],
+        "sources": [
+          {
+            "name": "جريدة القدس",
+            "url": "https://alquds.com/en/posts/283323-massacre-in-west-kordofan-23-civilians-killed-in-drone-strike-targeting-a"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Massive Russian Drone Assault Injures 23 in Zaporizhzhia",
+        "score": 6.0,
+        "body": "Russian forces launched a large-scale aerial offensive against Ukraine overnight, deploying 127 attack drones, including 54 rocket-powered units. Ukrainian Air Defense Forces successfully intercepted and destroyed 117 of the incoming drones. Strikes and falling debris hit multiple areas, with impacts recorded across six different locations and debris falling in five sites. The attacks resulted in at least 23 people injured in Zaporizhzhia. Russian forces reportedly launched a combination of Shahed, Gerber, and Parodiya drones from multiple locations, including Orel, Millerovo, Primorsko-Akhtarsk, and occupied Crimea.",
+        "verified_figures": [
+          "23 people injured",
+          "127 attack drones launched",
+          "117 drones intercepted"
+        ],
+        "sources": [
+          {
+            "name": "Inkorr",
+            "url": "https://inkorr.com/en/amp/rosia-atakuvala-ukrainu-127-udarnimi-bezpilotnikami-zsu-zneskodili-117-droniv-postrazdali-23-ludini-u-zaporizzi-357807"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan — UNICEF Reports Child Casualties Amid Escalating Conflict",
+        "score": 8.0,
+        "body": "UNICEF reported that at least 27 children were killed and 136 injured across Kandahar, Khost, and Paktia provinces over a 72-hour period due to escalating conflict. The agency noted that more than 1,000 civilians were killed nationwide in the past month as Taliban forces seized control of six regional capitals. The developments highlight deteriorating child protection risks and severe civilian harm resulting from the active fighting.",
+        "verified_figures": [
+          "at least 27 children killed",
+          "136 children injured",
+          "more than 1,000 civilians killed"
+        ],
+        "sources": [
+          {
+            "name": "وكالة أنباء المرأة",
+            "url": "https://jinhaagency.com/en/actual/unicef-at-least-27-children-killed-in-past-72-hours-in-afghanistan-16037?page=608"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Unrest Linked to West Papua Independence Demands Leaves 64 Dead and 11,000 Displaced",
+        "score": 7.5,
+        "body": "At least 64 people were killed, 69 injured, and more than 11,000 displaced following violent unrest linked to West Papua independence demands in eastern Indonesia. According to national police spokesperson Johnny Eddison, 62 of the fatalities occurred in the Papua region, including 39 in the city of Wamena, while two students were killed in Kendari, Sulawesi. The violence followed an attack on student accommodation in Kendari and coincided with independence demonstrations.",
+        "verified_figures": [
+          "at least 64 people killed",
+          "69 injured",
+          "more than 11,000 displaced"
+        ],
+        "sources": [
+          {
+            "name": "ShiaWaves",
+            "url": "https://shiawaves.com/english/indonesia/147988-indonesia-at-least-64-killed-and-more-than-11000-displaced-in-violence-linked-to-west-papua-independence-demands/"
+          }
+        ]
+      },
+      {
+        "headline": "Asia-Pacific — FAO Warns of Rising Food Insecurity Across Six Countries",
+        "score": 5.5,
+        "body": "The Food and Agriculture Organization (FAO) warned of expanding acute food insecurity across six Asian nations: Afghanistan, Bangladesh, Myanmar, Pakistan, the Philippines, and Sri Lanka. The agency requested $490 million to support 19.5 million people in 2027 to protect and restore food production. According to the FAO, the number of people facing acute food insecurity has more than doubled over the past decade, while international funding for food assistance declined by 59 percent between 2022 and 2025.",
+        "verified_figures": [
+          "$490 million funding requested",
+          "19.5 million people targeted for assistance",
+          "humanitarian funding for food assistance fell by 59 percent"
+        ],
+        "sources": [
+          {
+            "name": "8AM Media",
+            "url": "https://8am.media/eng/fao-reports-food-insecurity-afghanistan-five-countries/"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — First Confirmed Mpox Case Triggers Nationwide Port Health Alerts",
+        "score": 3.5,
+        "body": "Health authorities in Bangladesh issued health alerts across all land, sea, and air entry points following the confirmation of the country's first mpox case. Health and Family Welfare Minister Sardar Md. Sakhawat Hossain stated that the infected individual is a 50-year-old expatriate who recently returned from Saudi Arabia. Government officials confirmed that public health monitoring has been heightened at all ports of entry to screen for potential infections.",
+        "verified_figures": [
+          "1 confirmed mpox case"
+        ],
+        "sources": [
+          {
+            "name": "A News",
+            "url": "https://www.anews.com.tr/health/2026/12/06/bangladesh-issues-health-alerts-at-all-ports-after-1st-mpox-case-confirmed/amp"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of Congo — Ebola Outbreak Kills Over 6,200",
+        "score": 9.0,
+        "body": "More than 6,200 people have died and 12,550 confirmed cases have been recorded in the Democratic Republic of Congo since an Ebola outbreak began in May, according to the World Health Organization. Currently, 1,194 patients are receiving isolated treatment in dedicated facilities. The rapid spread has raised severe concerns of a humanitarian crisis. Separately, health authorities in Australia are isolating and testing a returned traveller from DRC presenting with non-specific symptoms, though officials assess the risk to the public as negligible.",
+        "verified_figures": [
+          "6,200+ deaths",
+          "12,550 confirmed cases",
+          "1,194 patients in isolated treatment"
+        ],
+        "sources": [
+          {
+            "name": "The Mirror",
+            "url": "https://www.mirror.co.uk/news/uk-news/ebola-outbreak-sparks-fears-human-37949936"
+          }
+        ]
+      },
+      {
+        "headline": "Global — UN Launches $37 Billion Humanitarian Appeal for 2027",
+        "score": 7.5,
+        "body": "The United Nations Office for the Coordination of Humanitarian Affairs announced a $37 billion global appeal for 2027 to assist 148 million people across 41 countries. The plan aims to reach 13 million more people than previous targets, reflecting a $4 billion increase in required funding. UN officials cited escalating health emergencies, including the Ebola epidemic, El Niño-driven climate disasters, and persistent conflicts as major drivers of rising humanitarian needs, amid falling donor funding and increased operational costs.",
+        "verified_figures": [
+          "$37 billion requested",
+          "148 million people targeted across 41 countries",
+          "13 million increase in target population"
+        ],
+        "sources": [
+          {
+            "name": "Modern Diplomacy",
+            "url": "https://moderndiplomacy.eu/2026/12/07/un-seeks-37-billion-for-2027-as-ebola-outbreak-and-el-nino-intensify-global-humanitarian-crisis/"
+          }
+        ]
+      },
+      {
+        "headline": "Global — WHO Reports Over 3,000 Cholera Deaths Year-to-Date",
+        "score": 7.0,
+        "body": "More than 3,000 people have died from cholera globally since the start of the year, with nearly 90 percent of fatalities recorded in Africa, according to the World Health Organization. Although deaths have dropped from nearly 7,900 recorded last year, WHO officials warned that active El Niño weather conditions could fuel further outbreaks. The agency maintained that its goal of cutting global cholera cases by 90 percent by 2030 remains achievable.",
+        "verified_figures": [
+          "3,000+ deaths this year",
+          "nearly 90% of deaths in Africa",
+          "nearly 7,900 deaths last year"
+        ],
+        "sources": [
+          {
+            "name": "NST Online",
+            "url": "https://www.nst.com.my/amp/lifestyle/heal/2026/12/1593783/who-cholera-killed-more-3000-year"
+          }
+        ]
+      },
+      {
+        "headline": "Nepal — Flood Recovery Lags 100 Days After Mass-Casualty Disasters",
+        "score": 6.0,
+        "body": "Flood survivors in Nepal are expressing growing frustration over delayed relief and recovery support 100 days after severe inundations killed thousands of people. Humanitarian assistance and government aid have reportedly failed to reach many affected communities in a timely manner, leaving disaster victims without adequate shelter or basic services months after the events.",
+        "verified_figures": [
+          "thousands killed"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/nepal-floods-recovery-100-days-12a58478834ab37af1a3f386a0a5ed7a"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Ecuador and Peru",
+      "score": 7.5,
+      "trigger": "Persistent heavy rainfall projected by meteorologists through February could spark additional severe landslides and coastal flooding across low-lying zones.",
+      "potential_impact": "Widespread destruction of civilian infrastructure, increased mortality, and rapidly escalating long-term displacement across affected provinces.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEJGendsWnlfLUxCTm9kZTZaNFF4VlRydG05VUpiNXpmcl82S2tIUXJTTHRfR19SbndkZk1fb3p5QUxDMk1EZnVHUWljaThVMTZxaUtReXF3RTVNRVk0S1lRQ0l1MFJ2RTFrcThtN3pIMElHdm5yZzdtTzhkUW4tbmQxeHJWRHA2NzVyWHMzVl96UTdaQ0hMdGVpcTlBbFVpRHVVYTJCWQ?oc=5&hl=en-US&gl=US&ceid=US:en"
+        }
+      ]
+    },
+    {
+      "location": "Amran Province, Yemen",
+      "score": 7.0,
+      "trigger": "Further withdrawal of aid agencies caused by donor budget cuts and sanctions could completely halt essential water and sanitation interventions in displacement camps.",
+      "potential_impact": "Rapid acceleration of cholera outbreaks among vulnerable displaced populations within a broader humanitarian crisis affecting 20 million people.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/en/international/20261206-cholera-fears-grow-in-yemen-displacement-camps-as-aid-groups-run-short-of-funds"
+        }
+      ]
+    },
+    {
+      "location": "Port-au-Prince, Haiti",
+      "score": 6.5,
+      "trigger": "State security operations expanding outward from recaptured infrastructure could spark intense armed confrontations with criminal groups controlling 70 percent of the capital.",
+      "potential_impact": "Heightened risk of civilian crossfire casualties, renewed urban displacement, and disruptions to recently reopened health services.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/haiti-gangs-forces-police-soldiers-salvador-bukele-8243e4d3c2fbf32054c9465be115b594"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Associated Press",
+      "BBC"
+    ],
+    "all_sources": [
+      {
+        "name": "Associated Press",
+        "count": 6
+      },
+      {
+        "name": "RFI",
+        "count": 2
+      },
+      {
+        "name": "جريدة القدس",
+        "count": 2
+      },
+      {
+        "name": "8AM Media",
+        "count": 1
+      },
+      {
+        "name": "A News",
+        "count": 1
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "Inkorr",
+        "count": 1
+      },
+      {
+        "name": "Modern Diplomacy",
+        "count": 1
+      },
+      {
+        "name": "NST Online",
+        "count": 1
+      },
+      {
+        "name": "ShiaWaves",
+        "count": 1
+      },
+      {
+        "name": "The Mirror",
+        "count": 1
+      },
+      {
+        "name": "وكالة أنباء المرأة",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "Published-source links: 3/3 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1155,
+      "sources_cited": 12
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
