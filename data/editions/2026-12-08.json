@@ -1,0 +1,484 @@
+{
+  "date": "2026-12-08",
+  "printed_time": "6:20 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Escalating armed conflict and targeted attacks against health personnel in eastern Democratic Republic of the Congo threaten to collapse response efforts against an Ebola outbreak that has killed over 6,200 people.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Severe winter weather in the Gaza Strip damaged or flooded over 103,600 tents, leading authorities to declare more than 1,000 displacement sites as disaster areas.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "A polio outbreak in Syria's Deir ez-Zor province triggered a national health emergency, prompting severe concerns over potential cross-border transmission into northern Lebanon.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "El Niño-driven drought and funding cuts to humanitarian aid operations are exacerbating acute food insecurity and displacement across Sudan's Darfur region and eastern Chad.",
+      "region": "Africa"
+    },
+    {
+      "rank": 5,
+      "text": "Prolonged drought, reduced international aid, and the arrival of 2.9 million returnees in 2025 have driven an estimated 28 million people into poverty in Afghanistan.",
+      "region": "Asia-Pacific"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "Escalating armed conflict and targeted attacks against health workers in eastern Democratic Republic of the Congo threaten to render the containment of an Ebola outbreak that has claimed over 6,200 lives nearly impossible.",
+    "label": "AFRICA — DRC Ebola Crisis"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "OPT/Gaza — Severe weather damages over 100,000 displacement tents",
+        "score": 8.0,
+        "body": "Severe winter weather featuring strong winds and rain heavily damaged or flooded makeshift shelters across the Gaza Strip. Authorities declared more than 1,000 displacement sites disaster areas after at least 103,600 tents were damaged or inundated. The severe weather has directly affected hundreds of thousands of displaced Palestinians living in temporary settlements, compounding precarious humanitarian conditions.",
+        "verified_figures": [
+          "103,600 tents flooded or damaged",
+          "more than 1,000 displacement sites declared disaster areas"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+          }
+        ]
+      },
+      {
+        "headline": "Syria/Lebanon — Polio outbreak triggers health emergency and cross-border spread concerns",
+        "score": 7.5,
+        "body": "Syrian health authorities declared a national health emergency after a polio outbreak in eastern Deir ez-Zor province caused paralysis in three unvaccinated children. The situation has prompted severe concerns in neighbouring Lebanon over potential cross-border transmission, particularly in northern regions like Akkar. Population displacement and ongoing movement across the border threaten to exacerbate disease risks amid fragile health infrastructure in both countries.",
+        "verified_figures": [
+          "3 unvaccinated children developed paralysis"
+        ],
+        "sources": [
+          {
+            "name": "Euronews.com",
+            "url": "https://www.euronews.com/2026/12/07/syrias-polio-outbreak-revives-fears-of-cross-border-epidemics-in-northern-lebanon"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — UN assessment shows 69% of newly displaced face food insecurity",
+        "score": 7.0,
+        "body": "A joint assessment by the World Food Programme and humanitarian partners revealed that 69% of newly displaced people in Yemen suffer from moderate or severe food insecurity, with 13% experiencing severe food insecurity. Ongoing military clashes, restrictions on movement and supplies, and worsening economic distress continue to heighten hunger risks among displaced families across affected regions.",
+        "verified_figures": [
+          "69% of newly displaced people suffer from moderate or severe food insecurity",
+          "13% of newly displaced suffer from severe food insecurity"
+        ],
+        "sources": [
+          {
+            "name": "يمن مونيتور",
+            "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/190183"
+          }
+        ]
+      },
+      {
+        "headline": "Saudi Arabia/Yemen — Cross-border strikes cause civilian casualties in Yemeni provinces",
+        "score": 6.5,
+        "body": "Yemen's Houthi movement struck targets in Saudi Arabia, hitting a landmark skyscraper in Riyadh and a power plant on Farasan Island in the Red Sea. Retaliatory Saudi air raids in Yemen reportedly killed nine people, including two restaurant workers in a dawn raid on a market in Sanaa, alongside seven deaths reported across Taiz, Dhaleh, and Ibb provinces.",
+        "verified_figures": [
+          "9 people killed in air raids in Yemen"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Ecuador & Peru — Severe El Niño Floods and Deadly Landslide Increase Displacement Risks",
+        "score": 6.0,
+        "body": "Heavy rainfall and severe flooding driven by El Niño have impacted Ecuador and Peru, raising concerns over mounting displacement risks across Latin America. In northwest Ecuador, a landslide triggered by heavy rains buried a residential home in the rural community of Nuevo Israel, killing at least five children from the same family. Search and rescue crews extracted other family members from the rubble. The International Organization for Migration warned that recurring floods and failed harvests threaten vulnerable populations with sudden loss of shelter and livelihoods, calling for urgent investments in disaster preparedness and emergency response.",
+        "verified_figures": [
+          "at least 5 children killed"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Security Operations Allow Displaced Residents to Inspect Homes Reclaimed from Gangs",
+        "score": 5.5,
+        "body": "Joint operations by Haitian police, military personnel, and a United Nations-backed gang suppression force have reclaimed several gang-controlled areas in Port-au-Prince, including the Tabarre district. Reduced gunfire has allowed some Haitians displaced by gang violence to revisit neighborhoods such as Truittier after up to three years of displacement to clear debris and inspect damaged property. Despite improved security conditions in these pockets, many displaced residents report reluctance to permanently resettle, citing concerns that armed groups may re-establish control if security forces subsequently withdraw.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "WRAL",
+            "url": "https://www.wral.com/news/ap/8243e-haitians-dare-to-dream-of-new-life-as-forces-sharpen-attacks-on-gangs/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Armed conflict and attacks on responders threaten Ebola containment",
+        "score": 9.0,
+        "body": "Escalating armed conflict and targeted attacks against health personnel in the eastern Democratic Republic of the Congo are threatening efforts to contain a massive Ebola outbreak. Violence and mass displacement in North Kivu and Ituri have disrupted contact tracing and forced staff evacuations, while two response drivers were killed in an attack. World Health Organization officials warn that continued violence could make containing the virus nearly impossible. The outbreak has killed over 6,200 people since May, with total cases exceeding 9,000.",
+        "verified_figures": [
+          "more than 6,200 deaths",
+          "more than 9,000 total cases",
+          "2 response drivers killed"
+        ],
+        "sources": [
+          {
+            "name": "DNE Africa",
+            "url": "https://africa.dailynewsegypt.com/congo-ebola-outbreak-violence-who/"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan / Chad — Drought and aid reductions worsen food crisis and displacement",
+        "score": 7.5,
+        "body": "Severe rainfall deficits linked to El Niño are devastating harvests across Sudan, worsening food insecurity and driving displacement within Darfur and into neighboring eastern Chad. Families escaping violence and hunger face severe reductions in humanitarian food assistance due to funding shortfalls. Médecins Sans Frontières reports rising malnutrition admissions in its facilities, warning that anticipated climate shocks in mid-2027 could further deepen hunger during upcoming lean seasons without urgent donor funding.",
+        "verified_figures": [
+          "rising malnutrition admissions"
+        ],
+        "sources": [
+          {
+            "name": "prezly.msf.org.uk",
+            "url": "https://prezly.msf.org.uk/sudan-hunger-drives-displacement-along-with-conflict-as-drought-and-aid-cuts-worsen-malnutrition-in-darfur-and-eastern-chad"
+          }
+        ]
+      },
+      {
+        "headline": "Somalia — Opposition-aligned forces seize control of Baidoa following deadly clashes",
+        "score": 6.8,
+        "body": "Heavy clashes between Somali federal forces and opposition-aligned fighters in Baidoa have left at least 40 people dead. Forces loyal to former South West State President Abdiaziz Hassan Mohamed Laftagareen reportedly took control of most of the region's largest city following the deadly violent outbreak. The clashes raise significant protection concerns for local residents and threaten to destabilize the South West region.",
+        "verified_figures": [
+          "at least 40 people killed"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/AddisstandardEng/posts/daily_brief-opposition-aligned-forces-take-control-of-most-of-somalias-baidoa-af/1601733318658565/"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Country declared Ebola-free following 42 days without new cases",
+        "score": 2.0,
+        "body": "Health authorities in Nigeria have officially declared the nation free of Ebola after recording 42 consecutive days without any new confirmed cases. The development marks a successful containment period for the country, even as neighboring regions in Central Africa continue to manage large-scale transmission and response challenges.",
+        "verified_figures": [
+          "42 days with no new infections"
+        ],
+        "sources": [
+          {
+            "name": "Africanews",
+            "url": "https://www.africanews.com/2026/12/07/nigeria-declares-ebola-free-status-after-42-days-with-no-new-infections//"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/nigeria-ebola-no-new-infections-a3a985a148a4c1dc53598f05b498b763"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shut...",
+        "score": 6.5,
+        "body": "President Donald Trump threatened to pull US troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown. Ukrainian President Volodymyr Zelensky on Tuesday hosts an international civil defence summit in Finland aimed at drumming up European support after confirming he had not been invited to next week's G20 summit in the US. Follow our liveblog for the latest updates.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+          }
+        ]
+      },
+      {
+        "headline": "Russian Strikes Impact Almost Every Region of Ukraine; Rescuers Save 116 Lives in One W...",
+        "score": 6.0,
+        "body": "Russian Military Attacks Across Ukraine This past week, Russian forces launched attacks affecting nearly all regions of Ukraine, including Kyiv, Kharkiv, Sumy, Vinnytsia, Odesa, and Poltava. In response, emergency responders have been tirelessly clearing debris, extinguishing fires, searching for survivors, and providing critical aid to those in danger. Despite ongoing threats of further assaults, their efforts have remained urgent and unwavering. A total of 116 people were rescued during this period, highlighting the bravery and expertise of these rescuers who risk their own lives daily to save others. While Russian attacks continue to jeopardize the safety of Ukrainian civilians, the cruci",
+        "verified_figures": [
+          "116 people"
+        ],
+        "sources": [
+          {
+            "name": "Inkorr",
+            "url": "https://inkorr.com/en/amp/majze-vsi-regioni-ukraini-zaznali-atak-rf-ratuvalniki-vratuvali-116-ludej-za-tizden-357991"
+          }
+        ]
+      },
+      {
+        "headline": "Maryana Betsa Addresses Ukraine’s Security, Sanctions, and Child Repatriation at Doha F...",
+        "score": 5.0,
+        "body": "Ukraine's Role at the 24th Doha Forum On December 5-6, 2023, Maryana Betsa, Ukraine’s Deputy Foreign Minister, participated in the 24th Doha Forum held in Qatar’s capital, Doha. The event took place under the patronage of Emir Sheikh Tamim bin Hamad Al Thani and was organized around the theme \"Rethinking Global Trust.\" The forum gathered heads of state and government, international organization representatives, experts, and civil society leaders. Panel Discussions and Bilateral Meetings At the forum, Maryana Betsa spoke on a panel titled \"Ukraine’s Trial: Can a Divided World Achieve Peace?\" which examined the worldwide impact of Russia’s aggression against Ukraine. Other panelists included:",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Inkorr",
+            "url": "https://inkorr.com/en/amp/marana-beca-na-24-mu-dohijskomu-forumi-bezpeka-ukraini-sankcii-ta-povernenna-ditej-357924"
+          }
+        ]
+      },
+      {
+        "headline": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
+        "score": 4.5,
+        "body": "China and Russia defended Myanmar’s military junta and questioned aspects of a landmark international court ruling on the Rohingya genocide during a United Nations Security Council meeting on Monday, exposing deep divisions over how the international community should respond to the crisis in Myanmar. Most Council members welcomed or stressed the significance of the International Court of Justice’s (ICJ) judgment, with several calling for collective action to ensure Myanmar complies with the ruling. Many also condemned the military’s escalating aerial attacks on civilians. China and Russia, however, praised Myanmar’s military-organised elections, urged greater international engagement with th",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Myanmar Now",
+            "url": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan — Deepening crisis pushes 28 million into poverty",
+        "score": 7.5,
+        "body": "A report by the United Nations Development Programme indicates that Afghanistan's humanitarian and economic conditions are deteriorating, with an estimated 28 million people living in poverty in 2025. The crisis is driven by prolonged drought, reduced international aid, and large-scale population returns. Roughly 2.9 million Afghans returned to the country during the year, forcing an additional 1.4 million people into economic hardship despite modest national economic growth.",
+        "verified_figures": [
+          "28 million people living in poverty in 2025",
+          "2.9 million Afghan returnees in 2025",
+          "1.4 million additional people pushed into hardship"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Asia-Pacific — FAO requests $490 million for regional food emergency response",
+        "score": 7.0,
+        "body": "The Food and Agriculture Organization has launched its Global Emergency and Resilience Appeal for 2027, seeking nearly $490 million to assist 19.5 million food-insecure people across six Asian nations. The funding aims to provide emergency food relief, rebuild agricultural production, and protect livelihoods in Afghanistan, Bangladesh, Myanmar, Pakistan, the Philippines, and Sri Lanka. Afghanistan accounts for the largest share, requiring approximately $265 million to support vulnerable communities and safeguard food production.",
+        "verified_figures": [
+          "$490 million requested across six countries",
+          "19.5 million people targeted for assistance in 2027",
+          "$265 million requested for Afghanistan"
+        ],
+        "sources": [
+          {
+            "name": "Khaama Press",
+            "url": "https://www.khaama.com/fao-food-insecurity-afghanistan-490-million-2027/"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Pakistani air strike kills three Afghan soldiers in Nimroz",
+        "score": 5.5,
+        "body": "An early morning air strike by Pakistani fighter jets struck an intelligence service facility in Nimroz province in southwestern Afghanistan, killing three Afghan soldiers and wounding four others. Nimroz shares borders with both Pakistan and Iran. The strike follows recurring cross-border military friction and aerial bombardments between the two countries earlier in the year. Pakistani authorities have not publicly commented on the attack.",
+        "verified_figures": [
+          "3 soldiers killed",
+          "4 soldiers wounded"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Pakistan — Eight killed in attack on Balochistan mining camp",
+        "score": 4.5,
+        "body": "An attack on a copper mine camp in Pakistan's Balochistan region resulted in eight deaths, including one Australian and two South African nationals. Following the assault, local residents gathered for a candlelight vigil to honour the victims. Pakistani authorities publicly accused Indian intelligence of organizing the attack, a charge that Indian officials rejected as unfounded.",
+        "verified_figures": [
+          "8 killed"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/pakistanis-vigil-honouring-mining-camp-attack-balochistan-0dec81e42de9ab819f55755337d09cfc"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Canada — Mpox outbreak declared in Toronto following case surge",
+        "score": 3.5,
+        "body": "Toronto Public Health declared an mpox outbreak following a significant rise in locally transmitted cases across Canada's largest city. As of 4 December, health officials confirmed 113 cases since 1 September, including six hospitalizations. Authorities are encouraging eligible residents to start or complete their two-dose vaccination series, with additional vaccine clinics being established. Meanwhile, Ottawa Public Health reported three mpox cases in 2026 and confirmed it is monitoring the Toronto outbreak, though it has not observed a local case surge. No international travel restrictions have been imposed in connection with the outbreak.",
+        "verified_figures": [
+          "113 confirmed cases in Toronto since 1 September",
+          "6 hospitalizations in Toronto",
+          "3 confirmed cases in Ottawa in 2026"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/toronto-public-health-agency-declares-mpox-outbreak-urges-vaccination-2026-12-07/"
+          }
+        ]
+      },
+      {
+        "headline": "Portugal — Flash floods cause displacement and injuries in Azores",
+        "score": 2.5,
+        "body": "Flash flooding hit Portugal's Azores islands, injuring 18 people and displacing dozens of residents. The sudden flooding impacted local communities across the archipelago, prompting emergency response efforts. Further official details regarding the full extent of structural damage, emergency shelter provision, or additional casualties have not yet been detailed in available reporting. Local monitoring of the situation remains ongoing as authorities respond to the immediate emergency.",
+        "verified_figures": [
+          "18 people injured",
+          "dozens displaced"
+        ],
+        "sources": [
+          {
+            "name": "MSN",
+            "url": "https://www.msn.com/en-xl/news/other/dozens-displaced-and-18-injured-after-flash-floods-hit-portugal-s-azores-islands/ar-AA2j2t5Z"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Somalia (Baidoa)",
+      "score": 6.8,
+      "trigger": "Counter-offensives by federal forces following the takeover of Baidoa by opposition-aligned fighters could trigger severe urban combat.",
+      "potential_impact": "Increased civilian casualties and widespread displacement across South West State.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/AddisstandardEng/posts/daily_brief-opposition-aligned-forces-take-control-of-most-of-somalias-baidoa-af/1601733318658565/"
+        }
+      ]
+    },
+    {
+      "location": "Saudi Arabia / Yemen",
+      "score": 6.5,
+      "trigger": "Further long-range strike attempts by Houthi forces could prompt expanded retaliatory Saudi airstrikes on urban centers in Yemen.",
+      "potential_impact": "Additional civilian casualties and destruction of essential civilian infrastructure in Yemeni provinces.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+        }
+      ]
+    },
+    {
+      "location": "Afghanistan / Pakistan border (Nimroz)",
+      "score": 5.5,
+      "trigger": "Retaliatory action by Afghan forces following a fatal Pakistani military airstrike on an intelligence facility could trigger wider cross-border skirmishes.",
+      "potential_impact": "Escalating military friction placing civilian border populations at risk of cross-border fire.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "Facebook",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "Inkorr",
+        "count": 2
+      },
+      {
+        "name": "Africanews",
+        "count": 1
+      },
+      {
+        "name": "DNE Africa",
+        "count": 1
+      },
+      {
+        "name": "Euronews.com",
+        "count": 1
+      },
+      {
+        "name": "Khaama Press",
+        "count": 1
+      },
+      {
+        "name": "MSN",
+        "count": 1
+      },
+      {
+        "name": "Myanmar Now",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "WRAL",
+        "count": 1
+      },
+      {
+        "name": "prezly.msf.org.uk",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      },
+      {
+        "name": "يمن مونيتور",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "4 item(s) had no extractable figures in available reporting.",
+      "Corroboration check added 1 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 4/4 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 5/6 region(s) with candidate material generated via Gemini (LLM), 1 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1145,
+      "sources_cited": 18
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
