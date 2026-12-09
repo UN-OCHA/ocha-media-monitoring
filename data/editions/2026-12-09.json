@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-09",
+  "printed_time": "6:21 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Escalating fighting in eastern Democratic Republic of the Congo has blocked aid access and forced medical personnel to flee during an Ebola epidemic that has killed over 6,289 people.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "An attack by armed men in Kenscoff, Haiti, resulted in at least 47 deaths and the abduction of more than 50 individuals, accompanied by gang threats to kill all hostages.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "Severe winter flooding and extreme cold in the Gaza Strip caused 13 weather-related deaths and severely damaged displacement sites alongside ongoing military strikes.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Widespread riots sparked by online misinformation in Indonesia's Papua region left 64 people dead and displaced over 11,100 residents.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "Intensified drone and missile strikes across Ukraine have cut off power and essential services during freezing winter temperatures, prompting a €37 million emergency aid commitment from the European Union.",
+      "region": "Europe"
+    }
+  ],
+  "top_story": {
+    "score": 9.5,
+    "quote": "Escalating armed clashes in the eastern Democratic Republic of the Congo have severely disrupted medical response efforts for an Ebola outbreak that has infected nearly 12,700 people and killed over 6,200.",
+    "label": "AFRICA — Conflict Disrupts Ebola Response as Deaths Mount"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza Strip — Severe Winter Flooding and Cold Claim Lives Amid Heightened Humanitarian Needs",
+        "score": 8.0,
+        "body": "Heavy rainfall in the Gaza Strip has caused severe flooding across displacement sites, damaging tents and worsening conditions for hundreds of thousands of displaced Palestinians. UN agencies, including OCHA and UNICEF, have conducted over 550 flood-response interventions, including installing a dewatering pump at southern Gaza's Al Amal stormwater basin. Gaza's Health Ministry reported 13 weather-related deaths over the past month, including 10 from extreme cold. Separately, the ministry stated six Palestinians were killed and 16 wounded in military attacks over a 24-hour period, bringing the total reported death toll since October 2023 to 74,818.",
+        "verified_figures": [
+          "over 550 flood-response interventions",
+          "13 weather-related deaths over the past month",
+          "6 Palestinians killed in attacks over 24 hours",
+          "16 wounded over 24 hours",
+          "74,818 overall death toll since October 7, 2023"
+        ],
+        "sources": [
+          {
+            "name": "Global Issues.org",
+            "url": "https://www.globalissues.org/news/2026/12/07/44788"
+          }
+        ]
+      },
+      {
+        "headline": "Saudi Arabia — Houthi Strike Damages Riyadh Skyscraper and Injures 13",
+        "score": 5.0,
+        "body": "A projectile launched by Yemen's Iran-aligned Houthi movement struck the landmark Kingdom Tower in Riyadh, damaging the building and injuring 13 people, according to Saudi Arabia's civil defence authority. The attack represents the third strike targeting a major skyscraper in the Saudi capital within a single week. The incident highlights expanding cross-border aerial attacks targeting urban civilian infrastructure in Saudi Arabia.",
+        "verified_figures": [
+          "13 people injured"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Mass attack and kidnappings in Kenscoff",
+        "score": 9.0,
+        "body": "Armed men attacked Kenscoff, on the outskirts of Port-au-Prince, killing at least 47 people, including at least five children, according to United Nations confirmation. More than 50 people were kidnapped during the incident, marking one of the largest mass abduction events in Haiti in recent years. A gang leader released a video threatening to murder all hostages if national police launch rescue operations that harm any gang members.",
+        "verified_figures": [
+          "at least 47 people killed",
+          "at least 5 children killed",
+          "more than 50 people kidnapped"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Deadly school attack in British Columbia",
+        "score": 7.5,
+        "body": "An 18-year-old perpetrator killed her mother and 11-year-old brother in Tumbler Ridge, northern British Columbia, before carrying out a mass shooting at a nearby secondary school. Eight people were killed at the school, including five children and an educational assistant, while 27 others were wounded before the attacker died by suicide. Court filings revealed that the perpetrator exchanged nearly 29,000 messages with an artificial intelligence chatbot while plotting the attack.",
+        "verified_figures": [
+          "10 victims killed",
+          "27 people wounded",
+          "nearly 29,000 messages with AI chatbot"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador & Peru — El Niño flooding heightens displacement risks",
+        "score": 6.0,
+        "body": "Severe flooding linked to a strengthening El Niño phenomenon is impacting Ecuador and Peru, prompting warnings from the International Organization for Migration regarding heightened displacement risks across Latin America and the Caribbean. The agency emphasized that single flood events or crop failures threaten vulnerable communities with total loss of livelihoods. The organization called for immediate investments in disaster preparedness and response to protect at-risk populations.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Mpox outbreak declared in Toronto",
+        "score": 4.0,
+        "body": "Health authorities in Toronto declared an mpox outbreak following a sharp autumn increase in locally transmitted cases. Between September 1 and December 4, the city recorded 113 infections. Municipal health officials urged eligible residents to receive vaccinations through expanded pop-up clinics. The Public Health Agency of Canada noted that 156 confirmed cases have been reported nationwide this year as of November 13, maintaining that the overall health risk to the general public remains low.",
+        "verified_figures": [
+          "113 cases in Toronto between Sept. 1 and Dec. 4",
+          "156 confirmed cases nationwide as of Nov. 13"
+        ],
+        "sources": [
+          {
+            "name": "Global News",
+            "url": "https://globalnews.ca/news/12184323/overall-mpox-risk-still-low-despite-toronto-outbreak-public-health-agency-of-canada/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Escalates Amid Conflict and Aid Worker Attacks",
+        "score": 9.5,
+        "body": "Escalating fighting in eastern Democratic Republic of the Congo is severely derailing response efforts to an Ebola outbreak that has reached nearly 12,700 cases and over 6,289 confirmed deaths. The World Health Organization reported that two supply workers were recently killed in an armed attack. Over 95 percent of new cases are concentrated in Ituri, Haut-Uélé, and North Kivu provinces. Armed clashes along a main road near Bunia blocked medical deliveries for two weeks and forced health personnel to flee. The epidemic is compounding a broader humanitarian crisis, with more than 28 million people in the country experiencing high acute food insecurity.",
+        "verified_figures": [
+          "nearly 12,700 cases",
+          "6,289 confirmed deaths",
+          "2 supply workers killed",
+          "28 million people experiencing high acute food insecurity"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan / Chad — Drought and Funding Shortfalls Drive Displacement and Malnutrition",
+        "score": 7.5,
+        "body": "Rainfall deficits linked to El Niño are severely damaging harvests in Sudan, driving increased displacement within Darfur and across the border into eastern Chad. Families fleeing both armed conflict and hunger face reductions in food assistance due to severe funding shortfalls among aid agencies. Médecins Sans Frontières reported an increase in malnutrition admissions at its supported medical facilities. Humanitarian organizations warn that further expected climate shocks could deepen food insecurity during upcoming lean seasons unless funding for emergency food aid and nutrition treatment is urgently increased.",
+        "verified_figures": [
+          "rising malnutrition admissions"
+        ],
+        "sources": [
+          {
+            "name": "Africa.com",
+            "url": "https://africa.com/apo/sudan-hunger-drives-displacement-along-with-conflict-as-drought-and-aid-cuts-worsen-malnutrition-in-darfur-and-eastern-chad"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Cholera Outbreak Kills 120 People",
+        "score": 6.0,
+        "body": "The World Health Organization reported that 120 people have died in Sudan's latest cholera outbreak. The outbreak adds to severe health and humanitarian strains across the country, where ongoing conflict, infrastructure collapse, and widespread displacement continue to severely restrict access to clean water, sanitation, and essential medical treatment for vulnerable populations.",
+        "verified_figures": [
+          "120 dead"
+        ],
+        "sources": [
+          {
+            "name": "GhanaWeb",
+            "url": "https://www.ghanaweb.com/GhanaHomePage/africa/WHO-says-120-dead-in-Sudan-s-latest-cholera-outbreak-2041584?gallery=1"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Intensified strikes threaten children and winter survival as EU commits €37 million in emergency aid",
+        "score": 7.5,
+        "body": "UNICEF warned on 8 December that children in Ukraine face their deadliest winter since the 2022 invasion as intensified Russian missile and drone attacks cause prolonged power cuts and disrupt essential services. The strikes have hit residential areas and public infrastructure nationwide, leaving communities without reliable access to power, water, and heating during freezing temperatures. In response, the European Union announced €37 million in funding, including €12 million for urgent winterisation assistance such as hot meals, winter kits, and repairs to water and sewage networks in major urban centres like Kyiv. An additional €25 million will build and convert civilian shelters, including school safety spaces.",
+        "verified_figures": [
+          "€37 million in additional funding",
+          "€12 million in humanitarian aid for winterisation",
+          "€25 million in grants for civilian shelters",
+          "€5 million for repairing and converting school shelters"
+        ],
+        "sources": [
+          {
+            "name": "Vatican News",
+            "url": "https://www.vaticannews.va/en/world/news/2026-12/unicef-ukraine-war-children-winter-drone-attacks-bombing.html"
+          }
+        ]
+      },
+      {
+        "headline": "Europe / United States — US government shutdown threat jeopardises military presence and Ukraine aid",
+        "score": 6.0,
+        "body": "The US Department of Defense is preparing contingency plans to pull troops from Europe and halt aid to Ukraine if Congress fails to agree on a federal budget before an 11 December funding deadline. The warning represents a major escalation in budget negotiations between the White House and congressional lawmakers. A sudden suspension of US government funding and security assistance would directly impact military deployments across Europe and disrupt ongoing humanitarian and logistical aid channels supporting Ukraine.",
+        "verified_figures": [
+          "11 December deadline"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+          }
+        ]
+      },
+      {
+        "headline": "Europe — European states prepare mine manufacturing as global explosive ordnance casualties rise",
+        "score": 7.0,
+        "body": "Multiple European nations, including Poland, Finland, and the three Baltic states, are preparing to manufacture millions of antipersonnel landmines after withdrawing from the 1999 Ottawa Convention banning their use. Landmines are currently being heavily deployed along frontlines in Ukraine by hand and via drone delivery, alongside surging usage in other global conflict zones such as Myanmar and Colombia. Explosive remnants of war and mine contamination present severe long-term protection risks for civilian populations, with at least 6,929 people killed or injured by landmines worldwide in 2025.",
+        "verified_figures": [
+          "at least 6,929 people died or were injured in 2025 by mines and explosive remnants of war"
+        ],
+        "sources": [
+          {
+            "name": "EL PAÍS English",
+            "url": "https://english.elpais.com/international/2026-12-08/from-ukraine-to-myanmar-antipersonnel-mines-are-back-as-conflicts-surge-across-the-world.html"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan / Pakistan — Escalating cross-border military strikes",
+        "score": 7.0,
+        "body": "Cross-border conflict between Afghanistan and Pakistan has escalated following reciprocal airstrikes. Pakistani forces launched overnight strikes in Afghanistan's Nimroz province under Operation Ghadb-ul-Haq, claiming to have killed more than three dozen militants. In response, Afghan authorities carried out retaliatory airstrikes targeting military and intelligence sites in Balochistan, Pakistan, stating the operation killed or wounded 24 people. Regional powers are currently seeking to broker peace as hostilities continue along the border.",
+        "verified_figures": [
+          "24 killed or wounded in Balochistan (claimed by Afghanistan)",
+          "More than three dozen militants killed in Nimroz (claimed by Pakistan)"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1HIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/es/node/3856776"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Fatal riots and widespread displacement in Papua",
+        "score": 7.5,
+        "body": "Severe unrest in Indonesia's Papua region has resulted in 64 deaths and displaced more than 11,100 people. Violence erupted after online misinformation and a false voice message circulated following a December 1 rally marking a Papuan independence declaration anniversary. Widespread arson targeting homes, businesses, and vehicles forced the evacuation of over 3,600 residents from Wamena, one of the most severely impacted cities. Displaced populations include both local Papuans and non-Papuan residents.",
+        "verified_figures": [
+          "64 dead",
+          "11,100 people displaced",
+          "More than 3,600 people evacuated from Wamena"
+        ],
+        "sources": [
+          {
+            "name": "The Times of India",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/64-dead-11000-displaced-how-fake-news-sparked-deadly-riots-in-indonesias-papua/amp_articleshow/136576801.cms"
+          }
+        ]
+      },
+      {
+        "headline": "Philippines — Compounding humanitarian impact of earthquake and typhoons",
+        "score": 6.0,
+        "body": "Overlapping natural disasters in the Philippines have significantly heightened humanitarian needs. Following an initial earthquake in Cebu province, Typhoons Tino (Kalmaegi) and Uwan (Fung-wong) struck in rapid succession. The compounding impacts of these disasters caused widespread destruction, displaced thousands of families, and severely disrupted basic services and livelihoods across multiple regions, compounding pre-existing vulnerabilities and slowing community recovery.",
+        "verified_figures": [
+          "Thousands of families displaced"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/philippines/philippines-earthquake-and-typhoons-2025-operation-update-5-1-yr-mdrph057"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — UNICEF issues emergency tender amid record Ebola outbreak",
+        "score": 9.0,
+        "body": "UNICEF has issued an emergency tender for Bundibugyo virus vaccines to combat the largest and deadliest Ebola epidemic recorded in the Democratic Republic of the Congo. Authorities have confirmed over 12,750 cases and more than 6,300 deaths nationwide. Children under 18 account for nearly 3,800 cases and almost 2,300 fatalities, with infected children under five suffering a 71 percent case fatality rate. There is currently no approved vaccine or treatment for this virus species. In response to regional risks, neighboring Tanzania has initiated public health surveillance and community awareness campaigns.",
+        "verified_figures": [
+          "over 12,750 confirmed Ebola cases",
+          "over 6,300 confirmed Ebola deaths",
+          "nearly 3,800 confirmed cases among children under 18",
+          "nearly 2,300 deaths among children under 18",
+          "71 percent case fatality rate for children under five"
+        ],
+        "sources": [
+          {
+            "name": "Unicef",
+            "url": "https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Toronto health authorities declare mpox outbreak",
+        "score": 2.5,
+        "body": "Public health authorities in Toronto declared an mpox outbreak following a surge in viral infections in recent months. Health officials confirmed 113 cases between September 1 and December 2026, resulting in six hospitalizations. Local authorities are encouraging vaccination to prevent further spread across Canada's most populous city. Regional health agencies in adjacent areas reported no active cases associated with the local outbreak.",
+        "verified_figures": [
+          "113 confirmed mpox cases",
+          "6 hospitalizations"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Haiti (Kenscoff)",
+      "score": 8.5,
+      "trigger": "State security forces launching rescue operations could trigger the execution of hostages following explicit threats from gang leadership.",
+      "potential_impact": "The mass murder of more than 50 abducted civilians would significantly compound severe protection risks and armed violence in the capital area.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+        }
+      ]
+    },
+    {
+      "location": "Afghanistan / Pakistan Border",
+      "score": 7.0,
+      "trigger": "Further retaliatory strikes following recent cross-border air operations in Nimroz and Balochistan could trigger wider military hostilities.",
+      "potential_impact": "Expanded border conflict threatens to cause additional civilian casualties and population displacement in border regions.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1HIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/es/node/3856776"
+        }
+      ]
+    },
+    {
+      "location": "United States / Europe",
+      "score": 6.0,
+      "trigger": "A failure by the US Congress to reach a budget agreement before the 11 December funding deadline could halt US foreign assistance and troop deployments.",
+      "potential_impact": "A sudden lapse in US funding would disrupt ongoing security assistance, military deployments in Europe, and humanitarian logistical support for Ukraine.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "BBC",
+      "Al Jazeera English",
+      "The Guardian",
+      "Washington Post",
+      "UNICEF"
+    ],
+    "all_sources": [
+      {
+        "name": "AFP",
+        "count": 2
+      },
+      {
+        "name": "Al Jazeera",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "DW.com",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "Washington Post",
+        "count": 2
+      },
+      {
+        "name": "Africa.com",
+        "count": 1
+      },
+      {
+        "name": "EL PAÍS English",
+        "count": 1
+      },
+      {
+        "name": "GhanaWeb",
+        "count": 1
+      },
+      {
+        "name": "Global Issues.org",
+        "count": 1
+      },
+      {
+        "name": "Global News",
+        "count": 1
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "The Times of India",
+        "count": 1
+      },
+      {
+        "name": "Unicef",
+        "count": 1
+      },
+      {
+        "name": "Vatican News",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 1/1 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1403,
+      "sources_cited": 17
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
