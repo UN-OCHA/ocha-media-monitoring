@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-10",
+  "printed_time": "6:19 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Escalating violence targeting healthcare workers is severely obstructing containment operations for an Ebola epidemic in the Democratic Republic of the Congo that has claimed over 6,200 lives.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "An airstrike on an Iranian school killed more than 160 people, prompting an urgent appeal for child protection during armed conflict from UNICEF.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Renewed intercommunal violence and drone strikes in Sudan's Darfur region killed dozens of civilians and destroyed eight villages amid severe child malnutrition deaths.",
+      "region": "Africa"
+    },
+    {
+      "rank": 4,
+      "text": "Torrential winter rains flooded Gaza displacement camps, destroying thousands of shelters and threatening severe public health risks for 1.4 million residents.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "An escalating measles outbreak in Bangladesh has led to 1,436 confirmed and suspected deaths as child fatalities and infection rates continue to mount.",
+      "region": "Asia-Pacific"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "Escalating violence targeting healthcare personnel and severe vaccine shortages in the Democratic Republic of the Congo are jeopardizing containment efforts for an Ebola outbreak that has caused more than 6,200 deaths.",
+    "label": "AFRICA — Ebola Epidemic Worsens Amid Violence"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Iran — UNICEF chief visits school airstrike site following mass casualties",
+        "score": 9.0,
+        "body": "The regional director for UNICEF visited the site of a deadly airstrike on a school in Iran that killed more than 160 people. During the visit, the official met with families of victims and issued an urgent call for children to be protected during armed conflict. Further details regarding the perpetrators or exact date of the strike were not specified in initial reporting.",
+        "verified_figures": [
+          "More than 160 people killed"
+        ],
+        "sources": [
+          {
+            "name": "A News",
+            "url": "https://www.anews.com.tr/webtv/middle-east/unicef-chief-visits-iran-school-hit-in-deadly-airstrike"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza/OPT — Winter floods submerge displacement camps, risking 1.4 million lives",
+        "score": 8.0,
+        "body": "Torrential winter rains on 7 and 8 December caused severe flooding across displacement camps in Gaza City, Zawaida, and Khan Younis. Floodwaters inundated makeshift shelters, forcing residents to abandon belongings and navigate deep mud. UN estimates indicate roughly 40,000 shelters have been damaged or destroyed since early November, leaving around 1.4 million displaced Palestinians facing deteriorating winter conditions. According to the World Health Organization, more than 950,000 people reside in high-risk, flood-prone areas.",
+        "verified_figures": [
+          "1.4 million displaced Palestinians at risk",
+          "40,000 shelters damaged or destroyed since early November",
+          "More than 950,000 people living in flood-prone sites"
+        ],
+        "sources": [
+          {
+            "name": "AOL.co.uk",
+            "url": "https://www.aol.co.uk/articles/winter-floods-swamp-gaza-displacement-074213000.html"
+          }
+        ]
+      },
+      {
+        "headline": "Iran — Public shutdown declared amid severe flu outbreak and gas shortages",
+        "score": 6.0,
+        "body": "Iranian authorities declared a widespread public shutdown due to a severe influenza outbreak coinciding with acute natural gas shortages. Iranian officials warned that winter conditions would worsen following US strikes on national energy infrastructure. The disruptions threaten public health and household heating capacity during freezing temperatures.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Saudi Arabia — Houthi projectile strikes Riyadh skyscraper, injuring 13",
+        "score": 4.5,
+        "body": "A projectile launched by the Iran-aligned Houthi group struck the Kingdom Tower in Riyadh, injuring 13 people and damaging the skyscraper. According to Saudi Arabia's civil defence authority, the attack marks the second strike on a high-rise building in the capital within a week.",
+        "verified_figures": [
+          "13 people injured"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Ecuador and Peru — El Niño severe flooding drives casualties and displacement risks",
+        "score": 7.0,
+        "body": "Heavy rainfall linked to a strengthening El Niño pattern has caused widespread flooding across Ecuador and Peru, elevating displacement risks across Latin America. According to Ecuador’s Risk Management Secretariat, El Niño-related rains since August have killed 47 people, injured over 70, and affected approximately 110,000 individuals. Additionally, around 52,000 homes have been affected, including 212 destroyed. Rising floodwaters submerged communities in Ecuador’s Guayas and Los Rios provinces. The International Organization for Migration warned that the severe weather threatens vulnerable agricultural livelihoods and could drive further regional displacement, with adverse climate impacts expected to persist into future weeks and years.",
+        "verified_figures": [
+          "47 people killed",
+          "over 70 people injured",
+          "around 110,000 people affected",
+          "around 52,000 homes affected",
+          "212 homes destroyed"
+        ],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Escalating anti-gang military operations drive displacement in Carrefour",
+        "score": 5.5,
+        "body": "Military operations targeting criminal gangs in Haiti have intensified, driving increased civilian displacement from the Carrefour area. The escalation in counter-gang operations comes amid broader security efforts across the country. Separately, three Salvadoran soldiers stationed in Haiti were killed following an explosives mishap during operations. The developments reflect ongoing insecurity, protection threats, and civilian displacement linked to armed gang activity and military countermeasures.",
+        "verified_figures": [
+          "3 Salvadoran soldiers killed"
+        ],
+        "sources": [
+          {
+            "name": "arabcanadanews.ca",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ3NkbG9kWFpUTGdBTVh3Mk1pdkRoJnNXdnZ1YTVCOG9QOEhJbjVyVkx3M2d4MEhUbXotdFZzeGNUbzNyM1RSMktBNlEzbURNWjI0QXhQdjhoTERrdi1RNUJmeFNvOFVMTVl1eUJzNHBLVWFnY3pxSUlMaV9VTjM3YmNFaUFsaVJuNU81M2ZyUlg5ekR3WWpNbUg0Wm5SRWhzcW5rZ2VsaDkzM0Y3ZWtyTzZ3U01MQUpXQzROUW5DdlZ5b3RHRnhxSXFn?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Fatal drone attack targets presidential helicopter in Nariño",
+        "score": 4.0,
+        "body": "One woman was killed and another person was seriously injured in a drone attack targeting a helicopter carrying Colombian President Abelardo de la Espriella in Pasto, the capital of Nariño department. De la Espriella characterized the event as a terrorist attack. The incident occurred in a department bordering Ecuador where criminal and armed groups maintain a strong presence, highlighting persistent security risks affecting civilians in the region.",
+        "verified_figures": [
+          "1 person killed",
+          "1 person seriously injured"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Mpox outbreak declared in Toronto amid rising cases",
+        "score": 2.5,
+        "body": "Health authorities have declared a mpox outbreak in Toronto as cases of the virus continue to rise across Canada. Public health officials are encouraging community members to seek vaccination to help curb viral transmission and reduce infection risks. The outbreak highlights renewed public health concerns and targeted preventative efforts to manage infectious disease spread in urban centers.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Outbreak News Today",
+            "url": "https://outbreaknewstoday.substack.com/p/canada-mpox-outbreak-declared-in"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak Intensifies Amid Violence and Vaccine Shortages",
+        "score": 9.0,
+        "body": "Escalating violence in eastern Democratic Republic of the Congo is severely disrupting response operations for the country's deadliest recorded Ebola epidemic. World Health Organization officials warned the United Nations Security Council that recent attacks have targeted health personnel, including two supply transporters killed in Biakato, Ituri Province, a nurse killed, and 13 health workers affected. WHO has requested a six-month truce to facilitate containment. UNICEF highlighted that children under five face a 71 percent case fatality rate from the Bundibugyo virus strain, for which no licensed vaccine exists, though clinical trials are underway in Bunia. Outbreak totals have reportedly surpassed 12,800 cases and nearly 6,400 deaths.",
+        "verified_figures": [
+          "Over 12,800 cases reported",
+          "Approaching 6,400 deaths",
+          "71 per cent case fatality rate for children under five",
+          "2 supply transporters killed",
+          "1 nurse killed",
+          "13 health workers affected by recent violence"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeWRLOEtoX1FNRlN6T0FLQWJwR1BUckFRUFo1bk5WR0d5Y1dMS3dMUFp2djUzTVF4X3NqRE5ORmVMSWxjZXM1aE5INTdwaVA3UFZRbDVCdEhoWEJxak42VVlESlljTjVzSGRjMF9OeTRiVFhUVm4tRXl5bkQxam80MVBrdnBFT19DdnJmR1FUQlFDMmNfTDBWX2ZCM2VjdjlGNVprYWgySXZiUdIBrwFBVV95cUxPUVVGM2hyM1NDZWhVbDBjOFFkOUZBVUVXdE1NWmxFWHpkMXFmZ2tYajZJczlQOUtXanjreFREOVRlVkki-41_42?hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "name": "WHO | Regional Office for Africa",
+            "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/ebola-vaccine-trial-bolsters-democratic-republic-congo-outbreak-response"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Intercommunal Clashes and Malnutrition Deaths Escalate Darfur Crisis",
+        "score": 8.5,
+        "body": "In East Darfur, violent clashes between the Birgid and Rizeigat communities in Yassin locality resulted in more than 27 deaths, around 76 injuries, and the burning of eight villages. The destruction has left displaced families without food, water, or shelter. Concurrently, Médecins Sans Frontières reported 149 child deaths linked to malnutrition in Nyala. Across the wider Darfur region, fresh drone strikes have killed additional civilians, exacerbating acute severe malnutrition risks, food insecurity, and widespread displacement.",
+        "verified_figures": [
+          "More than 27 people killed in East Darfur",
+          "Around 76 people wounded",
+          "8 villages burned",
+          "149 child deaths linked to malnutrition in Nyala"
+        ],
+        "sources": [
+          {
+            "name": "Dabanga Radio TV Online",
+            "url": "https://www.dabangasudan.org/en/all-news/article/darfur-families-face-famine-and-displacement-as-drone-strikes-kill-civilians"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Russia — Eight Killed, 78 Injured in Ukrainian Strike on Taganrog",
+        "score": 6.0,
+        "body": "A combined Ukrainian missile and drone attack on the southern Russian port city of Taganrog killed eight people and injured 78 others, according to Rostov Regional Governor Yuri Slyusar. Local authorities declared a state of emergency following the daytime strike. Reports indicate the bombardment occurred near the Atlant-Aero drone plant in the Rostov region. Governor Slyusar described the incident as a major tragedy as air defense systems engaged the incoming aerial assault.",
+        "verified_figures": [
+          "8 killed",
+          "78 injured"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Casualties Documented in Major Russian Attacks",
+        "score": 5.0,
+        "body": "Russian military strikes against Ukraine continue to cause significant civilian casualties. Media reporting highlights the ongoing human toll of the conflict, tracing the individual stories of victims killed during one of the deadliest Russian attacks on Ukrainian territory.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Bangladesh — Measles Outbreak Escalates",
+        "score": 8.0,
+        "body": "Bangladesh's ongoing measles outbreak has resulted in 1,436 confirmed and suspected deaths, following four additional child fatalities within a 24-hour period reported by the Directorate General of Health Services on 9 December 2026. Cumulative records include 1,329 suspected and 107 laboratory-confirmed deaths. Health authorities recorded 1,092 new suspected cases and 84 confirmed cases in the latest update. Infections continue to rise across the country despite expanded vaccination initiatives.",
+        "verified_figures": [
+          "1,436 confirmed and suspected deaths",
+          "107 laboratory-confirmed deaths",
+          "1,329 suspected deaths",
+          "4 child deaths within 24 hours",
+          "1,092 additional suspected infections",
+          "84 newly confirmed cases"
+        ],
+        "sources": [
+          {
+            "name": "cwibc.co.id",
+            "url": "https://cwibc.co.id/en/bangladesh-measles-death-toll-rises"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Deepening Humanitarian and Economic Crisis",
+        "score": 7.5,
+        "body": "An estimated 28 million people in Afghanistan lived in poverty in 2025 due to a combination of mass population returns, persistent drought, and reduced foreign aid, according to a United Nations Development Programme report. The return of approximately 2.9 million Afghans over the course of the year forced an additional 1.4 million people into economic hardship. While real GDP recorded growth for a second consecutive year, broad humanitarian conditions continue to deteriorate.",
+        "verified_figures": [
+          "28 million people living in poverty in 2025",
+          "2.9 million Afghan returnees in 2025",
+          "1.4 million additional people pushed into hardship"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Sri Lanka — Cyclone Kaani Displacement and Impact",
+        "score": 6.0,
+        "body": "Cyclone Kaani has affected over 23,000 people in Sri Lanka, according to initial official reports. Severe weather associated with the cyclone has forced the evacuation of more than 2,400 residents from vulnerable areas. Emergency management efforts remain ongoing to support displaced populations and assess structural and infrastructural damage caused by the storm across affected districts.",
+        "verified_figures": [
+          "23,000 people affected",
+          "over 2,400 people evacuated"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/cyclone-kaani-affects-23000-sri-lankans-with-over-2400-evacuated-2026-12-09/"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan / Pakistan — Retaliatory Cross-Border Strikes",
+        "score": 5.5,
+        "body": "Afghan authorities report conducting military strikes inside Pakistan in retaliation for earlier deadly airstrikes, according to media reports. The escalation marks a notable increase in cross-border tensions between Taliban forces and Pakistan. Specific details regarding casualties or damage from the retaliatory strikes were not immediately available from official channels.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/afghanistan-pakistan-airstrikes-militants-taliban-c961b5c680deab3eeb55552867b59509"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak",
+        "score": 9.0,
+        "body": "The World Health Organization reported that an ongoing Ebola outbreak in the Democratic Republic of the Congo has caused more than 6,200 deaths out of 13,200 confirmed cases since May 15. Authorities describe this as the country's most severe and widespread Ebola outbreak on record. Health officials noted that there is currently no approved vaccine or specific medical treatment for the particular strain of the virus driving the present outbreak.",
+        "verified_figures": [
+          "13,200 confirmed cases",
+          "More than 6,200 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Haberler.com",
+            "url": "https://en.haberler.com/statement-from-who-on-ebola-death-toll-exceeds-6-2353309/"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Toronto Mpox Outbreak",
+        "score": 3.0,
+        "body": "Public health officials in Toronto declared an mpox outbreak following the confirmation of 113 cases between September 1 and December 4, which resulted in six hospitalizations. Local health authorities stated that transmission is primarily impacting gay, bisexual, and other men who have sex with men. To curb further spread, health agencies are opening pop-up vaccination clinics, urging eligible residents to receive two vaccine doses, and recommending isolation for infected individuals.",
+        "verified_figures": [
+          "113 confirmed cases",
+          "6 hospitalizations"
+        ],
+        "sources": [
+          {
+            "name": "Gayety",
+            "url": "https://gayety.com/toronto-mpox-outbreak-clade-i-vaccine-clinics"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Afghanistan-Pakistan Border",
+      "score": 6.0,
+      "trigger": "Continued retaliatory cross-border military strikes between Taliban forces and Pakistan could trigger a broader armed confrontation.",
+      "potential_impact": "Expanded border hostilities risk causing civilian casualties, structural damage, and renewed cross-border displacement.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/afghanistan-pakistan-airstrikes-militants-taliban-c961b5c680deab3eeb55552867b59509"
+        }
+      ]
+    },
+    {
+      "location": "Riyadh, Saudi Arabia",
+      "score": 5.5,
+      "trigger": "Further Houthi projectile attacks against high-density commercial infrastructure in Riyadh could prompt direct military escalation.",
+      "potential_impact": "Continued aerial strikes target urban civilian zones, increasing risks of mass casualties and regional security deterioration.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "The Guardian",
+      "WHO"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 4
+      },
+      {
+        "name": "Reuters",
+        "count": 3
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "A News",
+        "count": 1
+      },
+      {
+        "name": "AOL.co.uk",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera",
+        "count": 1
+      },
+      {
+        "name": "Dabanga Radio TV Online",
+        "count": 1
+      },
+      {
+        "name": "Gayety",
+        "count": 1
+      },
+      {
+        "name": "Haberler.com",
+        "count": 1
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 1
+      },
+      {
+        "name": "Outbreak News Today",
+        "count": 1
+      },
+      {
+        "name": "WHO | Regional Office for Africa",
+        "count": 1
+      },
+      {
+        "name": "arabcanadanews.ca",
+        "count": 1
+      },
+      {
+        "name": "cwibc.co.id",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "4 item(s) had no extractable figures in available reporting.",
+      "Corroboration check added 1 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 3/4 Google News-derived link(s) resolved to a stable publisher URL. 1 could not be resolved (the publisher blocked the request, or the underlying Google redirect itself was invalid) and still point at the original Google News link, which may not resolve reliably when clicked.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1378,
+      "sources_cited": 16
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
