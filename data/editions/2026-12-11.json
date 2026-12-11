@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-11",
+  "printed_time": "6:20 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The World Health Organization requested a six-month UN Security Council ceasefire in the eastern Democratic Republic of the Congo to contain a rapidly expanding Ebola epidemic that has killed over 6,300 people.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "United Nations agencies warned that 8.7 million people in South Sudan are projected to face severe food insecurity during the upcoming lean season, with five counties facing famine risk in a worst-case scenario.",
+      "region": "Africa"
+    },
+    {
+      "rank": 3,
+      "text": "Severe winter weather and flooding in the Gaza Strip killed 13 people over the past month, damaged more than 120,000 tents, and affected over 220,000 displaced Palestinians.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Emergency personnel in Colombia are conducting search and rescue operations for hundreds of people reported missing following a major earthquake.",
+      "region": "Americas"
+    },
+    {
+      "rank": 5,
+      "text": "Nigerian health authorities activated emergency operations to address a nationwide cholera outbreak that has recorded 72,374 cases and 467 deaths since January.",
+      "region": "Global / Cross-Cutting"
+    }
+  ],
+  "top_story": {
+    "score": 9.5,
+    "quote": "The World Health Organization requested an urgent six-month Security Council ceasefire in the eastern Democratic Republic of the Congo to stem an Ebola outbreak that has caused over 6,300 deaths amid persistent armed conflict.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "OPT/Gaza — Severe winter weather and flooding trigger fatal collapses and widespread damage in displacement camps",
+        "score": 7.5,
+        "body": "Heavy winter storms and flooding in the Gaza Strip have severely damaged displacement camps and compromised weak infrastructure. According to the UN Office for the Coordination of Humanitarian Affairs and local civil defense, recent building collapses in Gaza City killed four people—including two women and two children—and injured 14 others. Health officials reported 13 weather-related deaths over the past month, including an infant who died of hypothermia. Over 120,000 tents have been damaged or flooded, affecting more than 220,000 displaced Palestinians across 124 sites, compounding the enclave's humanitarian crisis.",
+        "verified_figures": [
+          "4 killed and 14 injured in Gaza City building collapses",
+          "13 weather-related deaths over the past month",
+          "Over 120,000 tents damaged or flooded",
+          "More than 220,000 displaced Palestinians affected"
+        ],
+        "sources": [
+          {
+            "name": "Bangladesh Post",
+            "url": "https://bangladeshpost.net/posts/un-highlights-gaza-flood-crisis-rights-threats-and-yemen-hunger-176403"
+          }
+        ]
+      },
+      {
+        "headline": "OPT/Gaza — Drone strike on Jabalia displacement camp kills child and man",
+        "score": 5.5,
+        "body": "An Israeli drone strike targeting the Halawa camp for displaced persons in Jabalia, northern Gaza, killed a six-year-old girl and a 35-year-old man, while injuring several others, according to Palestinian media. Separately, medical sources reported that another Palestinian was killed by Israeli fire outside controlled areas in Khan Younis. The Israeli military stated it killed two Hamas commanders in Gaza City. The attacks underscore severe protection risks for civilians living in temporary shelter camps across the Gaza Strip.",
+        "verified_figures": [
+          "3 Palestinians killed, including a 6-year-old girl",
+          "Several wounded"
+        ],
+        "sources": [
+          {
+            "name": "The Insight International",
+            "url": "https://theinsightinternational.com/gaza-israeli-drone-strike-jabalia-halawa-camp-kills-girl-man-israel-says-two-hamas-commanders-killed-december-9/"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Airstrikes hit Ras Issa port gas facility and cut power in Sanaa",
+        "score": 6.0,
+        "body": "Saudi airstrikes targeted a gas facility at Ras Issa port in Yemen's Hudaydah governorate, injuring more than 30 workers who received emergency medical treatment in Hudaydah. Additional airstrikes reportedly disrupted the power supply in Sanaa. The targeting of port facilities and energy infrastructure damages vital utility networks and threatens crucial humanitarian and commercial supply corridors in Yemen.",
+        "verified_figures": [
+          "Over 30 workers injured"
+        ],
+        "sources": [
+          {
+            "name": "CGTN",
+            "url": "https://news.cgtn.com/news/2026-12-11/VHJhbnNjcmlwdDkzNjUw/index.html"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Violence Displaces Over 2,500 in Port-au-Prince",
+        "score": 7.0,
+        "body": "Escalating armed violence in Port-au-Prince has displaced at least 2,586 people, comprising 814 households, since 30 November, according to the International Organization for Migration. Displaced individuals have fled primarily to Port-au-Prince, Carrefour, Pétion-Ville, Delmas, Tabarre, and Léogâne. About 74 percent of those displaced are staying with host families, while 26 percent reside across four pre-existing sites. Local organization MOFAVIDA reported nearly 800 newly displaced persons across three locations. Priority humanitarian needs include protection, drinking water, food, shelter, and health services.",
+        "verified_figures": [
+          "2,586 people displaced",
+          "814 households displaced",
+          "74% of displaced staying with host families",
+          "26% of displaced in four pre-existing sites"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-port-au-prince-and-carrefour-communes-flash-update-no-1"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Hundreds Missing in Earthquake Search and Rescue Effort",
+        "score": 7.5,
+        "body": "Desperate search and rescue operations are underway in Colombia following a major earthquake, with hundreds of people reported missing. Emergency response teams continue searching for survivors trapped beneath debris, though comprehensive information regarding fatalities and infrastructure damage remains limited as rescue efforts progress.",
+        "verified_figures": [
+          "Hundreds missing"
+        ],
+        "sources": [
+          {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/hundreds-still-missing-in-colombia-as-desperation-grips-earthquake-rescue-effort/"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador & Peru — El Niño Floods Cause Casualties and Displacement Risks",
+        "score": 6.5,
+        "body": "Heavy rains associated with a strengthening El Niño pattern have caused severe flooding across coastal Ecuador, resulting in deaths and heavy property losses. The International Organization for Migration warned that extreme weather threatens to drive further displacement across Latin America and the Caribbean, particularly impacting vulnerable farming communities. The agency called for urgent investment in disaster preparedness and response to protect populations at risk of losing their livelihoods.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses-2026-12-10/"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuela — Tremor Hits Coastal Region as Earthquake Recovery Continues",
+        "score": 4.0,
+        "body": "A moderate 4.3 magnitude earthquake struck coastal La Guaira state in northern Venezuela, causing residents to flee into the streets. Authorities reported no major damage from the quake, which occurred near Naiguatá, an area hit by deadly quakes in June. Separately, Venezuelan officials handed over 520 new homes across Caracas, Miranda, Barinas, and Zulia to relocate more than 2,100 people displaced by the June disaster into permanent housing.",
+        "verified_figures": [
+          "4.3 magnitude earthquake",
+          "520 new homes delivered",
+          "More than 2,100 people displaced by June earthquake receiving housing"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://www.thestar.com/news/world/americas/magnitude-4-3-earthquake-in-venezuela-sends-residents-reeling-from-june-quakes-into-the-streets/article_addabef5-f171-59e3-9067-a1b1fcf3212d.html"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Kills Over 6,300 as WHO Seeks Ceasefire",
+        "score": 9.5,
+        "body": "The World Health Organization has asked the United Nations Security Council to push for a six-month ceasefire in eastern Democratic Republic of the Congo to contain a rapidly expanding Ebola outbreak. Ongoing insecurity and armed violence threaten to make the epidemic nearly impossible to contain. Caused by the Bundibugyo ebolavirus strain, the outbreak has recorded more than 12,750 cases and over 6,300 deaths across eight provinces. Children under 18 account for nearly 3,800 cases and almost 2,300 fatalities. In response, UNICEF has launched an emergency tender to secure potential vaccines for emergency use.",
+        "verified_figures": [
+          "More than 12,750 cases confirmed",
+          "Over 6,300 deaths recorded",
+          "Nearly 3,800 cases among children under 18",
+          "Almost 2,300 deaths among children under 18",
+          "69 health zones across 8 provinces affected"
+        ],
+        "sources": [
+          {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/world/congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response"
+          }
+        ]
+      },
+      {
+        "headline": "South Sudan — 8.7 Million People Projected to Face Severe Hunger",
+        "score": 8.0,
+        "body": "Three United Nations agencies have warned that an estimated 8.7 million people in South Sudan are projected to face severe food insecurity during the April to July lean season. Under a worst-case scenario, five counties are at risk of famine. The projected deterioration in food security poses a critical threat to millions of residents, escalating protection and health risks across vulnerable communities as humanitarian needs continue to grow.",
+        "verified_figures": [
+          "8.7 million people projected to face severe food insecurity",
+          "5 counties at risk of famine under a worst-case scenario"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FAddisstandardEng%2Fphotos%2Fdaily_brief-87-million-people-in-south_sudan-projected-to-face-severe-hunger-as-%2F1605202301645000%2F"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "RUSSIA / UKRAINE — Ukrainian Drone Strike in Taganrog Kills 14",
+        "score": 7.0,
+        "body": "A Ukrainian drone strike targeting the Altant-Aero drone manufacturing facility in the southern Russian city of Taganrog killed at least 14 people and left nine missing, according to local authorities. Rostov region Governor Yuri Slyusar stated that 69 people were hospitalised following the attack, while search and rescue operations worked to clear rubble. The Ukrainian military confirmed targeting the plant, which develops combat drones. The incident marks one of the deadliest strikes reported inside Russian territory since the start of the conflict.",
+        "verified_figures": [
+          "14 killed",
+          "9 unaccounted for",
+          "69 hospitalised"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/death-toll-ukrainian-attack-russias-taganrog-rises-14-governor-says-2026-12-10/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "UKRAINE — US and Ukraine Coordinate Evacuation Missions for Occupied Territories",
+        "score": 5.5,
+        "body": "Ukrainian Ombudsman Dmytro Lubinets announced ongoing coordination with the United States to organize new humanitarian missions into Russian-occupied areas of Ukraine. The initiative follows a previous successful mission in Oleshky, Kherson Oblast, where a US-mediated temporary ceasefire permitted civilians to evacuate safely across mined front-line routes. Lubinets noted that while broader political negotiations remain stalled, incremental progress continues on humanitarian access and civilian evacuations from occupied zones.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24",
+            "url": "https://kyivindependent.com/us-very-interested-in-more-oleshky-style-missions-to-occupied-ukraine-ombudsman-says/"
+          }
+        ]
+      },
+      {
+        "headline": "UKRAINE — Russian Missile Escalation Threatens Air Defences and Infrastructure",
+        "score": 4.5,
+        "body": "Russia has begun deploying a new generation of low-cost, highly manoeuvrable missiles produced in large quantities to overwhelm Ukrainian air defences. The deployment is designed to intensify aerial bombardments across Ukraine, creating heightened protection risks for civilian populations and exacerbating threats to critical energy and municipal infrastructure during the winter season.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Maldives — Cyclone Kaani prompts national disaster state and displacement",
+        "score": 7.0,
+        "body": "Maldivian President Mohamed Muizzu declared a state of national disaster after Cyclone Kaani made landfall south of the capital Male. The storm brought sustained winds of 65 to 75 mph (105 to 121 km/h) with gusts reaching 80 mph, following earlier flooding triggered by the system in Sri Lanka. Authorities advised residents to remain indoors as 4,000 people were relocated to temporary shelters. In response to risks to life and property, the tourism ministry ordered hotels and tour operators to suspend all water activities.",
+        "verified_figures": [
+          "4,000 people moved to temporary shelters",
+          "winds of 65-75mph (105-121km/h)",
+          "80mph gusts"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cw8082m5ydx7o"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan/Pakistan — Cross-border strikes escalate following deadly mine attack",
+        "score": 6.5,
+        "body": "Military tensions between Pakistan and Afghanistan escalated following an attack on Pakistan’s Reko Diq mine that killed eight workers. Pakistan conducted airstrikes in Afghanistan’s Nimroz province, claiming over 36 fighters were killed, while Afghan authorities reported three border guards died. Afghanistan subsequently targeted an intelligence-linked facility in Balochistan, claiming 24 casualties, which Islamabad denied. At the UN Security Council, India criticized Pakistan's trade blockades, mass deportations, and cross-border strikes, warning that restrictions worsen a crisis where 19.2 million (1.92 crore) Afghans face acute hunger.",
+        "verified_figures": [
+          "8 workers killed",
+          "over 36 fighters claimed killed by Pakistan",
+          "3 border guards reported killed by Kabul",
+          "24 casualties claimed by Afghanistan",
+          "1.92 crore (19.2 million) Afghans facing acute hunger"
+        ],
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/video/world/3377575/pakistan-and-afghanistan-trade-cross-border-strikes-after-deadly-mine-attack?module=multimedia&pgtype=homepage"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Rising displacement and poverty drive 9 percent surge in opium poppy cultivation",
+        "score": 5.5,
+        "body": "Opium poppy cultivation in Myanmar reached its highest level in over two decades as civil conflict, displacement, and food insecurity deepen. A UN Office on Drugs and Crime report indicates total cultivation area expanded by nine percent to 58,100 hectares in 2026, with cultivation in northern Shan State increasing by 48 percent. Displaced and impoverished families in mountainous regions reported growing poppies primarily to buy food. Meanwhile, local faith groups and Catholic communities continue providing emergency assistance, medical support, and pastoral care to displaced populations.",
+        "verified_figures": [
+          "cultivation rose by nine per cent to 58,100 hectares",
+          "cultivation in northern Shan State increased by 48 per cent"
+        ],
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/12/1168973"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Health authorities confirm two imported mpox cases",
+        "score": 2.5,
+        "body": "Health officials in Bangladesh confirmed two cases of mpox in male patients who recently returned to the country from Saudi Arabia. Health monitoring remains active as officials track the continued global transmission of the virus following recently declared outbreaks elsewhere.",
+        "verified_figures": [
+          "two mpox cases confirmed"
+        ],
+        "sources": [
+          {
+            "name": "bdglobaltimes.com",
+            "url": "https://bdglobaltimes.com/en/bangladesh-confirms-two-mpox-cases/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — Worsening Ebola outbreak in North Kivu",
+        "score": 8.0,
+        "body": "Médecins Sans Frontières has warned that a rapidly spreading Ebola outbreak in the Democratic Republic of the Congo could become the worst on record. According to emergency response coordinators, thousands of people have died amid the epidemic, which has severely affected Beni, North Kivu, and surrounding regions. Humanitarian organizations continue to mount emergency health operations to contain transmission in eastern DRC.",
+        "verified_figures": [
+          "thousands of deaths reported by MSF"
+        ],
+        "sources": [
+          {
+            "name": "Connacht Tribune",
+            "url": "https://www.connachttribune.ie/news/ebola-outbreak-could-become-worst-on-record-galway-audience-hears-9492816"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Emergency response activated amid nationwide cholera outbreak",
+        "score": 7.5,
+        "body": "The Federal Capital Territory Administration has activated its Public Health Emergency Operations Centre to stem an ongoing cholera outbreak across Nigeria. World Health Organization figures indicate that Nigeria recorded 72,374 cholera cases and 467 deaths nationwide between January 1 and September 27. Additionally, state disease control officials in Kano State confirmed an outbreak at a secondary school in Dala, where two students were hospitalized for treatment.",
+        "verified_figures": [
+          "72,374 cholera cases nationwide (Jan 1 – Sept 27)",
+          "467 cholera deaths nationwide (Jan 1 – Sept 27)",
+          "2 students hospitalized in Kano State"
+        ],
+        "sources": [
+          {
+            "name": "The Trumpet Newspaper",
+            "url": "https://thetrumpet.ng/fcta-activates-emergency-operations-centre-as-cholera-outbreak-threatens-christmas-celebrations/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Afghanistan / Pakistan",
+      "score": 6.5,
+      "trigger": "Further retaliatory airstrikes or cross-border shelling following recent fatal attacks could precipitate wider military engagements along the border.",
+      "potential_impact": "Escalating military friction risks closing vital transport routes and trade corridors, exacerbating conditions for 19.2 million Afghans facing acute hunger.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/video/world/3377575/pakistan-and-afghanistan-trade-cross-border-strikes-after-deadly-mine-attack?module=multimedia&pgtype=homepage"
+        }
+      ]
+    },
+    {
+      "location": "Yemen (Hudaydah / Sanaa)",
+      "score": 6.0,
+      "trigger": "Additional airstrikes against gas and electrical facilities at Ras Issa port and Sanaa could destroy crucial energy distribution infrastructure.",
+      "potential_impact": "Severe damage to port operations and power systems risks severing essential commercial and humanitarian supply lines across northern Yemen.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-11/VHJhbnNjcmlwdDkzNjUw/index.html"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "France 24 English"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "CGTN",
+        "count": 2
+      },
+      {
+        "name": "France 24",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "South China Morning Post",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Bangladesh Post",
+        "count": 1
+      },
+      {
+        "name": "Connacht Tribune",
+        "count": 1
+      },
+      {
+        "name": "DD News",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "The Insight International",
+        "count": 1
+      },
+      {
+        "name": "The Straits Times",
+        "count": 1
+      },
+      {
+        "name": "The Trumpet Newspaper",
+        "count": 1
+      },
+      {
+        "name": "UN News",
+        "count": 1
+      },
+      {
+        "name": "bdglobaltimes.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "3 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 1/1 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1400,
+      "sources_cited": 16
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
