@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-12",
+  "printed_time": "6:21 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An unprecedented Ebola outbreak in the Democratic Republic of the Congo has killed over 6,500 people among more than 13,000 confirmed cases, with active conflict impeding emergency response efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Russian strikes targeted passenger buses in Zaporizhzhia and a car bomb exploded in Kyiv, killing at least 29 people across Ukraine.",
+      "region": "Europe"
+    },
+    {
+      "rank": 3,
+      "text": "Advancing RSF forces and relentless drone strikes in Sudan's Blue Nile state have displaced nearly 140,000 people since mid-October, worsening famine risks.",
+      "region": "Africa"
+    },
+    {
+      "rank": 4,
+      "text": "Escalating conflict across western Yemen has pushed internal displacement above 400,000 people, while recent heavy fighting near Taiz left over 100 combatants and civilians dead.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Severe drought and continued fighting threaten to drive parts of northern Ethiopia into Emergency acute food insecurity in early 2027.",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "An unprecedented Ebola epidemic in the Democratic Republic of the Congo has surpassed 13,000 confirmed cases and 6,500 deaths, with persistent insecurity rendering the outbreak nearly impossible to contain.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza Strip — Israeli Strikes Kill 10 Palestinians Across Gaza",
+        "score": 7.0,
+        "body": "Israeli military strikes across the Gaza Strip killed at least 10 Palestinians, according to local and medical sources. Among those killed were a former Palestinian national basketball player and a married couple. The deadly strikes occurred as a new Israeli government led by former military chief Gadi Eisenkot took office.",
+        "verified_figures": [
+          "10 Palestinians killed"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza Strip — Floods and Collapse of Damaged Buildings Cause Fatalities",
+        "score": 6.5,
+        "body": "Severe winter weather and heavy rainfall across Gaza overwhelmed temporary displacement shelters, leaving families exposed to sewage and floodwaters. According to UN OCHA, six structures collapsed, including three war-damaged buildings. Palestinian Civil Defence confirmed that building collapses in Gaza City killed four people—two women and two children—and injured 14 others. Thousands of tents have been damaged as residents struggle in unsafe living conditions.",
+        "verified_figures": [
+          "4 people killed",
+          "14 people injured",
+          "6 structures collapsed"
+        ],
+        "sources": [
+          {
+            "name": "The European Sting",
+            "url": "https://europeansting.com/2026/12/11/world-news-in-brief-deadly-floods-in-gaza-human-rights-under-attack-and-famine-risk-in-yemen/"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Heavy Fighting and Shelling Near Taiz Cause Massive Casualties",
+        "score": 7.5,
+        "body": "Clashes between pro-government forces and Houthi fighters on the outskirts of the besieged city of Taiz resulted in over 100 fatalities, including 31 pro-government soldiers and 72 Houthi fighters. In separate incidents, Houthi mortar and drone shelling on residential neighborhoods in Taiz Governorate killed four civilians, including a young girl, and injured 20 others. Additionally, a Houthi official claimed an airstrike killed 32 prisoners.",
+        "verified_figures": [
+          "Over 100 killed in clashes",
+          "31 pro-government forces killed",
+          "72 Houthi fighters killed",
+          "4 civilians killed",
+          "20 people injured",
+          "32 prisoners killed (claimed)"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mideast-december-11-2026-f03f37209ff8d72b30ebb10b2fc0210a"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Internal Displacement Exceeds 400,000 Amid Access Restrictions",
+        "score": 7.5,
+        "body": "More than 400,000 people have been displaced following escalations in fighting across western Yemen, according to the International Organization for Migration (IOM). Escalating conflict combined with increasing restrictions on humanitarian access is leaving displaced families with severe shortages of essential food, water, healthcare, and safe shelter as safe areas rapidly shrink.",
+        "verified_figures": [
+          "Over 400,000 people displaced"
+        ],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/yemen-displacement-tops-400000-humanitarian-access-narrows"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Security offensive against gangs in Carrefour displaces over 2,800 people",
+        "score": 7.0,
+        "body": "A military offensive launched on 2 December by Haitian police and Salvadoran soldiers against armed gangs in Carrefour, near Port-au-Prince, has left residents trapped in siege conditions. According to the International Organization for Migration, more than 2,800 people were displaced between 1 and 9 December. Residents report that gangs restricted civilian movement, disrupted access to food and drinking water, and burned vehicles. Salvadoran President Nayib Bukele confirmed the deployment of high-precision surveillance and attack drones against gang members, accusing the groups of using civilians as human shields.",
+        "verified_figures": [
+          "more than 2,800 people displaced"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador & Peru — Severe El Niño flooding heightens displacement risks",
+        "score": 5.0,
+        "body": "Severe flooding caused by a strengthening El Niño phenomenon has struck Ecuador and Peru, prompting warnings from the International Organization for Migration regarding heightened displacement risks across Latin America and the Caribbean. The agency stressed that vulnerable families face immediate threats to their livelihoods from crop failures and flood damage. IOM called for urgent international investment in emergency preparedness and response to protect communities before the window for intervention closes.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Government airstrike kills 20 FARC dissidents in northwest",
+        "score": 4.0,
+        "body": "Colombian President Abelardo de la Espriella announced that a government military strike, designated Operation Dunkirk, killed 20 FARC dissidents in northwestern Colombia. The president stated the targeted group was operating in coordination with the Gulf Clan drug cartel. The military operation occurred a day after De la Espriella reported surviving an attempted drone attack against his helicopter.",
+        "verified_figures": [
+          "20 FARC dissidents killed"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola outbreak exceeds 13,000 cases",
+        "score": 9.0,
+        "body": "An unprecedented Ebola epidemic in the Democratic Republic of the Congo has surpassed 13,000 confirmed cases and 6,500 deaths, according to reports. The World Health Organization chief warned that violence and ongoing insecurity in affected areas render the outbreak at risk of becoming nearly impossible to contain. The epidemic has reportedly become the deadliest in the country's history.",
+        "verified_figures": [
+          "13,000 confirmed cases",
+          "6,500 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/congo-ebola-outbreak-death-toll-7a07ad57121926020b555aecd57a5fe5"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Drone attacks drive mass displacement in Blue Nile state",
+        "score": 8.5,
+        "body": "Relentless drone strikes and advancing Rapid Support Forces (RSF) offensive operations in southeastern Blue Nile state have displaced nearly 140,000 people since mid-October. Aid workers report that fleeing families are left without food, clean water, or healthcare, heightening famine risks. Fleeing girls face sexual violence and harassment along escape routes as clashes between the RSF and the Sudanese army intensify in previously military-controlled areas.",
+        "verified_figures": [
+          "Nearly 140,000 people displaced since mid-October"
+        ],
+        "sources": [
+          {
+            "name": "The Telegraph",
+            "url": "https://www.telegraph.co.uk/global-health/terror-and-security/drone-attacks-fuel-displacement-and-famine-in-sudan-war/"
+          }
+        ]
+      },
+      {
+        "headline": "Ethiopia — Artillery strikes in Southern Tigray kill and injure civilians",
+        "score": 7.0,
+        "body": "Shelling by Ethiopian government military forces and the Tigray People's Liberation Front (TPLF) killed and wounded at least 62 civilians in the Southern Tigray towns of Alamata and Maichew in late September, according to Human Rights Watch. The rights organization stated that the attacks struck residential areas and civilian infrastructure during renewed fighting, urging official investigations into potential war crimes by both warring factions.",
+        "verified_figures": [
+          "At least 62 civilians killed or wounded"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/AddisstandardEng/posts/news-hrw-says-ethiopian-forces-tplf-shelling-killed-and-wounded-at-least-62-civi/1605591078272789/"
+          }
+        ]
+      },
+      {
+        "headline": "Ethiopia — Food insecurity threatens northern regions",
+        "score": 7.5,
+        "body": "A combination of persistent drought and active conflict threatens to push parts of Tigray, Amhara, and Afar into Emergency (IPC Phase 4) acute food insecurity in early 2027. Recent assessments show admissions to therapeutic feeding programs rose by 21% in Afar and 6% in Amhara between August and September. A 51% drop in admissions in Tigray is attributed to conflict-driven disruptions in health services and reporting.",
+        "verified_figures": [
+          "21% increase in therapeutic feeding admissions in Afar",
+          "6% increase in therapeutic feeding admissions in Amhara",
+          "51% decline in therapeutic feeding admissions in Tigray"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/AddisstandardEng/posts/news-drought-conflict-threaten-to-push-parts-of-tigray-amhara-and-afar-into-ipc_/1605499488281948/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Mass-Casualty Bus Strike in Zaporizhzhia and Bombing in Kyiv Kill 29",
+        "score": 9.0,
+        "body": "Russian strikes targeted two municipal passenger buses in the southern Ukrainian city of Zaporizhzhia, killing at least 25 people, according to Ukrainian officials. Ukrainian President Volodymyr Zelenskyy characterized the strike as deliberate and savage. Separately, a suspected car bomb explosion in central Kyiv killed four people, including senior Ukrainian military officers. The Prosecutor General’s office in Kyiv provisionally classified the car bombing as a terrorist act, with an investigation launched by the Security Service of Ukraine. In total, the attacks killed at least 29 people across the country.",
+        "verified_figures": [
+          "at least 25 killed in Zaporizhzhia bus strikes",
+          "4 killed in Kyiv car explosion",
+          "at least 29 killed in attacks across Ukraine"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Maldives/Sri Lanka — Cyclone Kaani Triggers Flooding and Displacement",
+        "score": 7.0,
+        "body": "President Mohamed Muizzu declared a state of national disaster in the Maldives after Cyclone Kaani struck the nation, bringing heavy rainfall, flooding, and sustained winds of 65 to 75 mph (105-121 km/h). Emergency services relocated around 4,000 people to temporary shelters while police worked to drain flooded villages. The storm, which previously triggered flooding in Sri Lanka, made landfall near Kadhdhoo with gusts reaching up to 130 km/h. Meteorologists noted the system is gradually weakening as it moves west-northwestward away from the archipelago.",
+        "verified_figures": [
+          "around 4,000 people moved to temporary shelters",
+          "sustained winds of 65-75mph (105-121km/h)",
+          "gusts reaching up to 130 km/h"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cw8082m5ydx7o"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — EU Allocates €5 Million to Treat Severe Child Malnutrition",
+        "score": 5.0,
+        "body": "The European Union has released an additional €5 million in humanitarian aid to address worsening child malnutrition in Afghanistan, bringing its total humanitarian funding for the country to €167 million this year. Implemented through partner agency UNICEF, the funding will procure over 77,000 cartons of ready-to-use therapeutic food. The effort aims to provide essential treatment for up to 110,000 children each month, preventing treatment interruptions and child deaths amidst Afghanistan's ongoing humanitarian and food security crisis.",
+        "verified_figures": [
+          "€5 million in additional humanitarian aid",
+          "€167 million total EU humanitarian aid this year",
+          "77,000 cartons of ready-to-use therapeutic food",
+          "up to 110,000 children treated monthly"
+        ],
+        "sources": [
+          {
+            "name": "European Civil Protection and Humanitarian Aid Operations",
+            "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur5-million-humanitarian-aid-address-malnutrition-afghanistan-2026-12-11_en"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak",
+        "score": 9.0,
+        "body": "An ongoing Ebola outbreak in the Democratic Republic of the Congo has reached 13,037 confirmed cases and 6,495 deaths, reflecting a 49.8 percent fatality rate. The epidemic, declared in mid-May, is caused by the Bundibugyo strain for which no approved vaccine or treatment exists, making it the second-largest Ebola outbreak on record. UN envoy James Swan warned the Security Council that armed conflict and attacks on healthcare facilities in eastern DR Congo are obstructing response efforts and overwhelming the health system. UN officials warned the crisis risks becoming more severe than the 2013–2016 West Africa epidemic if fighting continues.",
+        "verified_figures": [
+          "13,037 confirmed cases",
+          "6,495 deaths",
+          "49.8% fatality rate"
+        ],
+        "sources": [
+          {
+            "name": "Big News Network.com",
+            "url": "https://www.bignewsnetwork.com/news/279497812/ebola-outbreak-hows-no-signs-of-slowing-un"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Cholera Outbreak",
+        "score": 6.5,
+        "body": "Health authorities in Nigeria's Federal Capital Territory have activated a Public Health Emergency Operations Centre to contain an ongoing cholera outbreak and prevent further deaths ahead of holiday gatherings. The operational escalation comes as nationwide transmission persists. According to World Health Organization data cited by local officials, Nigeria recorded 72,374 cholera cases and 467 related deaths nationwide between January 1 and September 27, 2026. Emergency management teams are coordinating targeted interventions to strengthen public health responses across affected areas.",
+        "verified_figures": [
+          "72,374 cholera cases nationwide between January 1 and September 27, 2026",
+          "467 deaths nationwide between January 1 and September 27, 2026"
+        ],
+        "sources": [
+          {
+            "name": "The Trumpet Newspaper",
+            "url": "https://thetrumpet.ng/fcta-activates-emergency-operations-centre-as-cholera-outbreak-threatens-christmas-celebrations/"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Mpox Outbreak",
+        "score": 2.0,
+        "body": "Public health authorities in Toronto have declared an outbreak of mpox following a recent rise in infections. Local officials have confirmed 113 cases, with six individuals requiring hospitalization. Health agencies are urging eligible residents to receive two doses of the vaccine and advising infected individuals to isolate. The virus spreads primarily through close physical contact, and local health workers are focusing efforts on targeted vaccination campaigns to limit further transmission.",
+        "verified_figures": [
+          "113 confirmed cases",
+          "6 hospitalizations"
+        ],
+        "sources": [
+          {
+            "name": "The Business Standard",
+            "url": "https://www.tbsnews.net/videos/mpox-outbreak-declared-toronto-1628456"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Taiz Governorate, Yemen",
+      "score": 7.5,
+      "trigger": "Continued ground offensives, mortar strikes, and drone bombardment around residential districts of Taiz.",
+      "potential_impact": "Further civilian casualties, rapid destruction of municipal infrastructure, and worsening access blockades for displaced populations.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/mideast-december-11-2026-f03f37209ff8d72b30ebb10b2fc0210a"
+        }
+      ]
+    },
+    {
+      "location": "Carrefour, Haiti",
+      "score": 7.0,
+      "trigger": "Intensification of joint Haitian-Salvadoran security operations and drone strikes targeting armed gangs in high-density areas.",
+      "potential_impact": "Trapping of thousands of residents under siege conditions without food or water, accompanied by escalating civilian displacement.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+        }
+      ]
+    },
+    {
+      "location": "Gaza Strip",
+      "score": 7.0,
+      "trigger": "Persisting heavy winter rainfall combined with ongoing military strikes across vulnerable displacement sites.",
+      "potential_impact": "Additional structural collapses of war-damaged buildings and widespread sewage flooding in informal tent camps, leading to further fatalities and health hazards.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "The European Sting",
+          "url": "https://europeansting.com/2026/12/11/world-news-in-brief-deadly-floods-in-gaza-human-rights-under-attack-and-famine-risk-in-yemen/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Associated Press",
+        "count": 3
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "Facebook",
+        "count": 2
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 2
+      },
+      {
+        "name": "The European Sting",
+        "count": 2
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Big News Network.com",
+        "count": 1
+      },
+      {
+        "name": "European Civil Protection and Humanitarian Aid Operations",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "The Business Standard",
+        "count": 1
+      },
+      {
+        "name": "The Telegraph",
+        "count": 1
+      },
+      {
+        "name": "The Trumpet Newspaper",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1389,
+      "sources_cited": 15
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
