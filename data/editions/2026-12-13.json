@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-13",
+  "printed_time": "6:18 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An escalating Ebola outbreak in the Democratic Republic of the Congo has caused over 6,400 deaths, compounded by armed conflict in eastern provinces that has severed humanitarian access to seven health zones.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "A series of airstrikes targeting six provinces across Yemen resulted in 151 civilian casualties, including 72 deaths, over a 24-hour period.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Airstrikes and artillery shelling across the Gaza Strip killed at least 15 people and hit displacement tents in Al-Mawasi, bringing total conflict fatalities to 74,883.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Severe aid reductions and the return of 2.9 million Afghans have left 28 million people living in poverty, forcing humanitarian agencies to suspend broad winter distribution programs.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "Russian military strikes on civilian buses in Ukraine killed 25 people amid diplomatic proposals for a potential holiday ceasefire.",
+      "region": "Europe"
+    }
+  ],
+  "top_story": {
+    "score": 9.5,
+    "quote": "The Democratic Republic of the Congo is confronting its worst recorded Ebola outbreak with over 6,400 fatalities, as ongoing armed violence cuts off aid access to seven critical health zones.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "OPT/Gaza — Airstrikes Cause Mass Casualties and Deaths Across Gaza Strip",
+        "score": 8.5,
+        "body": "Israeli airstrikes across the Gaza Strip killed at least 15 people, including a mother whose baby was successfully delivered via emergency surgery after both parents died in the attack. Shelling also targeted displacement tents in Al-Mawasi, Khan Yunis, killing four civilians, alongside additional strikes in the Bureij refugee camp. Health authorities reported cumulative casualties from the ongoing conflict have reached 74,883 people killed and 176,526 injured.",
+        "verified_figures": [
+          "At least 15 killed in widespread airstrikes",
+          "Four killed in Al-Mawasi displacement camp shelling",
+          "74,883 cumulative deaths",
+          "176,526 cumulative injuries"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+          }
+        ]
+      },
+      {
+        "headline": "OPT/Gaza — Severe Flooding Threatens 1.4 Million Displaced Amid Aid Restrictions",
+        "score": 7.5,
+        "body": "Heavy winter rainfall across the Gaza Strip has flooded displacement camps and makeshift tents, compounding health and safety risks for vulnerable populations, according to the UN Office for the Coordination of Humanitarian Affairs. Approximately 1.4 million displaced Palestinians are residing in inadequate shelters that provide minimal protection against harsh weather. Humanitarian response efforts remain severe hampered by ongoing restrictions on the entry of essential aid and winterization supplies.",
+        "verified_figures": [
+          "Approximately 1.4 million people living in inadequate shelters"
+        ],
+        "sources": [
+          {
+            "name": "アラブニュース",
+            "url": "https://www.arabnews.jp/en/middle-east/un-warns-gaza-flooding-threatens-displaced-palestinians-amid-israeli-aid-restrictions-3001874"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Airstrikes Cause Over 150 Civilian Casualties Across Multiple Provinces",
+        "score": 8.5,
+        "body": "Sanaa's Ministry of Health reported 151 civilian casualties, including 72 people killed and 79 injured, from airstrikes across Yemen over a 24-hour period. Those killed included five children, while 22 children and nine women were among the wounded. The strikes targeted Sanaa city, Saada, Taiz, Bayda, Sanaa province, and Dhamar, causing widespread destruction to civilian residences, public facilities, and private property.",
+        "verified_figures": [
+          "151 civilian casualties",
+          "72 killed",
+          "5 children killed",
+          "79 injured",
+          "22 children injured",
+          "9 women injured"
+        ],
+        "sources": [
+          {
+            "name": "ABNA English",
+            "url": "https://en.abna24.com/news/1901107/Yemen-reports-151-civilian-casualties-in-Saudi-airstrikes-over"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen/Saudi Arabia — Houthis Claim Cross-Border Attacks Following Aden Strike",
+        "score": 5.5,
+        "body": "Yemen's Houthi movement claimed responsibility for strikes targeting Saudi Arabian infrastructure, including locations in Riyadh, the port city of Jeddah, and an oil pipeline. Separately, an attack on coastguard personnel in the southern Yemeni city of Aden resulted in four fatalities, according to local authorities. The military actions mark a further regional escalation amid ongoing cross-border operations.",
+        "verified_figures": [
+          "4 deaths in Aden coastguard attack"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Mass evacuations and displacement in Carrefour amid gang clashes",
+        "score": 7.5,
+        "body": "Escalating violence and a military offensive by Haitian security forces and Salvadoran troops against armed gangs in Carrefour have forced the evacuation of thousands of residents near Port-au-Prince. Evacuees were transported by boat from Kwawolli port to shelters in Léogâne and locations in the capital. The United Nations Office for the Coordination of Humanitarian Affairs reported that more than 2,600 people have been displaced since late November as clashes intensified. Armed gangs continue to control significant areas of the capital, leaving families trapped inside their homes or forced to flee without resources.",
+        "verified_figures": [
+          "2,600 people displaced since November 30",
+          "Thousands evacuated from Carrefour"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador & Peru — Severe El Niño flooding drives displacement risks",
+        "score": 5.0,
+        "body": "Severe flooding linked to a strengthening El Niño weather pattern has struck Ecuador and Peru, increasing displacement risks across Latin America and the Caribbean. The International Organization for Migration warned that vulnerable families face crop destruction and complete loss of livelihoods from single flood events. The agency urged immediate investment in disaster preparedness and response to protect at-risk communities and mitigate further forced displacement.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/el-nino-floods-hit-ecuador-and-peru-displacement-risks-mount"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Escalating Ebola Outbreak",
+        "score": 9.5,
+        "body": "The Democratic Republic of the Congo is confronting its worst Ebola outbreak on record, with government and international health statistics reporting over 13,000 confirmed cases and more than 6,400 deaths. According to the United Nations and the World Health Organization, escalating violence in the country's eastern region has severed humanitarian access to at least seven health zones, causing the epidemic to expand rapidly across an area larger than France. Surrounding nations, including South Sudan, have intensified border surveillance and issued public health alerts amid heightened risks of cross-border transmission.",
+        "verified_figures": [
+          "13,037 confirmed cases",
+          "6,495 deaths",
+          "7 health zones cut off from aid"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Fatal Drone Attack in West Kordofan",
+        "score": 7.0,
+        "body": "A drone strike targeted the Dabab area of West Kordofan, killing more than 30 people, including at least 20 members of a local Christian community. The attack was denounced by the Sudan People's Liberation Movement-North as a war crime and a severe violation of international humanitarian law. Religious and community leadership have issued urgent calls for international protection for civilians caught in the crossfire of Sudan's ongoing civil war.",
+        "verified_figures": [
+          "over 30 people killed",
+          "at least 20 Christians killed"
+        ],
+        "sources": [
+          {
+            "name": "www.christiantoday.com",
+            "url": "https://www.christiantoday.com/news/at-least-20-christians-killed-in-sudan-drone-strike-as-christian-leaders-appeal-for-prayer"
+          }
+        ]
+      },
+      {
+        "headline": "Somalia — Armed Clashes in Baidoa",
+        "score": 5.0,
+        "body": "Heavy fighting between Somali federal forces and militia loyal to former Southwest State President Abdiaziz Hassan Mohamed Laftagareen entered its fourth day in Baidoa. Following claims that foreign aircraft were involved, Türkiye's Center for Countering Disinformation publicly denied conducting F-16 airstrikes in the city, while confirming that Turkish military air units remain temporarily stationed in Somalia at the federal government's request.",
+        "verified_figures": [
+          "4 days of renewed fighting"
+        ],
+        "sources": [
+          {
+            "name": "Hiiraan Online",
+            "url": "https://www.hiiraan.com/news4/2026/Dec/206955/trkiye_denies_claims_its_fighter_jets_carried_out_airstrikes_in_somalias_baidoa.aspx"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian bus strikes kill 25 civilians as holiday ceasefire talks proceed",
+        "score": 7.5,
+        "body": "Russian strikes targeting civilian buses in Ukraine have killed 25 people. The casualties come as both Kyiv and Moscow express readiness for a potential holiday ceasefire covering Christmas and the New Year, though exact dates remain unconfirmed. Amid the security developments, diplomatic discussions have intensified. US President Donald Trump reportedly urged Ukrainian President Volodymyr Zelenskyy during a call to travel to Moscow for peace negotiations with Russian President Vladimir Putin, claiming that Putin would halt further escalation of the conflict.",
+        "verified_figures": [
+          "25 people killed"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/bus-strikes-kill-25-ukraine-holiday-truce-takes-shape"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan — Humanitarian Crisis Worsens Amid Aid Cuts, Winter Shortfalls, and Population Returns",
+        "score": 8.0,
+        "body": "An estimated 28 million people in Afghanistan were living in poverty in 2025, according to a report by the United Nations Development Programme. The humanitarian situation is compounding due to prolonged drought, aid reductions, and the return of approximately 2.9 million Afghans, which pushed an additional 1.4 million into hardship. Facing severe funding shortfalls, UNHCR has suspended its broader winter assistance program, leaving resources to assist only 26,600 vulnerable individuals. Separately, the European Union announced €5 million in extra humanitarian funding via UNICEF to provide therapeutic food for children suffering from severe malnutrition, raising its annual support to €167 million.",
+        "verified_figures": [
+          "28 million living in poverty in 2025",
+          "2.9 million Afghan returnees during the year",
+          "1.4 million additional people pushed into hardship",
+          "26,600 people to receive UNHCR winter aid",
+          "€5 million allocated by EU for child malnutrition aid",
+          "€167 million total EU humanitarian assistance to Afghanistan this year"
+        ],
+        "sources": [
+          {
+            "name": "The Kabul Tribune",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Serbia — Explosives plant blast kills 11 and injures nearly 1,800 near Belgrade",
+        "score": 7.5,
+        "body": "Authorities in Serbia declared a state of emergency following a massive explosion at an explosives plant near Baric, approximately 30 kilometers from Belgrade. The blast killed at least 11 people, including a firefighter and a police officer, and injured nearly 1,800 others, including more than 20 Chinese workers. The explosion caused widespread destruction in the nearby town, damaging homes and forcing resident evacuations. Serbian officials warned that local drinking water supplies could be contaminated. Three days of national mourning were declared as investigations continue, with officials stating sabotage has not been ruled out as a potential cause.",
+        "verified_figures": [
+          "11 people killed",
+          "nearly 1,800 people injured",
+          "more than 20 Chinese workers injured"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — School resumes normal activities in Kano following resolved cholera cases",
+        "score": 1.5,
+        "body": "Normal academic activities have continued at Government Girls’ College in Dala, Kano State, following a localized cholera occurrence. Health officials reported that two affected students responded to medical treatment and were discharged from the hospital. Authorities confirmed no additional cholera cases have been recorded at the institution, and routine school operations are proceeding without disruption ahead of the end-of-term holiday.",
+        "verified_figures": [
+          "2 students affected and discharged"
+        ],
+        "sources": [
+          {
+            "name": "Head Topics",
+            "url": "https://ng.headtopics.com/news/government-girls-college-dala-kano-continues-academic-90676781"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Yemen and Saudi Arabia",
+      "score": 6.0,
+      "trigger": "Cross-border attacks by Houthi forces targeting Saudi energy infrastructure and municipal targets could spark immediate coalition retaliatory airstrikes.",
+      "potential_impact": "Renewed cross-border strikes risk expanding civilian casualties and disrupting critical supply lines and infrastructure across major Yemeni urban centers.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+        }
+      ]
+    },
+    {
+      "location": "Baidoa, Somalia",
+      "score": 5.5,
+      "trigger": "Continued military engagements between Somali federal troops and regional militia loyal to the former Southwest State president could provoke wider localized escalation.",
+      "potential_impact": "Sustained urban conflict threatens to trigger population displacement within Baidoa and block critical humanitarian access.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Hiiraan Online",
+          "url": "https://www.hiiraan.com/news4/2026/Dec/206955/trkiye_denies_claims_its_fighter_jets_carried_out_airstrikes_in_somalias_baidoa.aspx"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "AFP",
+      "Associated Press",
+      "France 24 English"
+    ],
+    "all_sources": [
+      {
+        "name": "France 24 English",
+        "count": 5
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "Hiiraan Online",
+        "count": 2
+      },
+      {
+        "name": "ABNA English",
+        "count": 1
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "Head Topics",
+        "count": 1
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 1
+      },
+      {
+        "name": "The Kabul Tribune",
+        "count": 1
+      },
+      {
+        "name": "www.christiantoday.com",
+        "count": 1
+      },
+      {
+        "name": "アラブニュース",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 1/1 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1036,
+      "sources_cited": 11
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
