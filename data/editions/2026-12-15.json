@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-15",
+  "printed_time": "6:18 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "In the Democratic Republic of the Congo, the deadliest recorded Ebola outbreak has surpassed 6,600 deaths as armed conflict reaches displacement sites in Ituri province and obstructs containment efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Severe flash flooding across Nepal has left 626 people dead as search and emergency rescue teams navigate damaged infrastructure to reach impacted communities.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 3,
+      "text": "A shallow 5.8 magnitude earthquake in China's Gansu province killed at least 61 people, injured over 100 others, and damaged or destroyed more than 6,300 homes during freezing weather.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 4,
+      "text": "Verified civilian casualties in Ukraine rose 59 percent in the first nine months of 2026 amid intensified strikes on populated areas, as Russia announced proposed holiday ceasefires.",
+      "region": "Europe"
+    },
+    {
+      "rank": 5,
+      "text": "A Saudi-led coalition airstrike on a detention facility in Saada, northern Yemen, killed at least 57 people, including 32 captives scheduled for an upcoming prisoner exchange.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "The Democratic Republic of the Congo faces a compounding crisis as its deadliest Ebola outbreak on record surpasses 6,600 fatalities while intensifying armed conflict in Ituri province breaches displacement camps and severely hinders emergency health operations.",
+    "label": "AFRICA — DR Congo Ebola Outbreak and Escalating Conflict"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen — Dozens Killed in Coalition Airstrike on Saada Detention Facility",
+        "score": 8.0,
+        "body": "At least 57 people were killed in a Saudi-led coalition airstrike targeting a Houthi-administered detention centre in Saada, northern Yemen. Houthi officials stated that the dead included 32 captives scheduled for an upcoming prisoner exchange between Houthi rebels and Saudi-backed government forces. Physical evidence gathered from the site indicated that a UK-manufactured munition produced by a British subsidiary of a United States defence firm was used in the attack. The strike marks one of the single deadliest incidents recorded since hostilities renewed in Yemen during the summer.",
+        "verified_figures": [
+          "at least 57 people killed",
+          "32 captives scheduled for prisoner exchange killed"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Displacement Exceeds 400,000 Amid Escalating Access Restrictions",
+        "score": 7.5,
+        "body": "Intensified fighting in western Yemen has displaced more than 400,000 people as shrinking humanitarian access severely restricts aid delivery, the International Organization for Migration reported. Displaced families are relocating to insecure communities experiencing acute shortages of essential supplies, including clean water, food, shelter, and medical care. The agency warned that available safe areas for vulnerable populations are rapidly diminishing as conflict and access constraints worsen.",
+        "verified_figures": [
+          "more than 400,000 people displaced"
+        ],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/yemen-displacement-tops-400000-humanitarian-access-narrows"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Civilian Casualties in Khartoum Drone Attacks",
+        "score": 4.5,
+        "body": "Drone strikes targeting residential neighbourhoods in Khartoum killed one woman and injured several civilians. The Sudanese military reported intercepting multiple one-way attack drones over the capital and alleged that the Rapid Support Forces launched the munitions from Ethiopian territory, a claim that has not been independently verified. Egypt issued a diplomatic statement condemning the strikes on residential areas and called for an end to illegal arms supplies to militias.",
+        "verified_figures": [
+          "1 woman killed",
+          "several civilians injured"
+        ],
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://newscord.org/article/sudans-army-says-air-defenses-intercepted-drones-over-khartoum-woman-killed-civi--Story_20261214_64df9160"
+          }
+        ]
+      },
+      {
+        "headline": "Kuwait / Iran — Military Strikes Target US-Linked Base",
+        "score": 5.0,
+        "body": "Iranian state media reported that Islamic Revolutionary Guard Corps forces launched drone and missile attacks against a United States-linked military facility located in Kuwait. Kuwaiti military authorities confirmed that national air defence systems actively intercepted hostile drone threats overhead. The strikes mark a direct escalation in military engagements targeting foreign defense installations in the region.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "WE News English",
+            "url": "https://wenewsenglish.com/kuwait-intercepts-drone-attacks-as-iran-reports-strikes-on-us-base/"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Gang Violence Triggers Mass Displacement and Escalating Child Malnutrition",
+        "score": 7.5,
+        "body": "Escalating gang violence and security operations in Port-au-Prince and Carrefour have forced thousands of residents to flee while leaving others trapped without basic necessities. The International Organization for Migration reported 2,586 people displaced between 30 November and 9 December, with authorities organizing boat evacuations to temporary school shelters in Leogane. Thousands of residents remaining in Carrefour lack access to safe water, food, and healthcare services. Meanwhile, OCHA warned that ongoing violence and economic collapse are projected to leave more than 253,000 children under age five suffering from acute malnutrition by May.",
+        "verified_figures": [
+          "2,586 people (814 households) displaced between 30 November and 9 December",
+          "Over 300,000 displaced in Port-au-Prince area overall earlier this year",
+          "More than 253,000 children under age five expected to suffer from acute malnutrition by May"
+        ],
+        "sources": [
+          {
+            "name": "Global Issues.org",
+            "url": "https://www.globalissues.org/news/2026/12/13/44841"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Surge in Lethal Violence Prompting Military Deployment",
+        "score": 5.0,
+        "body": "At least 13 people were killed in a shooting in Colombia amid a wave of armed attacks across the country. Separately, a drone attack targeting the president's helicopter in Pasto, Nariño department, killed one woman and left another person in critical condition. Colombian authorities attributed the Pasto attack to a dissident faction of the former Revolutionary Armed Forces of Colombia led by rebel commander Iván Mordisco. In response, the government ordered the deployment of 300 military police personnel to conduct continuous security patrols in Pasto.",
+        "verified_figures": [
+          "At least 13 killed in armed shooting attack",
+          "1 woman killed and 1 person in critical condition in Pasto drone attack",
+          "300 military police personnel deployed to Pasto"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuela — Protests Over Low Wages and Pension Depletion Amid Economic Crisis",
+        "score": 3.0,
+        "body": "Workers, retirees, teachers, and union members protested in Caracas, demanding living wages and higher pensions. Demonstrators reported severe economic hardship driven by triple-digit inflation and national debt, with existing income levels insufficient to cover basic food and essential living costs, particularly impacting elderly residents.",
+        "verified_figures": [
+          "Triple-digit inflation rate"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/venezuelans-protest-starvation-wages-low-pensions/g-80051817"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola Outbreak and Escalating Conflict in Ituri",
+        "score": 9.0,
+        "body": "The Democratic Republic of the Congo's deadliest recorded Ebola outbreak has surpassed 13,200 confirmed cases and 6,600 deaths. Containment efforts are severely hindered by escalating violence in the east. Over the weekend, Doctors Without Borders reported that armed clashes reached the Plaine Savo displacement camp in Ituri province, home to 76,000 people, with fighting occurring on the grounds of a health post. Clashes in the area last week killed at least 18 people and injured 30 others. UN officials warned the epidemic is growing exponentially across an expanding geographical area, threatening regional spillover as security conditions obstruct medical response.",
+        "verified_figures": [
+          "13,241 confirmed Ebola cases",
+          "6,602 confirmed Ebola deaths",
+          "76,000 residents in Plaine Savo displacement camp",
+          "at least 18 people killed in clashes",
+          "30 people injured in clashes"
+        ],
+        "sources": [
+          {
+            "name": "CIDRAP",
+            "url": "https://www.cidrap.umn.edu/viral-hemorrhagic-fever/fighting-has-reached-large-refugee-camp-dr-congo-hindering-ebola-response"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Escalating Hostilities Displace Over 137,000 in Blue Nile State",
+        "score": 7.5,
+        "body": "Escalating armed conflict in Sudan's southeastern Blue Nile state since mid-October has killed at least 10 children and displaced over 137,000 people, according to UNICEF. The violence has triggered severe shortages of safe drinking water and worsening acute malnutrition among displaced families. Humanitarian access and basic health services remain heavily disrupted as hostilities persist across the region.",
+        "verified_figures": [
+          "at least 10 children killed",
+          "over 137,000 people displaced"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FAddisstandardEng%2Fphotos%2Fdaily_brief-unicef-says-at-least-10-children-killed-as-fighting-displaces-over-1%2F1609882834510280%2F"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Cholera and Malnutrition Risks in Borno State",
+        "score": 4.5,
+        "body": "In north-east Nigeria, humanitarians are highlighting the compounding crisis of cholera outbreaks and acute malnutrition in Borno State's Dikwa Local Government Area. Severe diarrheal infections have led to admissions at local treatment facilities in Dikwa, disproportionately threatening vulnerable populations. Inadequate health access and sanitation conditions continue to heighten transmission risks.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "OCHA",
+            "url": "https://www.unocha.org/news/tackling-deadly-link-between-cholera-and-malnutrition-north-east-nigeria"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Civilian Casualties Surge as Russia Pledges Holiday Ceasefires",
+        "score": 8.0,
+        "body": "Russia announced planned ceasefires in Ukraine over the Christmas and New Year holidays, including December 24 to 25, while warning it will respond if fighting continues. The announcement comes amid a sharp surge in civilian casualties. According to the UN Human Rights Monitoring Mission in Ukraine, verified civilian casualties in the first nine months of 2026 increased by 59 percent compared to the same period in 2025, driven by intensified strikes on populated areas. July recorded the highest monthly casualty total since May 2022. Separate data from ACLED documented 61,941 deaths in Ukraine over the past year.",
+        "verified_figures": [
+          "59 percent increase in verified civilian casualties in first nine months of 2026",
+          "76 percent surge in civilian casualties on Ukraine-controlled territory compared to same period last year",
+          "61,941 deaths in Ukraine over the past year",
+          "8,728 incidents targeting civilians"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Serbia — Industrial Explosion at TNT Manufacturing Plant",
+        "score": 4.0,
+        "body": "A deadly explosion occurred at a TNT plant in Serbia, prompting security concerns and speculation regarding foul play. The incident follows accusations from Moscow that Serbia has indirectly supplied military hardware to Ukraine. Specific casualty figures and the cause of the explosion remain unconfirmed.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/14/blast-serbian-tnt-plant-feeds-europes-fears-russian-attacks/"
+          }
+        ]
+      },
+      {
+        "headline": "Russia — 5.8 Magnitude Earthquake Recorded Off Kamchatka Coast",
+        "score": 2.0,
+        "body": "A magnitude 5.8 earthquake was recorded off the coast of Russia's Kamchatka region, approximately 69 kilometers from the town of Ossora. According to the Russian Academy of Sciences, the quake occurred at a depth of 20 kilometers. No casualties or structural damage have been reported.",
+        "verified_figures": [
+          "5.8 magnitude earthquake",
+          "epicenter depth of 20 kilometers",
+          "69 kilometers from Ossora"
+        ],
+        "sources": [
+          {
+            "name": "Aurora News",
+            "url": "https://auroranews.am/en/news/2026-12-14-strong-earthquake-in-russia"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "China — Shallow magnitude 5.8 earthquake strikes Gansu province",
+        "score": 9.0,
+        "body": "A shallow magnitude 5.8 earthquake struck a rural, mountainous region of Gansu province in northwestern China, killing at least 61 people and injuring more than 100 others. The tremor hit at a depth of 10 kilometers near the border with Ningxia. Preliminary assessments indicate that over 6,300 houses were damaged or destroyed. Emergency operations involving over 1,000 personnel are underway but remain hampered by active snowfall, sub-zero temperatures, and landslides blocking rural roads. Authorities have ordered an all-out effort to rescue victims and shelter displaced populations from the freezing weather.",
+        "verified_figures": [
+          "at least 61 people killed",
+          "more than 100 people injured",
+          "more than 6,300 houses damaged or destroyed",
+          "over 1,000 rescue and emergency medical personnel mobilized"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Deepening socio-economic crisis leaves 28 million in poverty",
+        "score": 7.5,
+        "body": "According to a report by the United Nations Development Programme, an estimated 28 million people in Afghanistan were living in poverty in 2025. The country's humanitarian crisis is escalating due to persistent drought, declining international assistance, and the return of approximately 2.9 million Afghans during the year. This influx of returnees pushed an additional 1.4 million people into severe hardship. While Afghanistan recorded a second consecutive year of economic growth, the broader socio-economic outlook remains severely constrained by shrinking aid and growing population pressure.",
+        "verified_figures": [
+          "28 million people living in poverty in 2025",
+          "2.9 million Afghan returnees in 2025",
+          "1.4 million additional people pushed into hardship"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Fatality Toll Surges Past 6,400",
+        "score": 9.0,
+        "body": "Health authorities and the United Nations report that an Ebola outbreak originating in eastern Democratic Republic of the Congo has killed 6,495 people since May 2026. Over 13,000 cases have been confirmed, reflecting a case-fatality rate near 50 percent. Decades of violent conflict in the region have weakened health infrastructure, severely accelerating disease transmission across communities and borders. Humanitarian funding cuts cast further uncertainty over control efforts as the outbreak threatens to worsen, making it the second-largest Ebola epidemic on record.",
+        "verified_figures": [
+          "6,495 dead",
+          "over 13,000 confirmed cases",
+          "nearly 50% case fatality rate"
+        ],
+        "sources": [
+          {
+            "name": "MedPage Today",
+            "url": "https://www.medpagetoday.com/infectiousdisease/ebola/124263"
+          }
+        ]
+      },
+      {
+        "headline": "Nepal — Flash Floods Kill Over 600",
+        "score": 9.0,
+        "body": "Severe flash flooding across Nepal has resulted in a death toll of 626 people as search and emergency rescue operations continue. Local response teams are attempting to navigate disrupted infrastructure to locate missing residents and deliver assistance to impacted areas. Comprehensive assessments of total displacement and structural damage remain underway.",
+        "verified_figures": [
+          "626 dead"
+        ],
+        "sources": [
+          {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/death-toll-surges-to-626-in-nepal-flash-floods-rescue-efforts-continue/"
+          }
+        ]
+      },
+      {
+        "headline": "China — Gansu Earthquake Kills 61",
+        "score": 7.5,
+        "body": "A magnitude 5.8 earthquake in northwestern Gansu province has killed at least 61 people and injured 88 others, according to Chinese state media reports. Emergency teams have been deployed to assess structural destruction, search for survivors in damaged buildings, and provide urgent medical care to victims.",
+        "verified_figures": [
+          "at least 61 people killed",
+          "88 injured"
+        ],
+        "sources": [
+          {
+            "name": "DW News",
+            "url": "https://www.facebook.com/deutschewellenews/videos/chinese-state-media-said-at-least-61-people-were-killed-and-another-88-were-inju/1470576755052558/"
+          }
+        ]
+      },
+      {
+        "headline": "Serbia — Factory Explosions Kill 14 and Displace Thousands in Barić",
+        "score": 7.0,
+        "body": "Pre-dawn explosions at a state-owned explosives factory in the Belgrade suburb of Barič killed at least 14 people and injured more than 1,700. The blasts damaged hundreds of structures, blowing off doors, windows, and roofs, while severing local power and water supplies. Police evacuated nearly 6,000 residents and cordoned off the Prva Iskra-Namenska Proizvodnja facility while investigations continue into the cause of the blasts.",
+        "verified_figures": [
+          "at least 14 people killed",
+          "more than 1,700 injured",
+          "nearly 6,000 people evacuated"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261214-serbia-bari%C4%87-residents-return-to-homes-devastated-by-factory-explosions"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Kuwait / Iran",
+      "score": 5.0,
+      "trigger": "Continued drone and missile strikes by Iranian forces targeting United States-linked bases in Kuwait could spark direct military counter-strikes within the next 72 hours.",
+      "potential_impact": "Broader regional escalation threatening civil infrastructure, air space safety, and regional humanitarian operations.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "WE News English",
+          "url": "https://wenewsenglish.com/kuwait-intercepts-drone-attacks-as-iran-reports-strikes-on-us-base/"
+        }
+      ]
+    },
+    {
+      "location": "Pasto, Colombia",
+      "score": 5.0,
+      "trigger": "The deployment of 300 military police following a dissident FARC drone attack targeting executive transport could prompt violent retaliatory clashes in Nariño department over the next 72 hours.",
+      "potential_impact": "Increased risk of civilian crossfire casualties, movement restrictions, and localized displacement in urban and rural areas.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post",
+      "OCHA"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 4
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "WE News English",
+        "count": 2
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Aurora News",
+        "count": 1
+      },
+      {
+        "name": "CIDRAP",
+        "count": 1
+      },
+      {
+        "name": "DD News",
+        "count": 1
+      },
+      {
+        "name": "DW News",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "Global Issues.org",
+        "count": 1
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 1
+      },
+      {
+        "name": "MedPage Today",
+        "count": 1
+      },
+      {
+        "name": "NewsCord",
+        "count": 1
+      },
+      {
+        "name": "OCHA",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "Washington Post",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "3 item(s) had no extractable figures in available reporting.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1255,
+      "sources_cited": 20
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
