@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-16",
+  "printed_time": "6:21 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The Central Africa Ebola outbreak has surpassed 13,200 confirmed cases and 6,600 deaths, prompting WHO to request a six-month humanitarian truce as conflict in the Democratic Republic of the Congo disrupts response operations.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 2,
+      "text": "A joint anti-gang security operation in Carrefour, Haiti, resulted in at least 297 deaths, 150 injuries, and the displacement of thousands of residents.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "A shallow earthquake in China's Gansu province killed at least 62 people and forced over 12,900 residents into temporary shelters amid severe sub-zero temperatures.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 4,
+      "text": "Continued military strikes across Gaza have brought the total recorded Palestinian death toll to 74,905, placing extreme strain on surviving medical facilities.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Russian air strikes on Kyiv killed at least 12 people and injured nine others during the initiation of a major bilateral prisoner exchange.",
+      "region": "Europe"
+    }
+  ],
+  "top_story": {
+    "score": 9.5,
+    "quote": "The regional Ebola outbreak in Central Africa has infected over 13,200 people and killed more than 6,600, with active conflict in the Democratic Republic of the Congo severely obstructing medical interventions and containment efforts.",
+    "label": "GLOBAL / CROSS-CUTTING — Central Africa Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza/OPT — Civilian casualties mount as death toll surpasses 74,900",
+        "score": 8.5,
+        "body": "Health authorities in Gaza reported that continued Israeli military strikes have brought the total recorded Palestinian death toll to 74,905 since October 2023, with at least 176,588 total injuries documented. The Gaza Health Ministry stated that recent strikes over a 24-hour period resulted in additional fatalities and injuries, despite a ceasefire that took effect in October. Local hospitals continue to treat wounded civilians while international bodies call for an end to military attacks across the enclave.",
+        "verified_figures": [
+          "74,905 total deaths recorded in Gaza",
+          "176,588 total injuries recorded in Gaza"
+        ],
+        "sources": [
+          {
+            "name": "Pakistan Today",
+            "url": "https://www.pakistantoday.com.pk/2026/12/16/gaza-death-toll-rises-to-74905-as-israeli-attacks-continue-despite-ceasefire"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Hostilities in western Yemen displace over 400,000 people",
+        "score": 7.5,
+        "body": "More than 400,000 people have been displaced following escalated fighting in western Yemen, according to the International Organization for Migration. Continued military clashes and severe restrictions on humanitarian access have left displaced families unable to obtain essential food, water, shelter, and medical care. The agency warned that safe areas are rapidly diminishing as civilians are forced to move between communities that already suffer from extreme resource shortages and chronic insecurity.",
+        "verified_figures": [
+          "More than 400,000 people displaced in western Yemen"
+        ],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/yemen-displacement-tops-400000-humanitarian-access-narrows"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Casualties and service collapses reported under Taiz siege",
+        "score": 7.0,
+        "body": "The Yemeni government reported that an ongoing Houthi blockade of Taiz Governorate since August 10 has resulted in 846 civilian casualties. Statements from Information Minister Salem Thabet al-Awlaki detailed 195 deaths and 651 injuries, noting that women and children represent a large proportion of the victims. The siege has severely disrupted local infrastructure, forcing 252 healthcare facilities across the governorate out of service and leaving essential civilian services largely non-functional.",
+        "verified_figures": [
+          "846 total civilian casualties reported in Taiz",
+          "195 deaths recorded, including 52 children and 31 women",
+          "651 injured, including 188 children and 136 women",
+          "252 healthcare facilities forced out of service"
+        ],
+        "sources": [
+          {
+            "name": "SANA",
+            "url": "https://sana.sy/en/international/2368673/"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Civilian fatality reported in Khartoum drone attack",
+        "score": 4.5,
+        "body": "Medical sources reported that a drone attack carried out by the Rapid Support Forces in Khartoum killed one woman and injured several other individuals. Detailed information regarding structural damage or further casualties remains limited. The strike underscores persistent security hazards for civilians remaining in urban zones of the capital amidst ongoing conflict.",
+        "verified_figures": [
+          "1 woman killed in Khartoum",
+          "Several civilians injured"
+        ],
+        "sources": [
+          {
+            "name": "Medafrica Times",
+            "url": "https://medafricatimes.com/47503-sudan-woman-killed-several-injured-in-rsf-drone-attack-on-khartoum-medics.html"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Hundreds Killed in Carrefour Anti-Gang Operation",
+        "score": 9.0,
+        "body": "At least 297 people were killed and 150 injured between 2 and 10 December during a joint anti-gang security operation in Carrefour, west of Port-au-Prince, according to the United Nations. The security offensive involved Haitian police and Salvadoran military personnel, with El Salvador confirming three of its soldiers were killed in clashes. The UN warned that actual casualties are likely higher due to restricted access to affected areas. Thousands of residents fled the violence. UN High Commissioner for Human Rights Volker Türk expressed grave concern over the conduct of the operation, calling for an investigation into human rights violations and emphasizing that security operations must prioritize the protection of human life.",
+        "verified_figures": [
+          "at least 297 people killed",
+          "150 people injured",
+          "3 Salvadoran soldiers killed",
+          "thousands of people fled"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/three-salvadoran-soldiers-killed-haiti-gang-raid-2026-12-15/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cqly40gg0jglo"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Clashes and attacks on health facilities in Ituri disrupt Ebola response",
+        "score": 9.0,
+        "body": "Fighting between armed groups near the Plaine Savo displacement site in Ituri Province has damaged a health facility and forced healthcare workers and patients to flee, disrupting Ebola response activities for 76,000 displaced people. Explosive weapons damaged a pharmacy and vaccination room, leading several humanitarian organizations to suspend operations in the area. The Democratic Republic of the Congo is experiencing an ongoing Ebola outbreak, which has recorded over 13,200 confirmed cases and nearly 6,600 deaths nationwide, with official reporting indicating a 50 percent fatality rate.",
+        "verified_figures": [
+          "76,000 displaced people in Ituri",
+          "more than 13,200 confirmed cases nationwide",
+          "nearly 6,600 deaths nationwide",
+          "50% fatality rate"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fatality-rate-congos-ebola-outbreak-reaches-50-2026-12-15/"
+          }
+        ]
+      },
+      {
+        "headline": "Kenya — Health authorities initiate final countdown to declare end of Ebola outbreak",
+        "score": 2.0,
+        "body": "Health authorities in Kenya have initiated a mandatory 42-day observation window and plan to declare the country free of Ebola on December 23, provided no new infections are identified. The outbreak began in October following an imported case of the Bundibugyo strain from the Democratic Republic of the Congo. Officials confirmed that the final patient has been discharged from care, all remaining contacts have completed quarantine, and no individuals remain under treatment.",
+        "verified_figures": [
+          "42-day observation window"
+        ],
+        "sources": [
+          {
+            "name": "Channel Africa",
+            "url": "https://www.channelafrica.co.za/channelafrica/news/kenya-enters-final-countdown-to-end-ebola-outbreak/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Deadly Russian missile strikes hit Kyiv",
+        "score": 8.0,
+        "body": "Russian strikes targeted the Ukrainian capital of Kyiv, killing at least 12 people and leaving nine others seriously injured, including three children. The heavy aerial attack occurred simultaneously with the launch of a major prisoner swap between Ukraine and Russia. Emergency personnel worked to assist casualties amid damaged infrastructure in the city. The assault highlights the severe ongoing threat to civilian lives in populated urban areas as aerial bombardments persist across Ukraine.",
+        "verified_figures": [
+          "at least 12 people killed",
+          "9 people seriously injured",
+          "3 children among injured"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — UN reports over 18,000 civilian deaths since full-scale war began",
+        "score": 7.5,
+        "body": "The United Nations warned the Security Council that civilian casualties in Ukraine have surged, making 2026 one of the deadliest periods of the conflict. UN Under-Secretary-General Rosemary DiCarlo stated that human rights officials have documented at least 18,342 civilian deaths, including 889 children, since the full-scale invasion began. Additionally, 59,290 civilians have been injured, including 3,618 children. The UN noted that actual casualties are likely substantially higher and called for diplomatic efforts to reach a peaceful resolution.",
+        "verified_figures": [
+          "at least 18,342 civilian deaths",
+          "889 children killed",
+          "59,290 civilians injured",
+          "3,618 children injured"
+        ],
+        "sources": [
+          {
+            "name": "سانا",
+            "url": "https://sana.sy/en/international/2368557/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine/Russia — Largest prisoner exchange of war begins",
+        "score": 5.0,
+        "body": "Ukraine and Russia have initiated their largest prisoner of war swap since the start of the full-scale conflict, exchanging 500 captives each in the first phase. US President Donald Trump, who brokered the deal, stated that approximately 1,702 prisoners are scheduled to be exchanged by each side over the course of the week. The exchange represents the most significant bilateral transfer of detainees between the two nations to date.",
+        "verified_figures": [
+          "500 prisoners exchanged by each side",
+          "around 1,702 prisoners to be swapped by each side"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "After Deadly Earthquake in China Claims 62 Lives, Freezing Weather Is the Major Threat ...",
+        "score": 10.0,
+        "body": "The Briefing: - A shallow earthquake in Gansu province has killed at least 62 people and displaced more than 7,000 residents amid snow and sub-zero temperatures. - With initial rescue searches largely wrapped up, authorities are rushing winter tents, stoves, and supplies to shelter survivors from multi-day freezing weather. - Several key figures remain unsettled, including whether 41 people previously reported trapped are accounted for and how fast relief reaches icy rural roads. A shallow earthquake in northwestern China has left 62 people dead and forced more than 7,000 residents to leave their homes, just as snow and sub-zero cold settle over Gansu province, the Associated Press reported.",
+        "verified_figures": [
+          "62 people",
+          "41 people"
+        ],
+        "sources": [
+          {
+            "name": "Latin Times",
+            "url": "https://www.latintimes.com/china-gansu-earthquake-snow-cold-relief-602789"
+          }
+        ]
+      },
+      {
+        "headline": "Thousands face freezing temperatures after deadly earthquake devastates villages in nor...",
+        "score": 8.5,
+        "body": "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/china-earthquake-gansu-huining-21c63b7b68ca0f2603ff6ba3c92d1c45"
+          }
+        ]
+      },
+      {
+        "headline": "Over 12 900 people evacuated to temporary shelters from earthquake-hit Gansu province i...",
+        "score": 8.5,
+        "body": "Over 12 900 people evacuated to temporary shelters from earthquake-hit Gansu province in China.",
+        "verified_figures": [
+          "900 people"
+        ],
+        "sources": [
+          {
+            "name": "The Week",
+            "url": "https://www.theweek.in/wire-updates/international/2026/12/15/over-12-900-people-evacuated-to-temporary-shelters-from-earthquake-hit-gansu-province-in-china.html"
+          }
+        ]
+      },
+      {
+        "headline": "Death toll from India’s mine blast rises to at least 18",
+        "score": 8.0,
+        "body": "Death toll from India’s mine blast rises to at least 18. Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo / Central Africa — Ebola Outbreak Surpasses 13,000 Cases",
+        "score": 9.5,
+        "body": "A Bundibugyo Ebola virus outbreak in Central Africa has infected 13,241 people and killed 6,602 across five countries, according to the Africa CDC. The Democratic Republic of the Congo is severely affected, accounting for 13,210 confirmed cases and 6,598 deaths. Active armed conflict and the absence of a proven vaccine have exacerbated the public health crisis. World Health Organization Director-General Tedros Adhanom Ghebreyesus requested a minimum six-month humanitarian truce from the UN Security Council to allow medical access. Additionally, G20 leaders welcomed over $2.5 billion in pledges to support containment efforts.",
+        "verified_figures": [
+          "13,241 confirmed cases across five countries",
+          "6,602 deaths across five countries",
+          "13,210 confirmed cases in the DRC",
+          "6,598 deaths in the DRC",
+          "3,748 recovered patients",
+          "49.9 per cent case fatality rate",
+          "more than USD 2.5 billion in assistance pledges"
+        ],
+        "sources": [
+          {
+            "name": "Premium Times Nigeria",
+            "url": "https://www.premiumtimesng.com/health/health-news/932638-ebola-cases-surpass-13000-deaths-hit-6602-across-five-countries.html"
+          }
+        ]
+      },
+      {
+        "headline": "Paraguay — Flooding Kills 17 and Displaces Thousands",
+        "score": 5.5,
+        "body": "Severe flooding in Paraguay has left 17 people dead and forced thousands from their homes, according to media reports. The disaster has triggered emergency conditions and widespread displacement across affected areas. Further details regarding response operations, humanitarian access, and damage assessments remain limited as conditions develop.",
+        "verified_figures": [
+          "17 dead",
+          "thousands displaced"
+        ],
+        "sources": [
+          {
+            "name": "teleSUR English",
+            "url": "https://www.telesurenglish.net/paraguay-floods-leave-17-dead/"
+          }
+        ]
+      },
+      {
+        "headline": "United States — FEMA Suspends Disaster Aid to Minnesota",
+        "score": 3.5,
+        "body": "The Federal Emergency Management Agency has immediately suspended all disaster aid and grant funding to the state of Minnesota. The decision leaves state and municipal governments without federal assistance for wildfire, flood, and emergency responses. According to reported internal correspondence from FEMA Region 5 leadership, the halt follows warnings from the White House Budget Director regarding federal funding. Minnesota officials stated they have not received formal notification or official justification explaining the abrupt suspension.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "SSBCrack",
+            "url": "https://news.ssbcrack.com/fema-halts-all-disaster-aid-to-minnesota-leaving-flood-and-wildfire-assistance-in-limbo/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Ituri Province, Democratic Republic of the Congo",
+      "score": 8.0,
+      "trigger": "Renewed clashes between armed groups near displacement sites over the next 72 hours could force health workers to entirely abandon local medical facilities.",
+      "potential_impact": "An abrupt cessation of health and vaccination services would expose 76,000 displaced civilians to unchecked Ebola transmission in an area with a 50 percent fatality rate.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fatality-rate-congos-ebola-outbreak-reaches-50-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "location": "Western Yemen",
+      "score": 7.5,
+      "trigger": "Further intensification of armed clashes along western frontlines over the next 72 hours could completely cut off remaining humanitarian access routes.",
+      "potential_impact": "More than 400,000 displaced civilians would be left without essential food, water, and shelter in communities already suffering from acute resource shortages.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "International Organization for Migration",
+          "url": "https://www.iom.int/news/yemen-displacement-tops-400000-humanitarian-access-narrows"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Channel Africa",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "Latin Times",
+        "count": 1
+      },
+      {
+        "name": "Medafrica Times",
+        "count": 1
+      },
+      {
+        "name": "Pakistan Today",
+        "count": 1
+      },
+      {
+        "name": "Premium Times Nigeria",
+        "count": 1
+      },
+      {
+        "name": "SANA",
+        "count": 1
+      },
+      {
+        "name": "SSBCrack",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "The Week",
+        "count": 1
+      },
+      {
+        "name": "teleSUR English",
+        "count": 1
+      },
+      {
+        "name": "سانا",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "3 item(s) had no extractable figures in available reporting.",
+      "3 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Corroboration check added 1 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 7/7 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 5/6 region(s) with candidate material generated via Gemini (LLM), 1 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1347,
+      "sources_cited": 17
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
