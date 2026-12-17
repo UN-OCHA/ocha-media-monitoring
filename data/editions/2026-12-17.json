@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-17",
+  "printed_time": "6:29 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Aden — Yemeni sources reported on Tuesday that several members of government forces were killed and wounded following a Houthi ballistic‑missile attack in the Khur Amira area along the coast of Lahj province.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 2,
+      "text": "Taiz – Yemeni sources reported on Saturday that more than 70 Houthi fighters were killed and dozens wounded, mostly as a result of airstrikes targeting gatherings and military vehicles in the governorates of Taiz and Lahj over the past 48 hours.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "News: #Ethiopian migrants abused at every border on dangerous route to #Saudi_Arabia, HRW says Addis Abeba — Ethiopian migrants and asylum seekers traveling through #Djibouti and #Yemen toward Saudi Arabia face killings, torture, trafficking, arbitrary detention and unlawful expulsions at every stage of the journey, Human Rights Watch (#HRW) said in a report released on 16 December. The 65-page report, titled “I Lost So Much: Killings and Abuses of Ethiopian Migrants Across the Eastern Route,” documents abuses by traffickers and authorities in the three countries between 2024 and 2026. HRW said Saudi border guards continued to shoot Ethiopian migrants, including children, three years after the organization documented mass killings along the Yemen-Saudi border in 2023. https://addisstandard.com/?p=62080.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Doctors Without Borders, or Médecins Sans Frontières (MSF), said a health post in the Democratic Republic of the Congo (DRC) was attacked as fighting continued in a province at the epicenter of the Ebola outbreak.",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "Aden — Yemeni sources reported on Tuesday that several members of government forces were killed and wounded following a Houthi ballistic‑missile attack in the Khur Amira area along the coast of Lahj province.",
+    "label": "MIDDLE EAST — Yemen: Deadly Houthi Attack on Lahj Coast Leaves Casualties"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen: Deadly Houthi Attack on Lahj Coast Leaves Casualties",
+        "score": 10.0,
+        "body": "Aden — Yemeni sources reported on Tuesday that several members of government forces were killed and wounded following a Houthi ballistic‑missile attack in the Khur Amira area along the coast of Lahj province. According to the sources, the missile struck a gathering of troops from the government’s National Shield Forces, resulting in multiple fatalities and injuries. Government forces have been stationed in Khur Amira in preparation for reinforcing frontlines witnessing ongoing clashes in the border areas between Taiz and Lahj, as well as the Kahbub mountain range overlooking the Bab al‑Mandab Strait. Field sources confirmed that the Houthi group made territorial gains on Monday, seizing a mo",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/index.php/special-reports/13886"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen: More than 70 Houthis killed in airstrikes in Taiz , Lahj governorates",
+        "score": 10.0,
+        "body": "Taiz – Yemeni sources reported on Saturday that more than 70 Houthi fighters were killed and dozens wounded, mostly as a result of airstrikes targeting gatherings and military vehicles in the governorates of Taiz and Lahj over the past 48 hours. The sources confirmed that the airstrikes were concentrated in the Hayfan and Wadi al-Dhabab areas of Taiz governorate, while similar strikes targeted Houthi positions in the al-Maqatirah and al-Mudharabah districts of Lahj governorate. Field sources confirmed the continuation of clashes between government forces and the Houthi group in the al-Maqatirah district of Lahj governorate. The sources explained that despite the airstrikes, the Houthi group",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/index.php/special-reports/14283"
+          }
+        ]
+      },
+      {
+        "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+        "score": 10.0,
+        "body": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries. Continue reading...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/"
+          }
+        ]
+      },
+      {
+        "headline": "News: #Ethiopian migrants abused at every border on dangerous route to #Saudi_Arabia, H...",
+        "score": 10.0,
+        "body": "News: #Ethiopian migrants abused at every border on dangerous route to #Saudi_Arabia, HRW says Addis Abeba — Ethiopian migrants and asylum seekers traveling through #Djibouti and #Yemen toward Saudi Arabia face killings, torture, trafficking, arbitrary detention and unlawful expulsions at every stage of the journey, Human Rights Watch (#HRW) said in a report released on 16 December. The 65-page report, titled “I Lost So Much: Killings and Abuses of Ethiopian Migrants Across the Eastern Route,” documents abuses by traffickers and authorities in the three countries between 2024 and 2026. HRW said Saudi border guards continued to shoot Ethiopian migrants, including children, three years after the organization documented mass killings along the Yemen-Saudi border in 2023. https://addisstandard.com/?p=62080.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FAddisstandardEng%2Fphotos%2Fnews-ethiopian-migrants-abused-at-every-border-on-dangerous-route-to-saudi_arabi%2F1611099631055267%2F"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "3 Salvadoran soldiers killed, 2 wounded in clashes with Haitian gangs",
+        "score": 9.5,
+        "body": "Overview: Three Salvadoran soldiers were killed and two wounded during an operation against gangs in Haiti, the country’s armed forces said Tuesday. The deaths bring the total to six Salvadorans killed since their deployment in October to search for and rescue four of their compatriots—members of the United Nations-backed Gang Suppression Force—who went missing after an earlier ambush. PORT-AU-PRINCE — Three members of El Salvador’s military contingent in Haiti were killed and two others wounded during an operation against gangs, the Salvadoran Armed Forces said Tuesday. In a statement, the armed forces said their personnel had engaged gang members during an operation in Haiti. They did not",
+        "verified_figures": [
+          "2 wounded"
+        ],
+        "sources": [
+          {
+            "name": "The Haitian Times",
+            "url": "https://haitiantimes.com/2026/12/16/three-salvadoran-soldiers-killed-two-wounded-haiti-operation/"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti - Carrefour : At least 300 dead and 150 wounded in the offensive against gangs",
+        "score": 9.5,
+        "body": "| New revised electoral calendar (Oct. 28, 2026) | | Haiti - Carrefour : At least 300 dead and 150 wounded in the offensive against gangs A bloodbath occurred in Haiti between December 2 and 10 during a major offensive by specialized units of the Haitian National Police, supported by Salvadoran soldiers—against gangs controlling the commune of Carrefour. The operation involved gunfire from helicopters and the use of combat drones. On Tuesday, December 15, the United Nations Integrated Office in Haiti (BINUH) revealed that \"297 people were killed and 150 others injured between December 2nd and 10 in Carrefour,\" adding that \"the actual number of victims is likely higher, given the difficulties",
+        "verified_figures": [
+          "300 dead",
+          "150 wounded",
+          "297 people"
+        ],
+        "sources": [
+          {
+            "name": "HaitiLibre.com",
+            "url": "https://www.haitilibre.com/en/news-49126-haiti-carrefour-at-least-300-dead-and-150-wounded-in-the-offensive-against-gangs.html"
+          }
+        ]
+      },
+      {
+        "headline": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak",
+        "score": 9.5,
+        "body": "What the CDC’s shift on measles deaths reveals about the U.S. outbreak.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/ripple/2026/12/16/what-cdcs-shift-measles-deaths-reveals-about-us-outbreak/"
+          }
+        ]
+      },
+      {
+        "headline": "Mergui-Tavoy District Short Update: Burma Army air strike and shelling killed one villa...",
+        "score": 8.5,
+        "body": "Mergui-Tavoy District Short Update: Burma Army air strike and shelling killed one villager and Burma Army arbitrary arrest resulted in the death of at least one villager in K’Ser Doh Township (September to October 2026).",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/myanmar/mergui-tavoy-district-short-update-burma-army-air-strike-and-shelling-killed-one-villager-and-burma-army-arbitrary-arrest-resulted-death-least-one-villager-kser-doh-township-september-october-2026"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Doctors Without Borders says health post attacked in DRC amid Ebola outbreak",
+        "score": 10.0,
+        "body": "Doctors Without Borders, or Médecins Sans Frontières (MSF), said a health post in the Democratic Republic of the Congo (DRC) was attacked as fighting continued in a province at the epicenter of the Ebola outbreak. The medical organization said the attack took place on Friday on the grounds of the Plaine Savo displacement camp in Ituri province. MSF said healthcare staff and patients were forced to flee and explosive weapons damaged a vaccination room and the pharmacy. \"We are appalled that fighting reached the grounds of a health post, demonstrating a profound disregard for the protection owed to civilians, patients, health care workers and our medical mission,\" Frédéric Lai Manantsoa, MSF's",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ABC Audio Digital Syndication",
+            "url": "https://digital.abcaudio.com/news/doctors-without-borders-says-health-post-attacked-drc-amid-ebola-outbreak"
+          }
+        ]
+      },
+      {
+        "headline": "Quick takes: Anthrax deaths in Kenya, Ebola outbreak continues, Tulane gets new funds f...",
+        "score": 10.0,
+        "body": "Quick takes: Anthrax deaths in Kenya, Ebola outbreak continues, Tulane gets new funds for measles treatments.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "CIDRAP",
+            "url": "https://www.cidrap.umn.edu/anthrax/quick-takes-anthrax-deaths-kenya-ebola-outbreak-continues-tulane-gets-new-funds-measles"
+          }
+        ]
+      },
+      {
+        "headline": "The Ebola outbreak in the DRC surpasses 13,300 cases and is approaching 6,700 deaths",
+        "score": 10.0,
+        "body": "The Ebola outbreak in the DRC surpasses 13,300 cases and is approaching 6,700 deaths.",
+        "verified_figures": [
+          "13,300 cases",
+          "6,700 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Demócrata",
+            "url": "https://www.democrata.es/en/international/the-ebola-outbreak-in-the-drc-surpasses-13-300-cases-and-is-approaching-6-700-deaths/"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan child deaths mount as war, drought, aid cuts deepen food crisis | Daily Sabah",
+        "score": 10.0,
+        "body": "Hunger-related deaths, especially among children, are mounting in across Sudan and Darfur in particular, as three years of war, a punishing drought and steep cuts in food aid push millions toward widespread famine, experts and health officials say. During a rare visit to Darfur in November, The Associated Press found skeletal children, mothers too malnourished to breastfeed, barren farms and dead animal carcasses along desert roads. Families said they had cut back to one or two meals a day, and some went days without eating. Health officials have documented hundreds of hunger-related deaths over the past two years – a likely undercount because fighting between Sudan's army and the paramilita",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Daily Sabah",
+            "url": "https://www.dailysabah.com/world/africa/sudan-child-deaths-mount-as-war-drought-aid-cuts-deepen-food-crisis"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "More than 20 injured as Russian strikes batter southeastern Ukraine",
+        "score": 7.5,
+        "body": "More than 20 injured as Russian strikes batter southeastern Ukraine.",
+        "verified_figures": [
+          "20 injured"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/more-than-20-injured-russian-strikes-batter-southeastern-ukraine-2026-12-17/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine: A Nation Displaced",
+        "score": 7.0,
+        "body": "Note from Matthew Parish, Editor-in-Chief. The Lviv Herald is a unique and independent source of analytical journalism about the war in Ukraine and its aftermath, and all the geopolitical and diplomatic consequences of the war as well as the tremendous advances in military technology the war has yielded. To achieve this independence, we rely exclusively on donations. Please donate if you can, with the buttons at the top of this page.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "www.lvivherald.com",
+            "url": "https://www.lvivherald.com/post/ukraine-a-nation-displaced"
+          }
+        ]
+      },
+      {
+        "headline": "Strong mag. 5.0 earthquake - 55 km east of Ossora, RU.92.undefined = Karaginskiy Rayon,...",
+        "score": 6.5,
+        "body": "Strong mag. 5.0 earthquake - 55 km east of Ossora, RU.92.undefined = Karaginskiy Rayon, Kamchatka, Russia, on Thursday, Dec 17, 2026, at 11:37 am (GMT +12).",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Volcano Discovery",
+            "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23859345/mag5quake-Dec-16-2026-Kamchatka-Peninsula-Russia.html"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine's Zelenskiy calls for efforts to support holiday ceasefires as step to peace",
+        "score": 5.5,
+        "body": "Ukraine's Zelenskiy calls for efforts to support holiday ceasefires as step to peace.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/ukraines-zelenskiy-calls-efforts-support-holiday-ceasefires-step-peace-2026-12-16/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Bangladesh: KNF Member Killed in Bandarban Gunfight; BGB Personnel Injured Near India-M...",
+        "score": 8.5,
+        "body": "Dhaka (Bangladesh), December 16(HS): Fresh gunfire was reported from the remote tri-border region of Bangladesh, India and Myanmar, where a member of the armed Kuki-Chin National Front (KNF) was killed and a Border Guard Bangladesh (BGB) personnel was injured in separate exchanges of fire in Bandarban district. According to reports published by The Daily Sun, The Daily Star and the Dhaka Tribune, the incidents took place on Tuesday in the Ruma area of Bandarban. The KNF member was killed during an operation conducted by the Bangladesh Army, while a BGB personnel sustained a gunshot injury during an exchange of fire involving a joint Army-BGB patrol and KNF members. The injured BGB personnel",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Hindusthan Samachar English",
+            "url": "https://english.hindusthansamachar.in/Encyc/2026/12/16/BD-KNF-MEMBER-kILL-SHOOTOUT-.php"
+          }
+        ]
+      },
+      {
+        "headline": "Mergui-Tavoy District Short Update: Burma Army air strike and shelling killed one villa...",
+        "score": 8.5,
+        "body": "Mergui-Tavoy District Short Update: Burma Army air strike and shelling killed one villager and Burma Army arbitrary arrest resulted in the death of at least one villager in K’Ser Doh Township (September to October 2026).",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/myanmar/mergui-tavoy-district-short-update-burma-army-air-strike-and-shelling-killed-one-villager-and-burma-army-arbitrary-arrest-resulted-death-least-one-villager-kser-doh-township-september-october-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Manipulated footage falsely linked to deadly Pakistan-Afghanistan strikes",
+        "score": 8.0,
+        "body": "Manipulated footage falsely linked to deadly Pakistan-Afghanistan strikes.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://factcheck.afp.com/doc.afp.com.E27V29E"
+          }
+        ]
+      },
+      {
+        "headline": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts",
+        "score": 7.5,
+        "body": "The Kabul Tribune (KT) — The United Nations says Afghanistan’s humanitarian and economic crisis is worsening, with millions facing deepening poverty due to mass population returns, prolonged drought and declining international assistance. According to a new report by the United Nations Development Programme, an estimated 28 million people were living in poverty in Afghanistan in 2025. The situation has been compounded by the return of approximately 2.9 million Afghans during the year, pushing an additional 1.4 million people into hardship. The report, titled Afghanistan Socioeconomic Review, notes that while the country recorded a second consecutive year of economic growth, real GDP expanded",
+        "verified_figures": [
+          "28 Million in Poverty as",
+          "28 million people were living",
+          "2.9 million Afghans during the"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "China — Gansu Province Earthquake",
+        "score": 7.5,
+        "body": "A shallow magnitude 5.8 earthquake struck Huining County in China's Gansu province on 14 December, killing at least 62 people and injuring 116 others. According to state media and disaster reports, 60 deaths were recorded in Gansu and two in neighbouring Ningxia. Rescue teams continue searching for people believed trapped under collapsed debris, with emergency operations severely impacted by sub-zero temperatures.",
+        "verified_figures": [
+          "62 dead",
+          "116 injured"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://www.natureworldnews.com/articles/74562/20261216/gansu-earthquake-death-toll-rises-62-survivors-face-freezing-conditions.htm"
+          }
+        ]
+      },
+      {
+        "headline": "Nepal — Revised August Flood Toll",
+        "score": 7.0,
+        "body": "Nepal's national disaster authority has revised the casualty figures from severe flooding in August, confirming that 4,627 people were killed or left missing. The updated toll marks the event as one of the country's worst natural disasters, following heavy monsoon rain that caused severe landslips and destruction across multiple regions.",
+        "verified_figures": [
+          "4,627 dead or missing"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgmanews%2Fphotos%2Fa-catastrophic-flood-in-nepal-in-august-killed-or-left-missing-4627-people-the-n%2F1835303128641336%2F"
+          }
+        ]
+      },
+      {
+        "headline": "Zambia — Cholera Outbreak Response",
+        "score": 5.5,
+        "body": "The United Nations Central Emergency Response Fund allocated $2 million to support Zambia's response to an active cholera outbreak. As of 16 December, official records confirm 4,913 cases and 111 deaths across 35 districts in eight provinces. The funding will support water, sanitation, and hygiene interventions implemented by UNICEF and the World Health Organization.",
+        "verified_figures": [
+          "111 deaths",
+          "4,913 cases"
+        ],
+        "sources": [
+          {
+            "name": "Zambia Monitor",
+            "url": "https://www.zambiamonitor.com/un-rallies-support-for-zambias-cholera-challenge-allocates-2-million-as-death-toll-reaches-111/"
+          }
+        ]
+      },
+      {
+        "headline": "Brazil — Mpox Fatalities",
+        "score": 4.0,
+        "body": "Brazil's Health Ministry has confirmed four mpox deaths this year, with a fifth death reported by São Paulo state authorities. The deaths include a 30-year-old film director who suffered neurological complications post-infection and a 41-year-old man with a pre-existing autoimmune condition, renewing attention on vaccine availability.",
+        "verified_figures": [
+          "5 deaths reported"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.yahoo.com/news/us/articles/brazilian-director-death-30-puts-204837657.html"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Quick takes: Anthrax deaths in Kenya, Ebola outbreak continu",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/anthrax/quick-takes-anthrax-deaths-kenya-ebola-outbreak-continues-tulane-gets-new-funds-measles"
+        }
+      ]
+    },
+    {
+      "location": "The Ebola outbreak in the DRC surpasses 13,300 cases and is ",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "url": "https://www.democrata.es/en/international/the-ebola-outbreak-in-the-drc-surpasses-13-300-cases-and-is-approaching-6-700-deaths/"
+        }
+      ]
+    },
+    {
+      "location": "Sudan child deaths mount as war, drought, aid cuts deepen fo",
+      "score": 10.0,
+      "trigger": "Continuing severe weather or aftershock activity following the initial event.",
+      "potential_impact": "Further damage could increase casualties and delay emergency assistance.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Daily Sabah",
+          "url": "https://www.dailysabah.com/world/africa/sudan-child-deaths-mount-as-war-drought-aid-cuts-deepen-food-crisis"
+        }
+      ]
+    },
+    {
+      "location": "A catastrophic flood in Nepal in August killed or left missi",
+      "score": 10.0,
+      "trigger": "Continuing severe weather or aftershock activity following the initial event.",
+      "potential_impact": "Further damage could increase casualties and delay emergency assistance.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgmanews%2Fphotos%2Fa-catastrophic-flood-in-nepal-in-august-killed-or-left-missing-4627-people-the-n%2F1835303128641336%2F"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 4
+      },
+      {
+        "name": "Facebook",
+        "count": 3
+      },
+      {
+        "name": "CIDRAP",
+        "count": 2
+      },
+      {
+        "name": "Daily Sabah",
+        "count": 2
+      },
+      {
+        "name": "Demócrata",
+        "count": 2
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 2
+      },
+      {
+        "name": "Yemen Online",
+        "count": 2
+      },
+      {
+        "name": "ABC Audio Digital Syndication",
+        "count": 1
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "HaitiLibre.com",
+        "count": 1
+      },
+      {
+        "name": "Hindusthan Samachar English",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "The Haitian Times",
+        "count": 1
+      },
+      {
+        "name": "The Washington Post",
+        "count": 1
+      },
+      {
+        "name": "Volcano Discovery",
+        "count": 1
+      },
+      {
+        "name": "Zambia Monitor",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      },
+      {
+        "name": "www.lvivherald.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "15 item(s) had no extractable figures in available reporting.",
+      "9 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Corroboration check added 1 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 21/21 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 1/6 region(s) with candidate material generated via Gemini (LLM), 5 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): rule-based."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1293,
+      "sources_cited": 19
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
