@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-18",
+  "printed_time": "6:25 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The Ebola outbreak in the Democratic Republic of the Congo has surpassed 6,700 deaths among more than 13,300 cases, with health officials reporting a 50 percent case fatality rate in the country's deadliest recorded epidemic.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "An estimated 1.6 million residents in Taiz, Yemen, face severe starvation after a Houthi siege reduced food, water, and medical deliveries into the city by 90 percent.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Drone attacks launched from Ethiopia into Sudan's Gedaref border region have caused heightened civilian displacement amid escalating cross-border military tensions.",
+      "region": "Africa"
+    },
+    {
+      "rank": 4,
+      "text": "Combined casualties from anti-gang operations and a mass gang attack in Haiti have left over 340 people dead and displaced more than 30,000 residents in the capital area.",
+      "region": "Americas"
+    },
+    {
+      "rank": 5,
+      "text": "An underground coal mine explosion in eastern India killed up to 42 workers and trapped dozens more along a 1.2-kilometer passage contaminated by hazardous toxic gases.",
+      "region": "Asia-Pacific"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "The Ebola epidemic in the Democratic Republic of the Congo has surpassed 6,700 deaths out of more than 13,300 confirmed cases, driven by a 50 percent fatality rate as health authorities struggle to contain the nation's deadliest recorded outbreak.",
+    "label": "AFRICA — DRC Ebola Epidemic"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen: 15 Killed in Saudi Airstrike Targeting Displaced People’s Tents",
+        "score": 10.0,
+        "body": "Yemen: 15 Killed in Saudi Airstrike Targeting Displaced People’s Tents. {{addon}}",
+        "verified_figures": [
+          "15 Killed"
+        ],
+        "sources": [
+          {
+            "name": "شبكة يافا الإخبارية",
+            "url": "https://yaffaps.com/en/page-150532.html"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen warns 1.6 million people in Taiz face starvation as Houthi siege cuts food suppli...",
+        "score": 9.5,
+        "body": "Yemen warns 1.6 million people in Taiz face starvation as Houthi siege cuts food supplies by 90% Yemen's government says 1.6 million people in Taiz face starvation because of a weekslong Houthi siege, as the UN reports food, medicine and water supplies have fallen by 90%. Yemen's internationally recognized government has warned that 1.6 million people in the city of Taiz face starvation because of a weekslong siege by Houthi fighters, Democracy Now reported. A government spokesperson said the fighting had caused a 90% drop in food supplies. The United Nations reported on December 2 that supplies of food, medicine and water into Taiz had fallen by 90% and fuel supplies by 97%, according to Wi",
+        "verified_figures": [
+          "1.6 million people in Taiz",
+          "1.6 million people in the"
+        ],
+        "sources": [
+          {
+            "name": "www.mltzm.com",
+            "url": "https://www.mltzm.com/en/24599"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen : Houthis Say Saudi Airstrikes Hit Several Yemeni Provinces After Attacks on King...",
+        "score": 9.5,
+        "body": "SANAA – Yemen's Iran-backed Houthi rebels said on Wednesday that Saudi warplanes carried out more than 30 airstrikes across several areas of Yemen over the past few hours, a day after the group launched attacks on Saudi Arabia that reportedly left dozens injured. According to Al Masirah TV, the Houthis' media outlet, “Saudi enemy aircraft carried out 32 airstrikes on various areas in the provinces of Marib, Al Jawf, Taiz and Al Hudaydah during the past hours.” The reported strikes came amid a sharp escalation in hostilities between the Houthis and Saudi Arabia following the group's latest attacks on the Kingdom. The Houthis did not immediately provide details regarding casualties or damage r",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/index.php/special-reports/13710"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen Displacement Tops 400,000 as Humanitarian Access Narrows",
+        "score": 9.0,
+        "body": "Geneva/Aden, 11 December 2026 – More than 400,000 people have been displaced since hostilities escalated in western Yemen, as continued fighting and mounting restrictions on humanitarian access leave families increasingly unable to meet their most basic needs, the International Organization for Migration (IOM) warned today. “Fleeing the fighting does not necessarily mean escaping the crisis,” said Abdusattor Esoev, IOM Chief of Mission in Yemen. “Families who have already endured years of conflict are moving from one area of insecurity to another, often to communities where food, water, shelter and healthcare are already in short supply. The places people can turn to for safety are shrinking",
+        "verified_figures": [
+          "400,000 people"
+        ],
+        "sources": [
+          {
+            "name": "International Organization for Migration",
+            "url": "https://www.iom.int/news/yemen-displacement-tops-400000-humanitarian-access-narrows"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Mass Attack and Kidnapping in Kenscoff",
+        "score": 9.0,
+        "body": "The United Nations confirmed that armed men killed at least 47 people, including five children, and kidnapped more than 50 others in Kenscoff, on the outskirts of Port-au-Prince. The event represents one of the largest mass kidnappings in Haiti in recent years. In a social media video, a gang leader threatened to murder all hostages if Haitian police kill any of his members during rescue operations. Local residents confirmed family members were among those abducted as gang-related violence continues across the capital area.",
+        "verified_figures": [
+          "47 killed",
+          "at least 5 children killed",
+          "more than 50 kidnapped"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Carrefour Anti-Gang Operations Cause High Casualties and Displacement",
+        "score": 9.0,
+        "body": "A nine-day joint security operation by Haitian police, Salvadoran military personnel, and a private security company in Carrefour resulted in 297 deaths and 150 injuries, prompting the United Nations to call for an independent investigation. The UN noted that the casualty figures have not yet been categorized by civilian, gang, or security personnel status. Concurrently, escalating violence from gangs and security forces in the Port-au-Prince area has displaced more than 30,000 people since late November, leaving thousands stranded or reliant on displacement sites and host families.",
+        "verified_figures": [
+          "297 killed",
+          "150 injured",
+          "more than 30,000 displaced"
+        ],
+        "sources": [
+          {
+            "name": "Caribbean Life News",
+            "url": "https://www.caribbeanlife.com/30000-displaced-violence-haiti-capital-un/"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Internal Displacement Reaches Nearly 1.5 Million",
+        "score": 8.0,
+        "body": "An International Organization for Migration report indicated that internal displacement in Haiti reached 1,494,456 people by November 2026. Ongoing gang violence, forced returns, and heavy rainfall causing floods have exacerbated humanitarian conditions nationwide. Armed gangs maintain control over large sections of Port-au-Prince and the Artibonite department, driving continuous population displacement and placing severe strain on host communities and local services.",
+        "verified_figures": [
+          "1,494,456 internally displaced people"
+        ],
+        "sources": [
+          {
+            "name": "Dominican Today",
+            "url": "https://dominicantoday.com/nearly-1-5-million-people-internally-displaced-in-haiti-in-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "Canada — Temporary Travel Restrictions Imposed Over Ebola Concerns",
+        "score": 2.0,
+        "body": "Canada introduced temporary visa restrictions invalidating previously approved travel documents for residents of the Democratic Republic of the Congo, South Sudan, and Uganda. The Canadian government cited precautionary public health concerns regarding potential Ebola transmission, despite describing the current risk of domestic spread within Canada as low.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Sun Nigeria",
+            "url": "https://thesun.ng/ebola-canada-imposes-temporary-visa-restrictions-on-three-african-countries/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Ongoing Outbreaks — Ebola Death Toll in Congo Nears 7,000",
+        "score": 10.0,
+        "body": "Health Ongoing Outbreaks — Ebola Death Toll in Congo Nears 7,000 Nearly 7,000 Ebola deaths in the Congo. (File photo) Keystone Thousands of people are believed to have died from Ebola this year. There is no end in sight to the outbreak. An expert says the scale and death rates are unprecedented. A good seven months after the Ebola outbreak was announced in the Democratic Republic of the Congo, the spread of the infection remains out of control. “The scale and death rate of this Ebola outbreak in the DRC are unprecedented,” said Berlin-based infectious disease specialist Maximilian Gertler, who volunteers with Doctors Without Borders and was active on the ground during the major Ebola outbrea",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "blue News",
+            "url": "https://www.bluewin.ch/en/news/ongoing-outbreaks-ebola-death-toll-in-congo-nears-7-000-li.3718533"
+          }
+        ]
+      },
+      {
+        "headline": "The Ebola outbreak in the DRC surpasses 6,700 deaths and is approaching 13,400 infections",
+        "score": 10.0,
+        "body": "The Ebola outbreak in the DRC surpasses 6,700 deaths and is approaching 13,400 infections.",
+        "verified_figures": [
+          "6,700 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Demócrata",
+            "url": "https://www.democrata.es/en/international/the-ebola-outbreak-in-the-drc-surpasses-6-700-deaths-and-is-approaching-13-400-infections/"
+          }
+        ]
+      },
+      {
+        "headline": "DR Congo Ebola outbreak death toll reaches 6,678, with 13,346 cases",
+        "score": 10.0,
+        "body": "The National Institute of Public Health put the nationwide case fatality rate at 50%, with Ituri Province accounting for 64.7% of cases. Authorities describe it as the country’s largest and deadliest outbreak. ASTANA, (UrduPoint/Pakistan Point News - 17th Dec, 2026) Health authorities in the Democratic Republic of the Congo said that the death toll from the Ebola outbreak reached 6,678 out of 13,346 confirmed cases, SPA reports.The National Institute of Public Health said that the nationwide case fatality rate stood at 50%. Ituri Province remains the epicenter of the outbreak, accounting for 64.7% of all cases, followed by North Kivu Province with a case fatality rate of 57.1%. The institute",
+        "verified_figures": [
+          "13,346 cases"
+        ],
+        "sources": [
+          {
+            "name": "UrduPoint",
+            "url": "https://www.urdupoint.com/en/health/ebola-death-toll-climbs-to-6678-in-dr-of-con-2314140.html"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan: Displacement rises in Gedaref border areas after drone attacks launched from Eth...",
+        "score": 10.0,
+        "body": "Sudan: Displacement rises in Gedaref border areas after drone attacks launched from Ethiopia.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Middle East Monitor",
+            "url": "https://www.middleeastmonitor.com/20261217-sudan-displacement-rises-in-gedaref-border-areas-after-drone-attacks-launched-from-ethiopia/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+        "score": 5.5,
+        "body": "Russia says holiday ceasefires with Ukraine will extend to Black Sea.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russia-says-holiday-ceasefires-with-ukraine-will-extend-black-sea-2026-12-17/"
+          }
+        ]
+      },
+      {
+        "headline": "Russia-Ukraine Conflict: History, Escalation, Global Impact, and Geopolitics",
+        "score": 4.5,
+        "body": "Russia-Ukraine Conflict: History, Escalation, Global Impact, and Geopolitics.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Report.az",
+            "url": "https://report.az/en/event/russia-ukraine-conflict/page/3"
+          }
+        ]
+      },
+      {
+        "headline": "Russia’s abuses against civilians in the occupied territories of Ukraine: event during ...",
+        "score": 4.5,
+        "body": "Russia’s abuses against civilians in the occupied territories of Ukraine: event during the UN Human Rights Council A side event “Russia’s Abuses Against Civilians in the Occupied Territories of Ukraine” will take place during the 55th session of the UN Human Rights Council on March 12 at 12h CET. It is co-sponsored by Human Rights Watch, Human Rights House Foundation, World Organisation Against Torture (OMCT), Physicians for Human Rights, Ukraine 5 AM Coalition, Human Rights Centre ZMINA and Media Initiative for Human Rights. Since the start of the full-scale invasion of Ukraine two years ago, war crimes and other abuses, committed by Russian forces in Ukraine have been documented by interna",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Центр прав людини ZMINA",
+            "url": "https://zmina.ua/en/announcements-en/russias-abuses-against-civilians-in-the-occupied-territories-of-ukraine-event-at-the-un-human-rights-council/"
+          }
+        ]
+      },
+      {
+        "headline": "PM Modi meets Zelensky in Brussels to discuss bilateral ties, Ukraine war",
+        "score": 4.5,
+        "body": "PM Modi meets Zelensky in Brussels to discuss bilateral ties, Ukraine war Brussels: Prime Minister Narendra Modi and Ukrainian President Volodymyr Zelensky held talks in Brussels on Thursday, December 17, during Modi's final day in Belgium, with discussions taking place against the backdrop of India's continued efforts to support a peaceful resolution to the Russia-Ukraine conflict. External Affairs Minister S Jaishankar, Commerce and Industry Minister Piyush Goyal, National Security Advisor Ajit Doval and other officials accompanied the Prime Minister at the meeting. The two leaders exchanged greetings and interacted with members of their respective delegations before beginning discussions.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Madhyamam",
+            "url": "https://madhyamamonline.com/amp/world/pm-modi-meets-zelensky-brussels-discuss-bilateral-ties-ukraine-war-1582901"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "India — Coal Mine Explosion Kills Dozens",
+        "score": 9.0,
+        "body": "Rescuers in eastern India are attempting to reach trapped workers following an underground coal mine explosion that has killed between 36 and 42 people. Hazardous concentrations of toxic carbon monoxide and methane gas, combined with the risk of secondary explosions, have slowed operations along a 1.2-kilometer stretch of the mine passage. Dozens of miners remain trapped as search and rescue efforts enter their sixth day, with hopes of finding survivors fading.",
+        "verified_figures": [
+          "36 to 42 people killed",
+          "dozens of workers trapped",
+          "1.2 km stretch of passage impeded by toxic gas"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/india/rescuers-battle-toxic-gases-survival-hopes-fade-india-coal-mine-36-killed-2026-12-18/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-caad8496470761ed5377c892d8fa0ab6"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Poverty Deepens Amid Aid Cuts and Drought",
+        "score": 7.5,
+        "body": "Afghanistan faces a deepening humanitarian emergency, with 28 million people currently living in poverty. The severe economic and social crisis is being driven by the continuous return of displaced populations, persistent drought conditions across the country, and substantial cuts to international humanitarian assistance funding.",
+        "verified_figures": [
+          "28 million people in poverty"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Military Advances into Displacement Sites",
+        "score": 6.5,
+        "body": "Myanmar military columns have advanced into villages and temporary shelters housing displaced civilians along the Myingyan-Ngazun border in Mandalay Region. Troops entered several settlements, seizing personal belongings, confiscating mobile phones, and detaining residents to serve as guides while establishing military positions near displacement sites. The operations cause further civilian displacement in a conflict that UN experts estimate has caused over 100,000 mostly civilian deaths.",
+        "verified_figures": [
+          "over 100,000 conflict deaths estimated by UN experts"
+        ],
+        "sources": [
+          {
+            "name": "Burma News International",
+            "url": "https://www.bnionline.net/en/news/myanmar-military-column-advances-displacement-villages-myingyan-ngazun-border"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Fatal Clashes and Arson in Papua",
+        "score": 5.5,
+        "body": "Post-protest violence in Indonesia's Papua region has left at least 17 people dead following the 65th anniversary of the region's independence declaration. In the provincial capital of Jayapura, unidentified attackers set fire to at least 30 buildings, killing a family of three inside a burning residence. Ensuing clashes between crowds and security forces resulted in additional fatalities, including a police officer.",
+        "verified_figures": [
+          "at least 17 people killed",
+          "at least 30 buildings torched"
+        ],
+        "sources": [
+          {
+            "name": "The Diplomat",
+            "url": "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Epidemic",
+        "score": 9.0,
+        "body": "An ongoing Ebola epidemic in the Democratic Republic of the Congo, driven by the rare Bundibugyo virus, has resulted in approximately 13,000 confirmed cases and over 6,000 deaths as of mid-December. The virus strain kills up to half of infected individuals. A monoclonal antibody treatment, maftivimab, is currently being tested in human patients following successful trials in macaques. Meanwhile, global surveillance network disruptions have been reported following the official United States withdrawal from the World Health Organization.",
+        "verified_figures": [
+          "13,000 confirmed cases",
+          "more than 6,000 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Texas Public Radio | TPR",
+            "url": "https://www.tpr.org/podcast/petrie-dish/2026-12-17/petrie-dish-a-san-antonio-lab-tests-a-promising-treatment-as-an-ebola-epidemic-rages"
+          }
+        ]
+      },
+      {
+        "headline": "Zambia — Cholera Outbreak",
+        "score": 6.0,
+        "body": "A cholera outbreak active in Zambia since July has caused 111 deaths and 4,913 cases, with 70 new infections recorded in a single 24-hour period. Ongoing transmission in schools and communal settings has prompted government orders for water utilities to accelerate water testing, treatment, and repairs. To assist containment, the United Nations Central Emergency Response Fund released $2 million for UNICEF and World Health Organization emergency interventions targeting water, sanitation, hygiene, disease surveillance, and community engagement in severe outbreak zones.",
+        "verified_figures": [
+          "111 deaths",
+          "4,913 cases",
+          "70 new cases in 24 hours",
+          "$2 million UN emergency funding"
+        ],
+        "sources": [
+          {
+            "name": "Agence de Presse Africaine",
+            "url": "https://apanews.net/un-releases-2m-as-zambia-cholera-deaths-hit-111/"
+          }
+        ]
+      },
+      {
+        "headline": "Tanzania — Flooding in Dar es Salaam",
+        "score": 4.0,
+        "body": "Torrential rainfall in Dar es Salaam, Tanzania's largest city, has caused severe flooding that killed people and left hundreds of residents homeless. The inundation damaged residential infrastructure and displaced families across affected urban communities.",
+        "verified_figures": [
+          "hundreds left homeless"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Kenscoff, Haiti",
+      "score": 8.5,
+      "trigger": "Police rescue operations that kill gang members could trigger the immediate execution of more than 50 abducted hostages in accordance with public gang threats.",
+      "potential_impact": "Mass execution of dozens of civilian hostages and further severe protection risks across the outskirts of Port-au-Prince.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+        }
+      ]
+    },
+    {
+      "location": "Yemen and Saudi Arabia Border Regions",
+      "score": 8.5,
+      "trigger": "Continued cross-border attacks by Houthi forces into Saudi Arabia could prompt further retaliatory Saudi airstrikes across Yemeni provinces.",
+      "potential_impact": "Increased civilian casualties, damage to infrastructure, and expanded internal displacement across Marib, Al Jawf, Taiz, and Al Hudaydah.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Yemen Online",
+          "url": "https://yemenonline.info/index.php/special-reports/13710"
+        }
+      ]
+    },
+    {
+      "location": "Jayapura, Papua, Indonesia",
+      "score": 6.0,
+      "trigger": "Continued security force crackdowns following post-protest arson attacks could provoke further violent clashes between demonstrators and armed forces.",
+      "potential_impact": "Additional civilian casualties, widespread destruction of urban property, and local displacement.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "The Diplomat",
+          "url": "https://thediplomat.com/2026/12/17-killed-in-clashes-in-indonesias-papua-region-following-independence-protests/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "Al Jazeera English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "DW.com",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "The Diplomat",
+        "count": 2
+      },
+      {
+        "name": "Yemen Online",
+        "count": 2
+      },
+      {
+        "name": "Agence de Presse Africaine",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Burma News International",
+        "count": 1
+      },
+      {
+        "name": "Caribbean Life News",
+        "count": 1
+      },
+      {
+        "name": "Demócrata",
+        "count": 1
+      },
+      {
+        "name": "Dominican Today",
+        "count": 1
+      },
+      {
+        "name": "International Organization for Migration",
+        "count": 1
+      },
+      {
+        "name": "Madhyamam",
+        "count": 1
+      },
+      {
+        "name": "Middle East Monitor",
+        "count": 1
+      },
+      {
+        "name": "Report.az",
+        "count": 1
+      },
+      {
+        "name": "Texas Public Radio | TPR",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "The Sun Nigeria",
+        "count": 1
+      },
+      {
+        "name": "UrduPoint",
+        "count": 1
+      },
+      {
+        "name": "blue News",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      },
+      {
+        "name": "www.mltzm.com",
+        "count": 1
+      },
+      {
+        "name": "Центр прав людини ZMINA",
+        "count": 1
+      },
+      {
+        "name": "شبكة يافا الإخبارية",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "8 item(s) had no extractable figures in available reporting.",
+      "5 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 12/12 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 3/6 region(s) with candidate material generated via Gemini (LLM), 3 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1152,
+      "sources_cited": 24
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
