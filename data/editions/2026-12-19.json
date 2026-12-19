@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-19",
+  "printed_time": "6:21 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The Ebola outbreak in the Democratic Republic of the Congo has killed nearly 7,000 people among more than 13,300 confirmed cases as conflict and fear impede medical intervention.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Severe El Niño weather conditions triggered deadly landslides killing 21 in Peru, flooding killing 11 in Ecuador, and forcing over 30,000 households from their homes in Paraguay.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "Deepening poverty in Afghanistan now affects an estimated 28 million people following severe drought, international aid reductions, and the return of 2.9 million nationals.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 4,
+      "text": "Escalating hostilities and severe humanitarian access restrictions in western Yemen have displaced more than 400,000 people into unequipped areas lacking essential supplies.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Intensifying gang violence and anti-gang operations in Port-au-Prince have displaced over 30,000 people in two weeks and left nearly 300 dead in Carrefour.",
+      "region": "Americas"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "The rapidly expanding Ebola outbreak in the Democratic Republic of the Congo has caused over 6,700 deaths among 13,392 confirmed cases, becoming the second-largest on record as violence and health-seeking avoidance undermine response efforts.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen — Hostilities Drive Displacement Past 400,000 Amid Severe Access Restrictions",
+        "score": 7.5,
+        "body": "Escalating hostilities in western Yemen have displaced more than 400,000 people as growing restrictions on humanitarian access leave families unable to access basic necessities, according to the International Organization for Migration. Displaced populations are moving between unsafe areas where food, clean water, shelter, and medical care are critically limited. Separately, Houthi officials reported that an airstrike in Yemen killed two children.",
+        "verified_figures": [
+          "More than 400,000 displaced",
+          "2 children killed reported"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/yemen-houthis-saudis-iran-december-18-2026-90b75080b7fb8cd669023347c276a185"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Houthi Siege of Taiz Causes Healthcare Suspension and Newborn Deaths",
+        "score": 7.0,
+        "body": "A ongoing blockade of Taiz by Houthi forces has cut off vital fuel and medical supplies, forcing multiple health facilities to halt operations, according to Yemen's Ministry of Public Health. The disruption has driven a rise in acute malnutrition and deaths among newborn infants. UN High Commissioner for Human Rights Volker Türk warned that the crisis facing trapped civilians is critical, reiterating calls to unblock commercial and humanitarian relief routes. UN figures record at least 45 deaths and 646 casualties in Taiz.",
+        "verified_figures": [
+          "45 deaths in Taiz",
+          "646 casualties in Taiz"
+        ],
+        "sources": [
+          {
+            "name": "The Tanzania Times",
+            "url": "https://tanzaniatimes.net/the-siege-of-taiz-results-in-45-deaths-and-646-casualties-un-expresses-concern/"
+          }
+        ]
+      },
+      {
+        "headline": "Lebanon — Israeli Airstrikes and Demolitions Cause Further Displacement and Civilian Strain",
+        "score": 7.5,
+        "body": "Israeli military strikes and controlled demolitions continued across southern Lebanon, damaging civilian infrastructure including a public school in Rab Thalathin and striking areas around Al-Tiri, Kfar Tibnit, Aita al-Jabal, and Khiam. Israel's ongoing air campaign has killed thousands and displaced over one million people across the country. Displaced populations, including abandoned migrant workers, face acute protection risks and severe difficulties accessing shelter and relief in Beirut.",
+        "verified_figures": [
+          "More than 1,000,000 displaced in Lebanon",
+          "Thousands killed in Lebanon"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/israeli-airstrikes-hit-southern-lebanon-in-fresh-ceasefire-violations-3726877"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+        "score": 10.0,
+        "body": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+        "verified_figures": [
+          "20 people"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+          }
+        ]
+      },
+      {
+        "headline": "Several dead and many missing after floods in Ecuador",
+        "score": 8.5,
+        "body": "Several dead and many missing after floods in Ecuador. At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare national state of emergency.",
+        "verified_figures": [
+          "11 people"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+          }
+        ]
+      },
+      {
+        "headline": "Canada suspends visas, travel permits over Ebola fears",
+        "score": 7.0,
+        "body": "Canada suspends visas, travel permits over Ebola fears.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Galaxy Television",
+            "url": "https://www.galaxytvonline.com/news/foreign-news/canada-suspends-visas-for-dr-congo-uganda-south-sudan-residents"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+        "score": 7.0,
+        "body": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since November 30, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days. The number displaced has nearly doubled since December 13, when close to 17,000 were driven from their homes, according to reports. At the time, most were located in Carrefour and more than half had sought refuge in displacement sites, while the remainder were staying with host families. Authorities are organising evacuations by sea, with two boats chartered to transport displaced people to Miragoâne, Léog",
+        "verified_figures": [
+          "30,000 displaced",
+          "30,000 people",
+          "300 people"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/world/435766/haiti-over-30000-displaced-in-two-weeks-as-violence-grips-the-capital"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Ebola, an Outbreak That's Hard to Stop: Death Toll Exceeds 6,700, Violence Hampers the ...",
+        "score": 10.0,
+        "body": "Milan, Dec. 17 (Adnkronos Salute) – The tally of Ebola cases and deaths in the Democratic Republic of the Congo (DRC) continues to rise. According to the latest bulletin,confirmed cases since the start of the outbreak have risen to 13,392, and deaths have surpassed 6,700 (6,710). The case fatality rate—as stated in the report published by the Institut National de Santé Publique (INSP) with data as of Dec. 15—is calculated at 50.1%, and there are currently 1,135 patients in isolation or hospitalized in treatment centers. The contact tracing rate currently stands at 74.4%. And 3,782 people in the country have been declared recovered.The provinces of Ituri and North Kivu (the latter of which al",
+        "verified_figures": [
+          "3,782 people"
+        ],
+        "sources": [
+          {
+            "name": "jiji press",
+            "url": "https://jen.jiji.com/partners/adnkronos/20261218KRONOS-202612121842880299_eng/"
+          }
+        ]
+      },
+      {
+        "headline": "Congo Ebola outbreak remains out of control, nearly 7,000 dead",
+        "score": 10.0,
+        "body": "Congo Ebola outbreak remains out of control, nearly 7,000 dead.",
+        "verified_figures": [
+          "7,000 dead"
+        ],
+        "sources": [
+          {
+            "name": "Galaxy Television",
+            "url": "https://www.galaxytvonline.com/news/foreign-news/congo-ebola-outbreak-remains-out-of-control-nearly-7-000-dead"
+          }
+        ]
+      },
+      {
+        "headline": "DRC: As fastest-growing Ebola outbreak on record spreads, nearly 45% of IRC-surveyed ho...",
+        "score": 9.5,
+        "body": "The outbreak has passed 6,600 deaths and is already the second largest on record. Almost 1 in 2 households surveyed in five Beni health areas delayed or avoided seeking healthcare out of fear of Ebola, and the Bundibugyo strain has no approved vaccine or treatment. Donors must fund community-based response, and all parties to the conflict must let health workers reach people safely. Kinshasa, DRC, December 18, 2026 — The outbreak has caused more than 13,300 confirmed cases and 6,600 deaths and is already the second largest on record. Deaths reached 1,000 in under 10 weeks, compared with eight months in West Africa in 2014. First declared in Ituri province in May, it has since reached eight p",
+        "verified_figures": [
+          "6,600 deaths"
+        ],
+        "sources": [
+          {
+            "name": "International Rescue Committee",
+            "url": "https://www.rescue.org/uk/press-release/drc-fastest-growing-ebola-outbreak-record-spreads-nearly-45-irc-surveyed-households"
+          }
+        ]
+      },
+      {
+        "headline": "IMF unlocks $755 million for Congo as Ebola outbreak spreads",
+        "score": 9.5,
+        "body": "IMF unlocks $755 million for Congo as Ebola outbreak spreads.",
+        "verified_figures": [
+          "755 million for Congo as"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/imf-unlocks-755-million-congo-ebola-outbreak-spreads-2026-12-18/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "7.2 Magnitude Earthquake Strikes Off Russia's Shikotan Island",
+        "score": 8.0,
+        "body": "7.2 Magnitude Earthquake Strikes Off Russia's Shikotan Island A magnitude 7.2 earthquake struck the Pacific Ocean east of Russia's Shikotan Island at 21:54 local time, with tremors also recorded on Japan's northern island of Hokkaido. The United States Geological Survey (USGS) placed the epicentre 78 kilometres east of Shikotan, at a depth of 65 kilometres, while Japan's Meteorological Agency (JMA) recorded the same preliminary magnitude. According to USGS data, the epicentre was approximately 122 kilometres east of Nemuro, a Japanese city on Hokkaido. The earthquake occurred near the southern Kuril Islands, an archipelago administered by Russia but also claimed by Japan. Shikotan is located",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Limapagi",
+            "url": "https://www.limapagi.id/en/shikotan-earthquake-russia-japan"
+          }
+        ]
+      },
+      {
+        "headline": "Magnitude 3.0 earthquake strikes near Glogow, Głogów County, Lower Silesian Voivodeship...",
+        "score": 8.0,
+        "body": "Magnitude 3.0 earthquake strikes near Glogow, Głogów County, Lower Silesian Voivodeship, Poland.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Volcano Discovery",
+            "url": "https://www.volcanodiscovery.com/earthquakes/news/451364/Magnitude-30-earthquake-strikes-near-Glogow-Gogow-County-Lower-Silesian-Voivodeship-Poland.html"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+        "score": 7.0,
+        "body": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52"
+          }
+        ]
+      },
+      {
+        "headline": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
+        "score": 7.0,
+        "body": "The underground shelter had become the community’s last lifeline. Beneath the grounds of an old school in this front-line settlement in southeastern Ukraine lay a fortified subterranean civic center, 15 kilometers (9 miles) from the battlefield. The vulnerable few left in Komyshuvakha came to collect bread, see a doctor, sort out documents and survive another day of Russia’s war. Nov. 2 began much like any other Monday. Administrative staff arrived early. In the kitchen, a volunteer began preparing food. Residents left home, making their way to the weekly bread distribution. Local police escorted aid convoys. But by midmorning, the shelter would become the site of a mass killing – the second",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/projects/ukraine-russia-aid-site-bombings/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+        "score": 10.0,
+        "body": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The National Weather Service issued 10 severe thunderstorm warnings and 11 tornado warnings across Florida on Monday, mainly affecting central and northern parts of the state, although three warnings were also issued for south Florida. An EF0 tornado (one measuring 0 on the Enhanced Fujita scale) touched down in Port Orange, causing minor damage to several homes.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
+          }
+        ]
+      },
+      {
+        "headline": "DW News. . Germany insists it does not recognize the Taliban as Afghanistan's legitimat...",
+        "score": 8.0,
+        "body": "DW News. . Germany insists it does not recognize the Taliban as Afghanistan's legitimate government. But in practice, it is relying on the Taliban's cooperation for deportations and allowing Taliban-appointed officials to play a role in consular services. Afghans who fled to Germany say this risks exposing dissidents' family locations to Taliban members, and that Berlin should instead be isolating the Taliban for their human rights violations in Afghanistan. #dwgermanpolitics.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/deutschewellenews/videos/germany-insists-it-does-not-recognize-the-taliban-as-afghanistans-legitimate-gov/1138031725723229/"
+          }
+        ]
+      },
+      {
+        "headline": "Magnitude 7.2 earthquake strikes Japan; no tsunami threat\n\nA magnitude 7.2 earthquake s...",
+        "score": 8.0,
+        "body": "Magnitude 7.2 earthquake strikes Japan; no tsunami threat A magnitude 7.2 earthquake struck eastern Hokkaido, Japan, at 9:55 p.m. local time (8:55 p.m. Philippine time) on Friday, Dec. 18, 2026, according to the Japan Meteorological Agency (JMA). The JMA said there was no danger of a tsunami following the earthquake. The Philippine Institute of Volcanology and Seismology (PHIVOLCS) likewise reported that there was no tsunami threat to the Philippines. #DailyGuardian.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/DailyGuardianPH/posts/magnitude-72-earthquake-strikes-japan-no-tsunami-threata-magnitude-72-earthquake/1621363656687078/"
+          }
+        ]
+      },
+      {
+        "headline": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts",
+        "score": 7.5,
+        "body": "The Kabul Tribune (KT) — The United Nations says Afghanistan’s humanitarian and economic crisis is worsening, with millions facing deepening poverty due to mass population returns, prolonged drought and declining international assistance. According to a new report by the United Nations Development Programme, an estimated 28 million people were living in poverty in Afghanistan in 2025. The situation has been compounded by the return of approximately 2.9 million Afghans during the year, pushing an additional 1.4 million people into hardship. The report, titled Afghanistan Socioeconomic Review, notes that while the country recorded a second consecutive year of economic growth, real GDP expanded",
+        "verified_figures": [
+          "28 Million in Poverty as",
+          "28 million people were living",
+          "2.9 million Afghans during the"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Southern Africa — Cholera Outbreaks Escalate in Zambia and Mozambique",
+        "score": 6.5,
+        "body": "Cholera cases in Zambia have reached 4,913 with 111 deaths reported by health authorities, following 70 new infections recorded in a 24-hour period. In response, the government ordered water utilities to enhance testing, treatment, and infrastructure repairs. Meanwhile, in central Mozambique, a cholera outbreak has hospitalized at least 150 people. The World Health Organization warned of a broader cholera surge across the African continent, with ongoing transmission reported in schools and communal settings.",
+        "verified_figures": [
+          "4,913 cholera cases in Zambia",
+          "111 deaths in Zambia",
+          "70 new cases recorded in 24 hours in Zambia",
+          "150 hospitalized in Mozambique"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
+          }
+        ]
+      },
+      {
+        "headline": "Tanzania — Heavy Rainfall Triggers Fatal Flooding in Dar es Salaam",
+        "score": 5.0,
+        "body": "Heavy downpours caused severe flooding across Dar es Salaam and the neighboring Coast Region, resulting in at least eight deaths. Regional authorities initially confirmed five fatalities, after which police reported three additional deaths. The floodwaters inundated residential areas, disrupting major transport routes and local business operations across the affected regions.",
+        "verified_figures": [
+          "8 dead"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/tanzania/436472/eight-dead-as-heavy-rains-trigger-flooding-across-tanzania"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/ck053336011zo"
+          }
+        ]
+      },
+      {
+        "headline": "Brazil — Spike in Mpox Cases and Fatalities Raises Vaccine Access Concerns",
+        "score": 4.0,
+        "body": "Health officials in Brazil have recorded five mpox-related deaths this year, including four confirmed nationwide by the health ministry and a fifth case in São Paulo state. The death of a 30-year-old film director from an autoimmune and neurological condition following an mpox infection has highlighted a recent surge in cases and increased public frustration over vaccine availability ahead of upcoming national holiday celebrations.",
+        "verified_figures": [
+          "5 mpox-related deaths in Brazil this year"
+        ],
+        "sources": [
+          {
+            "name": "TimesLIVE",
+            "url": "https://www.timeslive.co.za/news/world/2026-12-18-brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight/"
+          }
+        ]
+      },
+      {
+        "headline": "Japan — Offshore Magnitude 7.1 Earthquake Strikes Near Hokkaido",
+        "score": 3.0,
+        "body": "A magnitude 7.1 earthquake struck offshore about 110 miles east of Hokkaido at a depth of 40 miles. Moderate shaking was felt across eastern areas of the island. Tsunami warnings were lifted, and emergency services reported no immediate casualties or structural damage.",
+        "verified_figures": [
+          "Magnitude 7.1 earthquake"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Crimea / Ukraine",
+      "score": 7.0,
+      "trigger": "An attack targeting the Crimean Bridge days ahead of a proposed holiday ceasefire could prompt immediate long-range retaliatory strikes.",
+      "potential_impact": "Renewed missile and drone strikes targeting front-line settlements and critical civilian infrastructure would heighten winter humanitarian exposure.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52"
+        }
+      ]
+    },
+    {
+      "location": "Taiz, Yemen",
+      "score": 7.0,
+      "trigger": "Continued denial of fuel and medical shipments under the Houthi blockade could force the complete shutdown of remaining health facilities in Taiz.",
+      "potential_impact": "The loss of functional health facilities will accelerate infant mortality and acute malnutrition among trapped civilian populations.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "The Tanzania Times",
+          "url": "https://tanzaniatimes.net/the-siege-of-taiz-results-in-45-deaths-and-646-casualties-un-expresses-concern/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Associated Press",
+        "count": 6
+      },
+      {
+        "name": "Reuters",
+        "count": 4
+      },
+      {
+        "name": "Facebook",
+        "count": 2
+      },
+      {
+        "name": "Galaxy Television",
+        "count": 2
+      },
+      {
+        "name": "The Eastleigh Voice",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "The Tanzania Times",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "International Rescue Committee",
+        "count": 1
+      },
+      {
+        "name": "Limapagi",
+        "count": 1
+      },
+      {
+        "name": "TimesLIVE",
+        "count": 1
+      },
+      {
+        "name": "Volcano Discovery",
+        "count": 1
+      },
+      {
+        "name": "Yeni Safak English",
+        "count": 1
+      },
+      {
+        "name": "jiji press",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "8 item(s) had no extractable figures in available reporting.",
+      "5 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Corroboration check added 2 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 16/16 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 2/6 region(s) with candidate material generated via Gemini (LLM), 4 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1300,
+      "sources_cited": 16
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
