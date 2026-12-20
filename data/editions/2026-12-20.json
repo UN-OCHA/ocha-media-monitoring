@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-20",
+  "printed_time": "6:18 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The United Nations warned on Saturday of a risk of famine in the city of Taiz in Yemen and its surrounding districts if current conditions persist, saying more than 18.8 million people across Yemen are now facing acute levels of food insecurity.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 2,
+      "text": "TAIZ – At least seven civilians were killed and 12 others injured on Friday in artillery shelling, sniper attacks attributed to Yemen's Houthi group, and landmine explosions across several areas of Taiz province in southwestern Yemen, according to local reports.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Seven killed in Saudi airstrikes in Yemen.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Two Palestinians have been killed and several others injured when Israeli warplanes bombed a residential home in al-Maghazi refugee camp in the central Gaza Strip.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
+      "region": "Americas"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "The United Nations warned on Saturday of a risk of famine in the city of Taiz in Yemen and its surrounding districts if current conditions persist, saying more than 18.8 million people across Yemen are now facing acute levels of food insecurity.",
+    "label": "MIDDLE EAST — UN Warns of Famine Risk in Taiz as 18.8 Million Yemenis Face Food Insecurity"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "UN Warns of Famine Risk in Taiz as 18.8 Million Yemenis Face Food Insecurity",
+        "score": 10.0,
+        "body": "The United Nations warned on Saturday of a risk of famine in the city of Taiz in Yemen and its surrounding districts if current conditions persist, saying more than 18.8 million people across Yemen are now facing acute levels of food insecurity. The warning comes amid a worsening humanitarian crisis in Taiz governorate, where the closure of main roads and a tightened siege since October have cut the city off and disrupted the movement of commercial and humanitarian supplies. That has led to a sharp drop in supplies of food, medicine, fuel and water, and to rising prices for basic goods. According to UN estimates, around 800,000 people in Taiz city alone need urgent humanitarian assistance, w",
+        "verified_figures": [
+          "18.8 Million Yemenis Face Food",
+          "18.8 million people across Yemen",
+          "800,000 people"
+        ],
+        "sources": [
+          {
+            "name": "Sada Elbalad English",
+            "url": "https://see.news/un-warns-of-famine-risk-in-taiz-as-188-million-yemenis-face-food-insecurity"
+          }
+        ]
+      },
+      {
+        "headline": "7 Killed, 12 Injured in Houthi Attacks & Landmine Explosions in Yemen's Taiz",
+        "score": 10.0,
+        "body": "TAIZ – At least seven civilians were killed and 12 others injured on Friday in artillery shelling, sniper attacks attributed to Yemen's Houthi group, and landmine explosions across several areas of Taiz province in southwestern Yemen, according to local reports. The casualties included nine children and three women, highlighting the growing risks facing civilians amid escalating military operations in the province. According to a detailed casualty report identifying the victims and documenting the incidents, a three-year-old girl was killed and four other civilians were wounded, including three children, when a mortar shell struck Aqaqa village in the Saber Al-Mawadem district, south of Taiz",
+        "verified_figures": [
+          "7 Killed",
+          "12 Injured"
+        ],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "http://yemenonline.info/special-reports/14908"
+          }
+        ]
+      },
+      {
+        "headline": "Seven killed in Saudi airstrikes in Yemen",
+        "score": 10.0,
+        "body": "Seven killed in Saudi airstrikes in Yemen.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Daily Observer",
+            "url": "https://observerbd.com/news/614737"
+          }
+        ]
+      },
+      {
+        "headline": "Two Palestinians killed in Israeli airstrike on home in central Gaza",
+        "score": 10.0,
+        "body": "Two Palestinians have been killed and several others injured when Israeli warplanes bombed a residential home in al-Maghazi refugee camp in the central Gaza Strip. Local news outlets, citing medical sources, reported on Saturday that Israeli aircraft struck a house belonging to the Abu Shawarib family, setting the building ablaze and killing two members of the family. Meanwhile, Israeli artillery shelled the northern areas of al-Bureij refugee camp in central Gaza, accompanied by intense gunfire, while Israeli tanks opened heavy fire east of Hamad City, northwest of Khan Younis. The latest killings came a day after an Israeli drone strike targeted a group of children near the Shuja’iyya inte",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "PressTV",
+            "url": "https://www.presstv.co.uk/Detail/2026/12/19/783544/two-palestinians-killed-in-israeli-airstrike-on-home-in-central-gaza"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+        "score": 10.0,
+        "body": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
+        "verified_figures": [
+          "20 people"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+          }
+        ]
+      },
+      {
+        "headline": "World Vision brings Christmas joy to Venezuelan children displaced by earthquakes",
+        "score": 9.0,
+        "body": "World Vision brings Christmas joy to Venezuelan children displaced by earthquakes.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Christian Post",
+            "url": "https://www.christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash dead...",
+        "score": 8.5,
+        "body": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/ecuador-rains-el-nino-weather-missing-evacuation-f1d18667e016db512d30bfd39027476e"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador declares state of emergency as deadly El Niño floods devastate coastal towns",
+        "score": 8.5,
+        "body": "Ecuador declares state of emergency as deadly El Niño floods devastate coastal towns Nine people were killed in San Vicente on Friday after hours of heavy rainfall caused flash floods At least 12 people have died in Ecuador after torrential rainfall fuelled by a powerful El Niño triggered devastating floods across the coastal province of Manabí. Nine people were killed in San Vicente on Friday after hours of heavy rainfall caused flash floods that swept away several homes and three others died in the nearby port city of Manta, according to The Guardian. “Firefighters, police officers and military personnel are working on the search in San Vicente,” Ecuadorian President Daniel Noboa said. The",
+        "verified_figures": [
+          "12 people"
+        ],
+        "sources": [
+          {
+            "name": "The News International",
+            "url": "https://www.thenews.com.pk/latest/1428357-ecuador-declares-state-of-emergency-as-deadly-el-nio-floods-devastate-coastal-towns"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo battles deadliest Ebola outbreak in its history",
+        "score": 10.0,
+        "body": "DR Congo battles deadliest Ebola outbreak in its history World Health Organization (WHO) Director-General Tedros Adhanom Ghebreyesus has renewed calls for humanitarian truces in the Democratic Republic of the Congo (DRC), where escalating insecurity is hampering efforts to contain an Ebola outbreak that has claimed more than 6,700 lives, Qazinform News Agency reports, citing Xinhua. Tedros arrived in Kinshasa on December 17, marking his third visit to the country since the outbreak began in May. In a post on X, the WHO chief outlined several urgent priorities, including ensuring the safety of Ebola response teams, restoring trust within affected communities, maintaining essential healthcare",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Qazinform",
+            "url": "https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan: Hunger, Child Malnutrition Worsen in Darfur Amid War, Drought and Aid Cuts",
+        "score": 10.0,
+        "body": "Sudan: Hunger, Child Malnutrition Worsen in Darfur Amid War, Drought and Aid Cuts ———————————— Sudan’s western Darfur region is facing one of the world’s most severe food security crises, as ongoing conflict, worsening drought and declining humanitarian assistance threaten the lives of millions, particularly children. According to an Associated Press report, health officials have documented hundreds of hunger-related deaths over the past two years. Experts believe the actual toll is significantly higher due to ongoing fighting, deteriorating infrastructure and disrupted communications. Figures from the Integrated Food Security Phase Classification (IPC) indicate that approximately 20 million",
+        "verified_figures": [
+          "20 million"
+        ],
+        "sources": [
+          {
+            "name": "ShiaWaves",
+            "url": "https://shiawaves.com/english/sudan/148325-sudan-hunger-child-malnutrition-worsen-in-darfur-amid-war-drought-and-aid-cuts/"
+          }
+        ]
+      },
+      {
+        "headline": "Measles Outbreak in Moyale, Kenya, with Cholera Risk",
+        "score": 10.0,
+        "body": "160 suspected cases of measles have been reported in Moyale, Kenya, concentrated in unvaccinated young children. Water scarcity, sanitation, and delays in humanitarian aid increase the risk of infectious disease outbreaks, including cholera. The conflict in Ethiopia has displaced some 60,000 people in the area. The measles attack rate is 4.8 per 1000, and 21.3 per 1000 in children under five, who represent 77.8% of cases. A vaccination campaign has been launched but faces a lack of funding. Hygiene conditions are precarious, with 2.5 liters of water per person per day and one latrine for every 2400 people.",
+        "verified_figures": [
+          "60,000 people",
+          "2400 people"
+        ],
+        "sources": [
+          {
+            "name": "Atlas Global de Riesgo",
+            "url": "https://globalriskatlas.com/en/measles-outbreak-in-moyale-kenya-with-cholera-risk/"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria faces widespread electricity outage",
+        "score": 10.0,
+        "body": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+        "score": 9.0,
+        "body": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
+        "score": 7.0,
+        "body": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said. The Security Service of Ukraine, known as the SBU, said in a statement on Saturday that the suspect had planted the car bomb on the orders of Russian intelligence services before fleeing to Belarus. Continue reading...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-kyiv-bombing-7008cb5ffaadd9a67defa278f8451f43"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+          }
+        ]
+      },
+      {
+        "headline": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+        "score": 6.5,
+        "body": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditional Moscow ally, has yet to say what caused the disaster and is seeking foreign help with its probe.",
+        "verified_figures": [
+          "16 people",
+          "1,800 injured"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+          }
+        ]
+      },
+      {
+        "headline": "Does That Solve The War? Of Course Not: Marco Rubio Welcomes Trump-Brokered Russia-Ukra...",
+        "score": 5.5,
+        "body": "Washington, DC [US], December 20: US Secretary of State Marco Rubio welcomed the recent US-brokered holiday ceasefires and prisoner exchange between Russia and Ukraine as “a very positive development,” while cautioning that the two sides remain far from a final deal to end the war. Speaking during an interview with Fox News’ Lara Trump, Rubio was asked whether the commitments, which President Donald Trump personally secured, laid the groundwork for ending the conflict or whether Moscow and Kyiv were still too far apart. “Well, I don't think I'm prepared to announce that they're ready to do a final deal that ends the war. I think there's still some work to be done in that regard,” Rubio said.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Free Press Journal",
+            "url": "https://www.freepressjournal.in/world/does-that-solve-the-war-of-course-not-marco-rubio-welcomes-trump-brokered-russia-ukraine-ceasefires-stresses-need-for-further-talks"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar",
+        "score": 8.0,
+        "body": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "AFP.com",
+            "url": "https://www.afp.com/pt/node/3855180"
+          }
+        ]
+      },
+      {
+        "headline": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts",
+        "score": 7.5,
+        "body": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts.",
+        "verified_figures": [
+          "28 Million in Poverty as"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "An oral history of India’s 1991 reforms. China’s weather modification. Ebola advances a...",
+        "score": 7.0,
+        "body": "An oral history of India’s 1991 reforms. China’s weather modification. Ebola advances and Larkin’s Aubade.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Adam Tooze | Substack",
+            "url": "https://adamtooze.substack.com/p/an-oral-history-of-indias-1991-reforms"
+          }
+        ]
+      },
+      {
+        "headline": "Katie van der Heijden, Deputy Executive Director of the United Nations Children’s Fund ...",
+        "score": 6.5,
+        "body": "Katie van der Heijden, Deputy Executive Director of the United Nations Children’s Fund (UNICEF), has called for increased international support to combat malnutrition in Afghanistan. UNICEF wrote on X on Saturday, December 19, that during her visit to Balkh province, the deputy executive director met with children and families benefiting from health and nutrition services supported by the organisation. UNICEF said these services are provided with financial support from donor countries. Read more...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/8am.media/posts/katie-van-der-heijden-deputy-executive-director-of-the-united-nations-childrens/1672973201539056/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Museveni Meets Epidemics Task Force Over Ebola Outbreak, Urges Calm",
+        "score": 10.0,
+        "body": "Museveni Meets Epidemics Task Force Over Ebola Outbreak, Urges Calm May 16, 2026 President Yoweri Museveni on Friday evening met members of the national task force on epidemics at Nakasero to assess the Ebola situation following Uganda’s confirmation of an Ebola Bundibugyo Virus Disease outbreak. In a brief statement shared after the meeting, the President assured Ugandans that authorities are actively handling the situation and urged the public not to panic. “This evening, I met the task force on epidemics in Nakasero. We discussed the Ebola situation in the region, and we will communicate the way forward. There is no cause for alarm,” Museveni said. The meeting comes a day after the Minist",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "UG Diplomat",
+            "url": "https://ugdiplomat.com/museveni-meets-epidemics-task-force-over-ebola-outbreak-urges-calm/bpage/5/"
+          }
+        ]
+      },
+      {
+        "headline": "WHO chief seeks truce as Ebola outbreak worsens",
+        "score": 9.5,
+        "body": "The head of the World Health Organization has arrived in the eastern Congolese city of Bunia to push for a truce, as worsening insecurity hampers efforts to contain the country's Ebola outbreak. Tedros Adhanom Ghebreyesus had urged the UN Security Council last week to secure truces lasting at least six months so health workers can safely reach affected communities. He called insecurity the biggest obstacle to containing the fastest-growing Ebola outbreak on record. More than 130 attacks on health facilities have been reported since the outbreak began, Tedros said. It was the WHO head's third visit to Congo since the outbreak was declared in May. It has since killed half of the more than 13,0",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Courier | Ballarat, VIC",
+            "url": "https://www.thecourier.com.au/story/9412278/who-chief-seeks-truce-as-ebola-outbreak-worsens/"
+          }
+        ]
+      },
+      {
+        "headline": "Mozambique Battles Cholera Outbreak As 150 Patients Remain Hospitalised",
+        "score": 9.0,
+        "body": "Mozambican health authorities are intensifying efforts to contain a cholera outbreak in the central province of Manica, where 222 cases have been confirmed over three months and 150 patients remain hospitalised. The infections have been concentrated in the districts of Sussundenga and Mossurize, with health officials identifying contaminated water and food as major sources of transmission. Authorities are implementing containment measures, including water treatment, improved sanitation facilities, hygiene campaigns and public education on food safety. Health officials have also reported that no new cases had been recorded since Tuesday, raising hopes that the measures could help slow the spr",
+        "verified_figures": [
+          "222 cases"
+        ],
+        "sources": [
+          {
+            "name": "Arise News",
+            "url": "https://www.arise.tv/mozambique-battles-cholera-outbreak-as-150-patients-remain-hospitalised/"
+          }
+        ]
+      },
+      {
+        "headline": "Taiwan earthquake death toll rises to 16",
+        "score": 9.0,
+        "body": "Taiwan earthquake death toll rises to 16.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "New Age BD",
+            "url": "https://www.newagebd.net/post/Asia/232472/articlelist/77/timeout-on-friday"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "DR Congo battles deadliest Ebola outbreak in its history",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Qazinform",
+          "url": "https://qazinform.com/news/dr-congo-battles-deadliest-ebola-outbreak-in-its-history-af3380"
+        }
+      ]
+    },
+    {
+      "location": "Sudan: Hunger, Child Malnutrition Worsen in Darfur Amid War,",
+      "score": 10.0,
+      "trigger": "Continuing severe weather or aftershock activity following the initial event.",
+      "potential_impact": "Further damage could increase casualties and delay emergency assistance.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "ShiaWaves",
+          "url": "https://shiawaves.com/english/sudan/148325-sudan-hunger-child-malnutrition-worsen-in-darfur-amid-war-drought-and-aid-cuts/"
+        }
+      ]
+    },
+    {
+      "location": "Measles Outbreak in Moyale, Kenya, with Cholera Risk",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Atlas Global de Riesgo",
+          "url": "https://globalriskatlas.com/en/measles-outbreak-in-moyale-kenya-with-cholera-risk/"
+        }
+      ]
+    },
+    {
+      "location": "Nigeria faces widespread electricity outage",
+      "score": 10.0,
+      "trigger": "Continuing severe weather or aftershock activity following the initial event.",
+      "potential_impact": "Further damage could increase casualties and delay emergency assistance.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "BBC",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "France 24 English",
+        "count": 3
+      },
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "Atlas Global de Riesgo",
+        "count": 2
+      },
+      {
+        "name": "Qazinform",
+        "count": 2
+      },
+      {
+        "name": "ShiaWaves",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "AFP.com",
+        "count": 1
+      },
+      {
+        "name": "Adam Tooze | Substack",
+        "count": 1
+      },
+      {
+        "name": "Arise News",
+        "count": 1
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "Christian Post",
+        "count": 1
+      },
+      {
+        "name": "Daily Observer",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "Free Press Journal",
+        "count": 1
+      },
+      {
+        "name": "New Age BD",
+        "count": 1
+      },
+      {
+        "name": "PressTV",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "Sada Elbalad English",
+        "count": 1
+      },
+      {
+        "name": "The Courier | Ballarat, VIC",
+        "count": 1
+      },
+      {
+        "name": "The News International",
+        "count": 1
+      },
+      {
+        "name": "UG Diplomat",
+        "count": 1
+      },
+      {
+        "name": "Yemen Online",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "15 item(s) had no extractable figures in available reporting.",
+      "8 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 21/21 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 0/6 region(s) with candidate material generated via Gemini (LLM), 6 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): rule-based."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1085,
+      "sources_cited": 23
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
