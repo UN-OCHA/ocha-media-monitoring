@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-21",
+  "printed_time": "6:24 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The World Health Organization has requested a six-month ceasefire in the Democratic Republic of the Congo to allow health workers to contain an Ebola outbreak that has killed more than 6,700 people globally.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 2,
+      "text": "Sudanese Armed Forces drone strikes on an internally displaced persons camp and market in Nyala, Darfur, reportedly killed at least 120 people and injured hundreds.",
+      "region": "Africa"
+    },
+    {
+      "rank": 3,
+      "text": "Hezbollah leadership stated that Israeli military actions in Lebanon have resulted in 10,000 deaths and 30,000 injuries over less than two years amidst mass displacement.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Famine risks are projected to rise in parts of South Sudan's Jonglei State as escalating fighting and aid reductions disrupt humanitarian access.",
+      "region": "Africa"
+    },
+    {
+      "rank": 5,
+      "text": "Over half of Haiti's population is experiencing severe hunger as gang control of Port-au-Prince blocks critical relief supplies and worsens child malnutrition.",
+      "region": "Americas"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "The World Health Organization has urgently requested a six-month humanitarian ceasefire in the Democratic Republic of the Congo to enable healthcare teams to respond to an Ebola outbreak that has surpassed 6,700 deaths.",
+    "label": "GLOBAL / CROSS-CUTTING — Ebola Ceasefire Appeal"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid ant...",
+        "score": 9.0,
+        "body": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters. Ibrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police only arrived after considerable delay. They also refused to register his complaint after he was discharged from hospital.",
+        "verified_figures": [
+          "45 people"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+          }
+        ]
+      },
+      {
+        "headline": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil",
+        "score": 8.5,
+        "body": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Modern Ghana",
+            "url": "https://www.modernghana.com/videonews/aljazeera/1/775455"
+          }
+        ]
+      },
+      {
+        "headline": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+        "score": 8.5,
+        "body": "Hezbollah chief Naim Qassem says 10,000 killed by Israel. Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+        "verified_figures": [
+          "10,000 killed",
+          "10,000 people",
+          "30,000 wounded"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Deadly Saudi Attacks Across Yemen Martyr Civilians, Injure Several Others",
+        "score": 8.0,
+        "body": "Deadly Saudi Attacks Across Yemen Martyr Civilians, Injure Several Others.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "اسلام تايمز",
+            "url": "https://www.islamtimes.com/en/news/1318991/deadly-saudi-attacks-across-yemen-martyr-civilians-injure-several-others"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Ecuador — El Niño-Driven Floods Kill 19 Along Coast",
+        "score": 6.5,
+        "body": "Torrential rainfall linked to the El Niño weather pattern triggered severe flash flooding and mudslides in Ecuador's coastal town of San Vicente, burying homes under mud, rocks, and debris. Rescuers are actively searching for one missing person following the disaster, which devastated the town for the second time in two weeks. According to official reports, the flood death toll in the area has risen to 19, bringing the total number of weather-related fatalities across Ecuador since August to 85.",
+        "verified_figures": [
+          "19 people killed",
+          "1 person missing",
+          "85 weather-related deaths since August"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Severe Food Insecurity and Malnutrition Worsen Amid Gang Violence",
+        "score": 7.5,
+        "body": "More than half of Haiti's population is experiencing severe hunger, with child malnutrition rapidly worsening across the country, according to United Nations statistics and humanitarian assessments. Widespread gang control over Port-au-Prince continues to severely restrict aid operations and block critical deliveries to affected populations. Despite the October deployment of approximately 2,000 troops from El Salvador, security conditions and humanitarian access remain heavily constrained.",
+        "verified_figures": [
+          "Over half the population going hungry",
+          "Deployment of 2,000 Salvadoran troops in October"
+        ],
+        "sources": [
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — WHO Calls for Ceasefire as Ebola Deaths Surpass 6,500",
+        "score": 9.0,
+        "body": "World Health Organization Director-General Tedros Adhanom Ghebreyesus has called for a six-month ceasefire and humanitarian corridors in the Democratic Republic of the Congo (DRC) to allow healthcare teams to contain an ongoing Ebola outbreak. The outbreak has recorded over 13,400 confirmed cases and more than 6,500 deaths, making it the second-largest on record. Officials noted the virus is driven by a strain without an approved vaccine. While transmission remains contained in peaceful areas, active conflict in eastern DRC continues to derail response efforts. Cross-border cases have also been confirmed in Kenya and Uganda.",
+        "verified_figures": [
+          "Over 13,400 confirmed cases in DRC",
+          "Over 6,500 deaths in DRC",
+          "9 confirmed cases and 2 deaths in Kenya",
+          "20 confirmed cases and 2 deaths in Uganda"
+        ],
+        "sources": [
+          {
+            "name": "The News International",
+            "url": "https://www.thenews.com.pk/latest/1428370-who-chief-urges-six-month-ceasefire-as-congo-battles-its-deadliest-ebola-outbreak"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Military Drone Strikes Hit IDP Camp and Market in Darfur",
+        "score": 9.0,
+        "body": "Drone strikes launched by the Sudanese Armed Forces targeted an internally displaced persons camp and the adjacent Domayah market in Nyala, Darfur. Local authorities reported that at least 120 people were killed in the attack on the city, which is controlled by the Rapid Support Forces. The United Nations confirmed that dozens of civilians were killed and hundreds injured, though it did not specify exact casualty figures or officially assign responsibility for the strikes.",
+        "verified_figures": [
+          "At least 120 people killed according to local authorities",
+          "Dozens killed and hundreds injured according to the UN"
+        ],
+        "sources": [
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/"
+          }
+        ]
+      },
+      {
+        "headline": "South Sudan — Heightened Famine Risk Projected in Jonglei State",
+        "score": 7.5,
+        "body": "Parts of South Sudan face a projected risk of famine starting in December, driven by escalating fighting, worsening humanitarian access restrictions, and reductions in aid. Three opposition strongholds in Jonglei State are expected to experience severe acute hunger. Escalating conflict continues to hinder humanitarian delivery across the affected areas.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/AddisstandardEng/posts/daily_brief-parts-of-south_sudan-face-risk-of-famine-from-december-as-fighting-w/1616357623862801/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine/Russia — Kerch Bridge Struck Ahead of Holiday Ceasefire",
+        "score": 6.0,
+        "body": "Ukrainian forces executed a multi-stage overnight attack targeting the Kerch Bridge connecting Russia to annexed Crimea, completely halting rail traffic across the structure. The Moscow-installed regional leader stated that Ukrainian forces launched more than 200 drones and missiles during the operation. The strikes occurred ahead of scheduled three-day US-brokered ceasefires for the end-of-year holidays. Pope Leo XIV welcomed the temporary cessation of hostilities between Russia and Ukraine, calling on both nations to honor their commitments and pause fighting over the holiday period.",
+        "verified_figures": [
+          "more than 200 drones and missiles launched"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Russian Airstrike Damages Kyiv National Opera",
+        "score": 4.0,
+        "body": "A Russian airstrike has damaged the National Opera of Ukraine in central Kyiv. Despite damage to the historic early 20th-century building, performers have resumed rehearsals inside the venue for a new production. The strike highlights ongoing aerial attacks hitting civilian infrastructure and urban areas in Kyiv as the armed conflict approaches five years.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "India — Flooding stalls recovery as coal mine explosion death toll reaches 50",
+        "score": 7.5,
+        "body": "Flooding and toxic gas buildups of carbon monoxide and methane are stalling rescue and recovery operations at the Chinakuri No. 3 coal mine in West Bengal, India. Rescuers using underwater cameras on remote-controlled vehicles have located 50 bodies and recovered 36 following a December 13 explosion, believed to have been triggered by methane accumulation. Authorities warned families that the remaining missing workers among the estimated 60 trapped miners likely perished underground as search operations enter their final phase.",
+        "verified_figures": [
+          "50 bodies located",
+          "36 bodies recovered",
+          "approximately 60 workers trapped"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Thailand — Over 120 Rohingya and Bangladeshi migrants rescued from island",
+        "score": 5.5,
+        "body": "Thai police have launched a human trafficking investigation after discovering 122 migrants from Bangladesh and Myanmar, including members of the persecuted Rohingya minority, on an uninhabited island near Krabi. The discovery occurred after two individuals escaped from a camp on a neighboring island, where traffickers allegedly held victims for ransom. Authorities are currently investigating the trafficking network responsible for detaining and abandoning the group.",
+        "verified_figures": [
+          "122 people found"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Security forces deployed nationwide after fatal political clashes",
+        "score": 5.0,
+        "body": "Authorities in Bangladesh deployed thousands of security personnel across the country following clashes that resulted in at least eight deaths. The violent confrontations involved supporters of ousted Prime Minister Sheikh Hasina ahead of her potential return from exile. Security forces were mobilized to contain further civil unrest and stabilize public order.",
+        "verified_figures": [
+          "8 people killed",
+          "thousands of security personnel deployed"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "DRC / Global — Bundibugyo Ebola Outbreak Escalates",
+        "score": 9.0,
+        "body": "The international Bundibugyo Ebola outbreak has reached 13,524 confirmed cases and 6,771 confirmed deaths as of 17 December 2026. The vast majority of casualties are in the Democratic Republic of the Congo, which has recorded 13,463 confirmed cases and 6,767 deaths, while cases have also been detected in Uganda, Kenya, Nigeria, and France. The World Health Organization has requested a six-month humanitarian truce in the DRC, warning that rising violence and attacks on healthcare facilities are restricting humanitarian access and preventing health workers from containing the epidemic.",
+        "verified_figures": [
+          "13,524 confirmed cases globally",
+          "6,771 confirmed deaths globally",
+          "13,463 confirmed cases in Democratic Republic of Congo",
+          "6,767 deaths in Democratic Republic of Congo",
+          "20 confirmed cases in Uganda",
+          "2 deaths in Uganda",
+          "9 cases in Kenya",
+          "2 deaths in Kenya",
+          "1 case in Nigeria",
+          "1 case in France"
+        ],
+        "sources": [
+          {
+            "name": "Atlas Global de Riesgo",
+            "url": "https://globalriskatlas.com/en/bundibugyo-ebola-outbreak-update-13524-confirmed-cases-and-6771-deaths-as-of-december-17/"
+          }
+        ]
+      },
+      {
+        "headline": "Turkey — 5.7-Magnitude Earthquake Strikes Van Province",
+        "score": 4.5,
+        "body": "A 5.7-magnitude earthquake struck Muradiye district in Turkey's eastern Van province, injuring five people and causing structural damage to several buildings. The Turkish Disaster and Emergency Management Agency reported that the area has been hit by hundreds of aftershocks since the initial quake. Emergency responders and search and rescue teams are currently working in the affected region to conduct damage assessments. Officials from the Interior Ministry confirmed that no deaths have been reported so far.",
+        "verified_figures": [
+          "5.7-magnitude earthquake",
+          "5 people injured"
+        ],
+        "sources": [
+          {
+            "name": "Hispanatolia",
+            "url": "https://hispanatolia.com/en/earthquake-in-turkey-hundreds-of-aftershocks-following-powerful-quake-in-van/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Sudan (Darfur)",
+      "score": 9.0,
+      "trigger": "Continued aerial strikes by military forces on RSF-controlled urban centers and IDP camps could escalate civilian casualties.",
+      "potential_impact": "Further mass displacement and severe civilian fatalities in crowded IDP settlements across Darfur.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/"
+        }
+      ]
+    },
+    {
+      "location": "Ukraine",
+      "score": 7.0,
+      "trigger": "Continued heavy long-range strikes on infrastructure ahead of the proposed end-of-year holiday ceasefires could jeopardize the pause in hostilities.",
+      "potential_impact": "Increased damage to civilian infrastructure and potential disruptions to humanitarian logistics across urban areas.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/americas/pope-welcomes-christmas-ceasefires-ukraine-urges-just-lasting-peace-2026-12-20/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "France 24 English",
+        "count": 4
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 3
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "The National",
+        "count": 2
+      },
+      {
+        "name": "Atlas Global de Riesgo",
+        "count": 1
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "Hispanatolia",
+        "count": 1
+      },
+      {
+        "name": "Modern Ghana",
+        "count": 1
+      },
+      {
+        "name": "NPR",
+        "count": 1
+      },
+      {
+        "name": "The News International",
+        "count": 1
+      },
+      {
+        "name": "اسلام تايمز",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "4 item(s) had no extractable figures in available reporting.",
+      "3 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 3/3 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 5/6 region(s) with candidate material generated via Gemini (LLM), 1 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 953,
+      "sources_cited": 13
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
