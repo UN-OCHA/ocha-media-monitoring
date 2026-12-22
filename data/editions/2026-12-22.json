@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-22",
+  "printed_time": "6:18 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 2,
+      "text": "The death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching 19.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "Hi there, I’ve been all over the country and overseas this year for screenings of Steal This Story, Please!, the documentary about Democracy Now!, directed by Carl Deal and Tia Lessin.",
+      "region": "Africa"
+    },
+    {
+      "rank": 4,
+      "text": "On the border with war-torn Sudan, a front-line hospital and an overflowing transit camp in the Chadian town of Tine are absorbing the human toll of fighting, drought and famine spilling out of Sudan.",
+      "region": "Africa"
+    },
+    {
+      "rank": 5,
+      "text": "Famine warning in South Sudan: Approximately 8.7 million people face food insecurity.",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike.",
+    "label": "MIDDLE EAST — Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+        "score": 10.0,
+        "body": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike. IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "UN warns Houthi siege could push Yemen’s Taiz into famine",
+        "score": 9.5,
+        "body": "UN warns Houthi siege could push Yemen’s Taiz into famine World Food Programme warns of heightened famine risk from February to May 2027 as severe food deprivation in southwestern province reaches record 43% Hacer Şahin, Mohammed Hamood Ali Al Ragawi 22 December 2026•Update: 22 December 2026 İSTANBUL The World Food Programme (WFP) warned Monday that Yemen’s southwestern city of Taiz could face famine between February and May 2027 if the Houthi group maintains its siege. In a report on food security and economic conditions in Yemen during October, the UN agency cited the Famine Early Warning Systems Network (FEWS NET) as saying that the siege and restrictions on food supplies could drive pric",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://www.aa.com.tr/en/middle-east/un-warns-houthi-siege-could-push-yemen-s-taiz-into-famine/4166660"
+          }
+        ]
+      },
+      {
+        "headline": "Iranian space firm denies CEO killed in deadly car explosion near Tehran",
+        "score": 9.0,
+        "body": "Iranian space firm denies CEO killed in deadly car explosion near Tehran Omid Faza dismisses reports of Hossein Shahrabi Farahani’s death as authorities investigate blast that killed 2 people Mohammad Sio 21 December 2026•Update: 21 December 2026 ISTANBUL Iranian space technology company Omid Faza has denied reports that its CEO, Hossein Shahrabi Farahani, was killed in a vehicle explosion that left two people dead west of Tehran. Mohammad Amouei, head of public relations at Omid Faza, dismissed speculation by unofficial media outlets about Farahani’s death in remarks to the semi-official Fars news agency on Sunday. Fars reported that a vehicle exploded and caught fire in Amirabad Tavanbakhs",
+        "verified_figures": [
+          "2 people"
+        ],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://www.aa.com.tr/en/middle-east/iranian-space-firm-denies-ceo-killed-in-deadly-car-explosion-near-tehran/4165651"
+          }
+        ]
+      },
+      {
+        "headline": "A burning vehicle killed four people in Iraq; reports surface of a US airstrike near th...",
+        "score": 9.0,
+        "body": "| A car caught fire, killing four people in Iraq. (Source: INA) | According to the Iraqi Security Media Agency, the GMC truck was traveling from Karbala province to Basra when it caught fire in the Al-Batha area of Dhi Qar province. Authorities found four charred bodies inside the vehicle. The driver was injured and taken to a local hospital. Aqeel al-Qaraghouli, head of the Security Committee of the Dhi Qar Provincial Council, said the vehicle caught fire near the Fadak restaurant on the Basra-Baghdad road. He said, \"The nature of the incident is still undetermined, and there is no basis to conclude whether the vehicle was attacked by an aircraft.\" Iraqi security agencies announced the form",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Vietnam.vn",
+            "url": "https://www.vietnam.vn/en/xe-boc-chay-khien-4-nguoi-thiet-mang-o-iraq-ro-tin-my-khong-kich-gan-hien-truong-chua-ro-lien-quan"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Deadly flooding in Ecuador",
+        "score": 10.0,
+        "body": "The death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching 19. One person remains missing in the western coastal town of San Vicente following torrential rains on Friday. Even before the latest flooding, the government had already declared a state of alert over the effects of the El Niño weather pattern. Jack Pownell reports.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/deadly-flooding-in-ecuador"
+          }
+        ]
+      },
+      {
+        "headline": "Death toll rises to 19 as search for Ecuador flood victims continues",
+        "score": 9.0,
+        "body": "Death toll rises to 19 as search for Ecuador flood victims continues The death toll from flash floods in Ecuador has more than doubled to 19 as rescue workers continue to search through mud and rubble in Manabi Province. The floods were powerful enough to sweep away homes and tear bodies from graves.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Six months after Venezuela's earthquakes, Christmas arrives at a time of grief, displac...",
+        "score": 9.0,
+        "body": "December 21, 2026 – Nearly six months after powerful earthquakes devastated northern Venezuela on June 24, 2026, an estimated 18,000 people remain in temporary camps and thousands are still searching for missing relatives. “For Venezuelans who have lost loved ones, homes and livelihoods, Christmas Eve marks half a year of displacement and grief, just as funding for critical needs ends this month,” said Catalina Vargas, Country Director for CARE Colombia, who leads CARE’s response in Venezuela. The twin earthquakes struck a country already in crisis, where years of economic hardship had eroded incomes, jobs and public services. Across Caracas, La Guaira and several other states, more than 6,5",
+        "verified_figures": [
+          "18,000 people"
+        ],
+        "sources": [
+          {
+            "name": "Care.org",
+            "url": "https://www.care.org/media-and-press/six-months-after-venezuelas-earthquakes-christmas-arrives-at-a-time-of-grief-displacement-and-uncertainty/"
+          }
+        ]
+      },
+      {
+        "headline": "At least 5,700 killed, wounded in Haiti gang crisis this year - UN",
+        "score": 8.5,
+        "body": "At least 5,700 killed, wounded in Haiti gang crisis this year - UN. Haiti's gang violence crisis has left at least 5,700 people dead |",
+        "verified_figures": [
+          "5,700 killed",
+          "5,700 people"
+        ],
+        "sources": [
+          {
+            "name": "GhanaWeb",
+            "url": "https://www.ghanaweb.com/GhanaHomePage/africa/At-least-5-700-killed-wounded-in-Haiti-gang-crisis-this-year-UN-2055035?gallery=1"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "WHO Chief Urges Pause in Fighting to Curb Deadly Ebola Outbreak in DRC",
+        "score": 10.0,
+        "body": "Hi there, I’ve been all over the country and overseas this year for screenings of Steal This Story, Please!, the documentary about Democracy Now!, directed by Carl Deal and Tia Lessin. This week, it was shortlisted for an Academy Award for Best Documentary Feature. One of the major takeaways from audiences is how critically important the role of independent media is today, just as it was when Democracy Now! launched 30 years ago. Will you donate today to get our fourth decade off to a strong start? Please make a gift today, so we can keep bringing you the stories of the people fighting for justice around the world. Every dollar makes a difference. Thank you so much. Democracy Now!",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Democracy Now!",
+            "url": "https://www.democracynow.org/2026/12/21/headlines/who_chief_urges_pause_in_fighting_to_curb_deadly_ebola_outbreak_in_drc"
+          }
+        ]
+      },
+      {
+        "headline": "Sudanese refugees fleeing war, drought, famine pour into Chad | Daily Sabah",
+        "score": 10.0,
+        "body": "On the border with war-torn Sudan, a front-line hospital and an overflowing transit camp in the Chadian town of Tine are absorbing the human toll of fighting, drought and famine spilling out of Sudan. Inside the hospital, 24-year-old Mahamat was recovering in a wheelchair after being wounded fighting alongside government forces across the border in Sudan. Surgeons amputated his left leg at the thigh and inserted metal pins in his arm. With fighting raging in neighboring Sudan, the hospital in Tine is on the front line of treating those wounded in Darfur. Both civilians and combatants, who are disarmed before crossing the border, are brought to the hospital. Since 2023, Sudan has been engulfe",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Daily Sabah",
+            "url": "https://www.dailysabah.com/world/africa/sudanese-refugees-fleeing-war-drought-famine-pour-into-chad"
+          }
+        ]
+      },
+      {
+        "headline": "Famine warning in South Sudan: Approximately 8.7 million people face food insecurity.",
+        "score": 10.0,
+        "body": "Famine warning in South Sudan: Approximately 8.7 million people face food insecurity. (CLO) Prolonged armed conflict, El Niño-induced drought, and high inflation are pushing South Sudan to the brink of a severe humanitarian crisis, with the risk of famine in Jonglei State before the end of March 2027. United Nations agencies are urgently mobilizing resources to prevent disaster. According to a report published on December 21st by the Famine Assessment Committee of the Integrated Food Security Classification (IPC) system, famine is projected to occur in the Nyirol, Uror, and Akobo West districts of Jonglei State (South Sudan) before the end of March 2027. The Akobo East district also faces a",
+        "verified_figures": [
+          "8.7 million people face food"
+        ],
+        "sources": [
+          {
+            "name": "Vietnam.vn",
+            "url": "https://www.vietnam.vn/en/canh-bao-nan-doi-tai-nam-sudan-khoang-8-7-trieu-nguoi-doi-mat-mat-an-ninh-luong-thuc"
+          }
+        ]
+      },
+      {
+        "headline": "UN raises alarm over deadly drone attacks in Sudan’s South Darfur",
+        "score": 9.5,
+        "body": "Khartoum, Dec. 21 (SANA) The United Nations expressed grave concern on Sunday over reports that drone attacks in Nyala, the capital of Sudan’s South Darfur state, killed dozens of civilians and wounded hundreds of others on Saturday. In a statement posted on X, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said the attacks had claimed civilian lives in an area where many displaced people had sought refuge from the ongoing war. The humanitarian agency warned that the escalating use of drones across Sudan was taking a devastating toll on civilians, including those who had already fled violence in search of safety. OCHA urged all parties to respect international humanitarian",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "سانا",
+            "url": "https://sana.sy/en/middle-east/2370372/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "score": 8.0,
+        "body": "Ukrainians in 'tormented city' see life upended by Russian strikes. Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "EU sends experts to Serbia to help investigate explosives factory blasts",
+        "score": 7.5,
+        "body": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts. Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance. Continue reading...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Displacement and Return Report — General Population Survey Round 26 (October–...",
+        "score": 7.0,
+        "body": "Between 7 October and 14 December 2026, the International Organization for Migration (IOM) carried out Round 26 of the General Population Survey (GPS), which provides a nationally representative assessment of mobility dynamics in Ukraine. The data for this report were commissioned by IOM and collected by 67 enumerators from Multicultural Insights through screener phone-based interviews with 40,002 randomly selected respondents, complemented by follow-up interviews with 1,410 IDPs, 931 returnees and 1,678 non-displaced individuals. All interviews were conducted using the computer-assisted telephone interviewing (CATI) method and a random digit dialling (RDD) approach. This report presents the",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/ukraine/ukraine-displacement-and-return-report-general-population-survey-round-26-october-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "score": 6.0,
+        "body": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic. The Kerch Bridge serves as a key supply route for fuel and ammunition for Russian forces fighting in the south of Ukraine.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/21/ukrainian-strikes-knock-out-rail-service-crimean-bridge/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Pakistan says investigation links India and Afghanistan to mining camp attack that kill...",
+        "score": 8.5,
+        "body": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/pakistan-blames-india-afghanistan-mine-camp-attack-b780a1e7b1c8938d926273cc7975b034"
+          }
+        ]
+      },
+      {
+        "headline": "12 Dead, 30 Injured in Natural Disasters Across Afghanistan, Say Taliban",
+        "score": 8.0,
+        "body": "The Taliban’s National Disaster Management Authority (ANDMA) says 12 people have died and 30 others have been injured in earthquakes, heavy rain, snowfall, flooding and weather-related road accidents across 14 provinces over the past two days. The Taliban’s National Disaster Management Authority (ANDMA) says 12 people have died and 30 others have been injured in earthquakes, heavy rain, snowfall, flooding and weather-related road accidents across 14 provinces over the past two days. A spokesperson for the authority said 26 houses had also been destroyed. In a video statement on Monday, 21 December, spokesperson Yousuf Hammad said the incidents had occurred in provinces including Kapisa, Panj",
+        "verified_figures": [
+          "12 Dead",
+          "30 Injured",
+          "12 people"
+        ],
+        "sources": [
+          {
+            "name": "Afghanistan International",
+            "url": "https://www.afintl.com/en/202612212159"
+          }
+        ]
+      },
+      {
+        "headline": "Three Killed in Separate Coal and Gas Poisoning Incidents in Afghanistan",
+        "score": 7.0,
+        "body": "Three Killed in Separate Coal and Gas Poisoning Incidents in Afghanistan KABUL, AFGHANISTAN – Three people have been affected by two separate carbon monoxide poisoning incidents in Afghanistan, with a couple killed in Paktia province and a woman dying while her husband was hospitalized in Samangan province, Taliban officials said. The Taliban’s disaster management department in Paktia said the couple died from gas poisoning on Sunday night, December 20, in Kandar Khel area of Sayed Karam district. According to the department, the victims, a 50-year-old woman and her 60-year-old husband, were using a gas heater to warm their home when they were poisoned by the gas overnight. In a separate inc",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "KabulNow",
+            "url": "https://kabulnow.com/2026/12/three-killed-in-separate-coal-and-gas-poisoning-incidents-in-afghanistan/"
+          }
+        ]
+      },
+      {
+        "headline": "Floods kill 31, displace 339,742 in Myanmar",
+        "score": 6.5,
+        "body": "Seasonal flooding across the country has killed 31 people and affected more than 300,000 others, according to the Myanmar government on Monday. A total of 339,742 people evacuated their homes as heavy rains have raised water levels in 13 out of Myanmarâs 15 regions in a last few months, according to the National Disaster Management Committee. A total of 31 people were killed by the flood, which also destroyed 487 buildings, the committee said. The committee noted that 62,435 people are sheltering in 136 temporary camps as of Sept. 2. Among those effected, about 50,000 were displaced as a result of the flood caused by a dam breach near a small town of Swar in Bago region, about 100 kilometers",
+        "verified_figures": [
+          "31 people",
+          "339,742 people",
+          "62,435 people"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/floods-kill-31-displace-339742-in-myanmar-3440132"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available",
+        "score": 9.5,
+        "body": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "CIDRAP",
+            "url": "https://www.cidrap.umn.edu/ebola/who-directory-warns-huge-ebola-outbreak-won-t-stop-until-targeted-vaccine-available"
+          }
+        ]
+      },
+      {
+        "headline": "WHO chief tells AP violence could prolong record Ebola outbreak until vaccines, treatme...",
+        "score": 9.5,
+        "body": "ABUJA, Nigeria (AP) — Violence in eastern Congo has fueled the fastest-growing Ebola outbreak on record and could keep it raging until vaccines and treatments, still being developed, are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces. WHO Director-General Tedros Adhanom Ghebreyesus, who visited Congo’s Ebola hot spots over the weekend, said that transmission had been halted in four provinces free of armed conflict, but continued in the remaining four where there's active violence. Post a comment as Anonymous Commenter Report Watch this discussion. Welcome to the discussion. Log In Keep it Clean. Please avoid obscene, vulgar",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "WV News",
+            "url": "https://www.wvnews.com/newsfeed/world/who-chief-tells-ap-violence-could-prolong-record-ebola-outbreak-until-vaccines-treatments-are-ready/article_c8b450ec-c0a1-50c3-8471-4945ce020c40.html"
+          }
+        ]
+      },
+      {
+        "headline": "Number of Ebola cases increases amid ongoing outbreak",
+        "score": 9.5,
+        "body": "Number of Ebola cases increases amid ongoing outbreak The Democratic Republic of the Congo (DRC) has confirmed 13,566 cases of Ebola virus infection since May 2026, while the death toll has reached 6,800. The case fatality rate stands at 50.1%. The figures were released by the National Institute of Public Health, which operates under the DRC Ministry of Health. According to the institute’s bulletin, Ituri Province remains the main epicentre of the outbreak, accounting for 64.1% of all infections nationwide. In North Kivu Province, the case fatality rate has reached 57%, exceeding the national average. The outbreak has spread to 69 of the 178 health zones across eight provinces of the DRC. On",
+        "verified_figures": [
+          "13,566 cases"
+        ],
+        "sources": [
+          {
+            "name": "AzerNews",
+            "url": "https://www.azernews.az/healthcare/269605.html"
+          }
+        ]
+      },
+      {
+        "headline": "Eastern Conflict Fuels Ebola Outbreak; Tedros Warns Virus May Persist Until Vaccines Ar...",
+        "score": 9.5,
+        "body": "World Health Organization (WHO) Director-General Tedros Adhanom Ghebreyesus concluded his visit to the epidemic zones of the Democratic Republic of the Congo on Sunday (December 20), stating bluntly that the conflict in the east is pushing the local Ebola outbreak into a situation that is even harder to manage. He warned that this outbreak, the fastest-spreading on record, might continue to burn until vaccines and therapies are released. Since the outbreak was announced in May, over 13,500 people in Congo have been infected, with half of them dying. Following the conclusion of his weekend itinerary, Tedros responded to questions from the Associated Press in writing on Sunday (20). He pointed",
+        "verified_figures": [
+          "13,500 people"
+        ],
+        "sources": [
+          {
+            "name": "VOCO News",
+            "url": "https://news.vocofm.com/en/%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E/224243/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "UN warns Houthi siege could push Yemen’s Taiz into famine",
+      "score": 9.5,
+      "trigger": "Further restriction or closure of humanitarian access routes.",
+      "potential_impact": "Prolonged denial of access could worsen food, health and shelter outcomes for affected populations.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/en/middle-east/un-warns-houthi-siege-could-push-yemen-s-taiz-into-famine/4166660"
+        }
+      ]
+    },
+    {
+      "location": "UN raises alarm over deadly drone attacks in Sudan’s South D",
+      "score": 9.5,
+      "trigger": "Renewed fighting or access denial forcing further population movement.",
+      "potential_impact": "Additional large-scale displacement could strain shelter, food and protection services.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "سانا",
+          "url": "https://sana.sy/en/middle-east/2370372/"
+        }
+      ]
+    },
+    {
+      "location": "WHO director warns huge Ebola outbreak won’t stop until a ta",
+      "score": 9.5,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/ebola/who-directory-warns-huge-ebola-outbreak-won-t-stop-until-targeted-vaccine-available"
+        }
+      ]
+    },
+    {
+      "location": "WHO chief tells AP violence could prolong record Ebola outbr",
+      "score": 9.5,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "WV News",
+          "url": "https://www.wvnews.com/newsfeed/world/who-chief-tells-ap-violence-could-prolong-record-ebola-outbreak-until-vaccines-treatments-are-ready/article_c8b450ec-c0a1-50c3-8471-4945ce020c40.html"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "Anadolu Ajansı",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 2
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "CIDRAP",
+        "count": 2
+      },
+      {
+        "name": "Vietnam.vn",
+        "count": 2
+      },
+      {
+        "name": "WV News",
+        "count": 2
+      },
+      {
+        "name": "سانا",
+        "count": 2
+      },
+      {
+        "name": "Afghanistan International",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "AzerNews",
+        "count": 1
+      },
+      {
+        "name": "Care.org",
+        "count": 1
+      },
+      {
+        "name": "Daily Sabah",
+        "count": 1
+      },
+      {
+        "name": "Democracy Now!",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "GhanaWeb",
+        "count": 1
+      },
+      {
+        "name": "KabulNow",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "VOCO News",
+        "count": 1
+      },
+      {
+        "name": "Washington Post",
+        "count": 1
+      },
+      {
+        "name": "Yeni Safak English",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "16 item(s) had no extractable figures in available reporting.",
+      "6 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 18/18 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 0/6 region(s) with candidate material generated via Gemini (LLM), 6 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): rule-based."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1298,
+      "sources_cited": 21
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
