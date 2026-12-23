@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-23",
+  "printed_time": "6:22 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An ongoing Ebola outbreak in the Democratic Republic of the Congo has caused over 6,800 fatalities as escalating violent conflict severely hinders public health response efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Pakistani airstrikes targeting locations in Afghanistan killed 12 people, predominantly women and children, according to Afghan officials.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 3,
+      "text": "Freezing winter conditions in Gaza have led to child hypothermia deaths as aid delivery into the enclave remains heavily restricted.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "The World Food Programme reported that 69 percent of newly displaced people in southern Yemen are suffering from severe food insecurity due to conflict and economic decline.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Russian ballistic missile strikes killed at least seven people and disrupted critical infrastructure in Kyiv and Zaporizhzhia in the hours leading up to a planned holiday ceasefire.",
+      "region": "Europe"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "A severe Ebola outbreak in the Democratic Republic of the Congo has claimed over 6,800 lives, with active conflict in eastern regions severely obstructing containment efforts.",
+    "label": "AFRICA — DRC Ebola Outbreak Escalation"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "WFP: 69% of Newly Displaced People in Yemen Face Food Insecurity Amid Escalating Conflict",
+        "score": 10.0,
+        "body": "ADEN – The United Nations World Food Programme (WFP) has warned that more than two-thirds of newly displaced people in Yemen are experiencing high levels of food insecurity as escalating conflict, deteriorating economic conditions and rising food prices deepen the country's humanitarian crisis. In its latest food security assessment, the WFP said newly displaced families face alarming levels of food insecurity and an increased risk of further deterioration as fighting and displacement continue. According to the Emergency Food Security Assessment (EFSA), conducted by the WFP in cooperation with humanitarian partners, 69% of newly displaced people in the southern governorates of Aden and Lahj",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/special-reports/14943"
+          }
+        ]
+      },
+      {
+        "headline": "Iran says two IRGC members killed in Israeli airstrike in Syria, vows revenge",
+        "score": 10.0,
+        "body": "Iran said late Tuesday that two members of its Islamic Revolutionary Guard Corps (IRGC) were killed in a recent airstrike in Syria, vowing retaliation. In a statement, the IRGC's public relations wing said the two military officials were killed in an airstrike Monday on the outskirts of Syriaâs capital Damascus. The men have been identified as Colonel Ehsan Karbalaipur and Colonel Morteza Saeednejad. \"Without a doubt, the Israeli occupation will pay the price for this crime,\" the statement said. On Monday, Syrian media reported about the killing of two people in an Israeli airstrike that targeted sites near Damascus airport but did not identify them. The Israeli military normally does not co",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/iran-says-two-irgc-members-killed-in-israeli-airstrike-in-syria-vows-revenge-3591158"
+          }
+        ]
+      },
+      {
+        "headline": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could ...",
+        "score": 9.5,
+        "body": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds. Humanitarians stretched their resources to help more people than they had aimed to reach at the start of the year, according to OCHA figures, responding to emergencies ranging from floods and earthquakes to Ebola and El Niño. Millions left without help But with less than half of funding needs met, 31 million people with",
+        "verified_figures": [
+          "95 million people in 2026",
+          "95 million people with life",
+          "31 million people with"
+        ],
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/12/1169058"
+          }
+        ]
+      },
+      {
+        "headline": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+        "score": 9.0,
+        "body": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no warmth, no electricity, there’s nothing,” his father, Hassan al-Bahtiti, told the Associated Press. Continue reading...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "United States — CDC Issues Health Alert for Mpox Clade Ib Variant",
+        "score": 5.0,
+        "body": "The US Centers for Disease Control and Prevention issued a health advisory warning that clade Ib mpox is spreading within the United States. Mpox is a viral infection transmitted through direct contact with infected people, animals, or contaminated items, causing painful skin lesions. Clade Ib originated during an outbreak in the Democratic Republic of the Congo. The alert follows a 2022 global outbreak driven by clade IIb, which affected about 30,000 people in the United States.",
+        "verified_figures": [
+          "about 30,000 people in the U.S. affected in 2022 clade IIb outbreak"
+        ],
+        "sources": [
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/health/health-news/cdc-issues-health-alert-mpox-different-strain-gains-foothold-us-rcna616006"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Community-Led Response Delivers Aid Following Chocó Earthquake",
+        "score": 5.0,
+        "body": "Independent content creators and community organizers delivered emergency assistance to isolated Afro-Colombian communities in the Chocó region following a magnitude 7.4 earthquake along Colombia's Pacific coast in August. Local organizers documented damage and coordinated the distribution of food, medical supplies, and reconstruction support after residents expressed concern that early relief coverage focused primarily on major urban centers while overlooking communities near the epicenter.",
+        "verified_figures": [
+          "magnitude 7.4 earthquake"
+        ],
+        "sources": [
+          {
+            "name": "cwibc.co.id",
+            "url": "https://cwibc.co.id/en/colombia-creators-earthquake-relief"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuela — Study Analyzes Ground Impact of June Earthquake Doublet",
+        "score": 3.5,
+        "body": "A study analyzing CCTV footage from La Guaira state revealed that two major earthquakes striking north-central Venezuela 39 seconds apart on June 24 generated one of the strongest ground-motion pulses ever recorded. Video captured in the coastal town of Caraballeda showed residents fleeing before abrupt jolts knocked people over. Researchers used the footage to calculate the precise ground motion triggered by the seismic doublet.",
+        "verified_figures": [
+          "two major earthquakes hit 39 seconds apart"
+        ],
+        "sources": [
+          {
+            "name": "Live Science",
+            "url": "https://www.livescience.com/planet-earth/earthquakes/venezuelas-devastating-earthquake-doublet-in-june-unleashed-one-of-the-most-powerful-killer-pulses-ever-recorded-cctv-footage-reveals"
+          }
+        ]
+      },
+      {
+        "headline": "Puerto Rico — Major School Reconstruction Begins After Disasters",
+        "score": 2.0,
+        "body": "Major recovery work has begun at Immaculate Conception parish school in Guayanilla, marking the first Catholic school in Puerto Rico to commence major reconstruction following damage from Hurricane Maria in 2017 and earthquakes in 2020. Community members, clergy, and Catholic Extension Society leaders gathered on December 8 to launch the repair project aimed at restoring educational facilities for local children.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Dialog",
+            "url": "https://thedialog.org/international-news/puerto-rico-catholic-school-begins-major-reconstruction-after-hurricane-and-earthquake-damage/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Regional Ebola Outbreak Exceeds 6,800 Fatalities Amid Escalating Insecurity",
+        "score": 9.0,
+        "body": "An ongoing Ebola outbreak driven by the Bundibugyo strain has killed at least 6,804 people out of 13,597 confirmed cases, primarily in the Democratic Republic of the Congo. Responders face severe obstacles containing the virus due to escalating violence in eastern DRC, poor health infrastructure, diagnostic deficits, and the absence of approved vaccines or targeted therapeutics. The World Health Organization warned that widespread conflict could prevent full containment until newly developed vaccines are ready in coming months. Beyond the DRC, minor case counts have been recorded in Uganda, Kenya, Nigeria, and France.",
+        "verified_figures": [
+          "13,597 confirmed cases",
+          "6,804 deaths",
+          "50% case-fatality rate",
+          "9 confirmed cases and 2 deaths in Kenya",
+          "20 confirmed cases and 2 deaths in Uganda"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/regional/437604/africa-cdc-who-reaffirm-commitment-to-ending-drc-ebola-outbreak"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian ballistic missile strikes damage critical infrastructure and kill civilians ahead of holiday ceasefire",
+        "score": 7.0,
+        "body": "Russian military forces launched ballistic missile strikes against Kyiv and Zaporizhzhia ahead of planned 48-hour holiday ceasefires. According to authorities, the bombardments killed at least seven people—including six in Zaporizhzhia—and injured nine others, among them a child. Strikes on Kyiv damaged residential homes, a school, and critical infrastructure, while both sides escalated attacks on bridges in the hours leading up to the scheduled truce. Both Moscow and Kyiv had previously agreed to observe the temporary operational pauses, but attacks intensified across southeastern Ukraine and the capital prior to their implementation.",
+        "verified_figures": [
+          "at least 7 people killed",
+          "6 people killed in Zaporizhzhia",
+          "9 people injured in Zaporizhzhia"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russian-attacks-kyiv-hit-apartment-buildings-injure-two-2026-12-22/"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/russian-attacks-kill-seven-ukraine-hours-christmas-truce"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and c...",
+        "score": 9.0,
+        "body": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children.",
+        "verified_figures": [
+          "12 people"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/afghanistan-pakistan-kabul-airstrikes-dd9fcdd4d49f620ac556dcf2e74ca467"
+          }
+        ]
+      },
+      {
+        "headline": "M3.1 earthquake strikes near NEGROS- CEBU REG, PHILIPPINES",
+        "score": 8.0,
+        "body": "A magnitude 3.1 earthquake was recorded near NEGROS- CEBU REG, PHILIPPINES at 2026-12-22 16:40 UTC, according to European-Mediterranean Seismological Centre (EMSC). The earthquake was measured at a depth of about 10.0 km. A magnitude 3.1 earthquake was recorded near NEGROS- CEBU REG, PHILIPPINES at 2026-12-22 16:40 UTC, according to European-Mediterranean Seismological Centre (EMSC). The earthquake was measured at a depth of about 10.0 km.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "cedarnews.net",
+            "url": "https://cedarnews.net/newstasks/1322410/m3-1-earthquake-strikes-near-negros-cebu-reg-philippines/"
+          }
+        ]
+      },
+      {
+        "headline": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+        "score": 8.0,
+        "body": "Pakistani airstrike in Afghanistan kills 12, Taliban government says.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+          }
+        ]
+      },
+      {
+        "headline": "Richard Bennett, the UN Special Rapporteur on the situation of human rights in Afghanis...",
+        "score": 7.5,
+        "body": "Richard Bennett, the UN Special Rapporteur on the situation of human rights in Afghanistan, has called on the Taliban to immediately release Afghan civil society activist Fereshta Talash. In a post on X on Tuesday, December 22, Bennett said Talash was arrested at her home in Kabul on December 18 and transferred to Takhar province, where she remains in detention. He said he was concerned about the activist’s safety and well-being, urging the Taliban to inform her and her family of the reasons for her arrest and the charges against her. See more... https://f.mtr.cool/2t5wbvxora. Scan the QR code with your phone’s camera and enter this code to log in. JPA-RNN-ZFYD",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F8am.media%2Fphotos%2Frichard-bennett-the-un-special-rapporteur-on-the-situation-of-human-rights-in-af%2F1676776107825432%2F"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Situation Update",
+        "score": 7.0,
+        "body": "ReliefWeb published a situation update on an Ebola outbreak in the Democratic Republic of the Congo caused by the Bundibugyo virus. The report outlines ongoing monitoring and response efforts concerning the virus across affected areas. Further detailed epidemiological data on total cases and casualties remain pending from official health channels.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-21-dec-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Cameroon — Ongoing Cholera Outbreak in Northern Regions",
+        "score": 5.5,
+        "body": "Cholera transmission continues across the Far North and North regions of Cameroon, though epidemiological trends show a declining trajectory. Confirmed cases have been reported across 20 health districts, with four additional districts currently under investigation. UNICEF is supporting government-led health, water, sanitation, and hygiene interventions while shifting toward prevention and preparedness. The response is currently 78.3 percent funded, leaving a funding deficit of 275,002 USD to sustain ongoing prevention efforts.",
+        "verified_figures": [
+          "Confirmed cases reported in 20 health districts",
+          "Response is 78.3% funded",
+          "$275,002 funding gap"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/cameroon/unicef-cameroon-humanitarian-flash-update-no-6-cholera-outbreak-23-october-18-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "United States — CDC Issues Health Advisory for Clade Ib Mpox",
+        "score": 4.0,
+        "body": "The United States Centers for Disease Control and Prevention issued a health advisory regarding an increase in clade Ib mpox infections. More than 300 cases have been reported across the country since June 2026. Clade Ib has historically been associated with more severe illness compared to other mpox strains. Health authorities are monitoring the situation as clade Ib becomes a dominant strain among reported cases.",
+        "verified_figures": [
+          "More than 300 cases reported since June 2026"
+        ],
+        "sources": [
+          {
+            "name": "Health and Me",
+            "url": "https://www.healthandme.com/health-news/new-mpox-threat-in-us-deadly-clade-ib-takes-over-as-dominant-strain-warns-cdc-article-156714706"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Syria / Israel / Iran",
+      "score": 8.0,
+      "trigger": "Potential retaliatory strikes by Iran following the death of two Islamic Revolutionary Guard Corps officers in an Israeli airstrike near Damascus could trigger immediate regional military escalation within 72 hours.",
+      "potential_impact": "Direct military retaliation would expand cross-border conflict zones, threatening civilian safety and disrupting ongoing regional relief operations.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Yeni Safak English",
+          "url": "https://en.yenisafak.com/world/iran-says-two-irgc-members-killed-in-israeli-airstrike-in-syria-vows-revenge-3591158"
+        }
+      ]
+    },
+    {
+      "location": "Afghanistan / Pakistan border",
+      "score": 7.5,
+      "trigger": "Cross-border military retaliations or renewed Pakistani airstrikes in response to border tensions could occur over the next 72 hours.",
+      "potential_impact": "Further airstrikes risk additional civilian casualties, displacement of border communities, and severe degradation of bilateral humanitarian access.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/afghanistan-pakistan-kabul-airstrikes-dd9fcdd4d49f620ac556dcf2e74ca467"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "Al Jazeera English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Associated Press",
+        "count": 2
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "Yeni Safak English",
+        "count": 2
+      },
+      {
+        "name": "AFP",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "Health and Me",
+        "count": 1
+      },
+      {
+        "name": "Live Science",
+        "count": 1
+      },
+      {
+        "name": "NBC News",
+        "count": 1
+      },
+      {
+        "name": "The Dialog",
+        "count": 1
+      },
+      {
+        "name": "The Eastleigh Voice",
+        "count": 1
+      },
+      {
+        "name": "UN News",
+        "count": 1
+      },
+      {
+        "name": "Yemen Online",
+        "count": 1
+      },
+      {
+        "name": "cedarnews.net",
+        "count": 1
+      },
+      {
+        "name": "cwibc.co.id",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "8 item(s) had no extractable figures in available reporting.",
+      "2 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 8/8 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 4/6 region(s) with candidate material generated via Gemini (LLM), 2 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1344,
+      "sources_cited": 17
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
