@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-24",
+  "printed_time": "6:19 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Active armed conflict in eastern Democratic Republic of the Congo is severely obstructing response operations for the country's worst Ebola epidemic on record, which has killed 6,879 people.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Heavy winter storm flooding in Gaza has submerged displacement sites and killed a young boy, worsening extreme living conditions for thousands of families facing food shortages and healthcare collapse.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "A massive Russian missile and drone strike across Ukraine killed at least 19 people and damaged power infrastructure hours before a 48-hour Christmas truce took effect.",
+      "region": "Europe"
+    },
+    {
+      "rank": 4,
+      "text": "Pakistani airstrikes in eastern Afghanistan killed at least eight civilians, triggering retaliatory military attacks by Taliban forces amidst worsening cross-border conflict.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "Torrential El Niño rains caused deadly mudslides killing 19 people in Ecuador and displaced tens of thousands of families across South America.",
+      "region": "Americas"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "Ongoing armed conflict in eastern Democratic Republic of the Congo is severely obstructing response efforts against the country's largest Ebola outbreak in history, which has caused over 6,800 deaths.",
+    "label": "AFRICA — Active Ebola Epidemic Exceeds 6,800 Deaths"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Flooding in Gaza leaves 5-year-old boy dead, thousands of displaced families impacted -...",
+        "score": 10.0,
+        "body": "Flooding in Gaza leaves 5-year-old boy dead, thousands of displaced families impacted The Palestinian boy drowned in floodwater amid a winter storm, his mother said. LONDON and GAZA CITY -- Heavy rainfall and strong winds from a winter storm have unleashed devastating floods in the war-ravaged Gaza Strip this week, killing a young boy and impacting thousands of other displaced Palestinian families. One displaced resident, Ahmad Hamdi al-Shawa, spoke to ABC News while standing in floodwater at a displacement site in Gaza City in the northern part of the strip on Wednesday. Exasperated, he said in Arabic, \"As you can see, we are sitting in the water. We don't know what to do. We ask God to hel",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Breaking News, Latest News and Videos",
+            "url": "https://abcnews.com/International/flooding-gaza-leaves-5-year-boy-dead-thousands/story?id=138647727"
+          }
+        ]
+      },
+      {
+        "headline": "Displacement, Starvation, and the Collapse of Healthcare Services Threaten the Lives of...",
+        "score": 10.0,
+        "body": "Displacement, Starvation, and the Collapse of Healthcare Services Threaten the Lives of Gaza's Residents Story Code : 1319872 According to Islam Times, the humanitarian crisis in the Gaza Strip, amid ongoing hostilities and the destruction of vital infrastructure, has become one of the most significant humanitarian challenges in West Asia. Meanwhile, the situation of displaced families, particularly women, children, the elderly, and patients, has become increasingly alarming as the cold season approaches and access to basic necessities remains restricted. Examining the living conditions of civilians and the responsibility of international organizations to protect them makes it all the more u",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "اسلام تايمز",
+            "url": "https://www.islamtimes.com/en/interview/1319872/displacement-starvation-and-the-collapse-of-healthcare-services-threaten-lives-gaza-s-residents"
+          }
+        ]
+      },
+      {
+        "headline": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstri...",
+        "score": 10.0,
+        "body": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday. Children were among the casualties. The attacks on Tuesday and Wednesday also damaged homes, a kindergarten and a humanitarian community centre. The UN and its partners have mobilized emergency response teams in both cities, providing first aid and emergency repair materials, as well as psy",
+        "verified_figures": [
+          "70 injured"
+        ],
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/12/1169066"
+          }
+        ]
+      },
+      {
+        "headline": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could ...",
+        "score": 9.5,
+        "body": "World News in Brief: UN aid reaches 95 million people in 2026, Yemen displacement could double, DR Congo Ebola response disrupted The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds. Humanitarians stretched their resources to help more people than they had aimed to reach at the start of the year, according to OCHA figures, responding to emergencies ranging from floods and earthquakes to Ebola and El Niño. Millions left without help But with less than half of funding needs met, 31 million people wit",
+        "verified_figures": [
+          "95 million people in 2026",
+          "95 million people with life",
+          "31 million people wit"
+        ],
+        "sources": [
+          {
+            "name": "Global Issues.org",
+            "url": "https://www.globalissues.org/news/2026/12/22/44911"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Ecuador — Floods and Mudslides Kill 19 Amid El Niño Weather",
+        "score": 7.0,
+        "body": "Torrential rains, flooding, and a mudslide driven by the El Niño weather phenomenon have killed at least 19 people in Ecuador after emergency crews recovered 10 additional bodies. Authorities declared a nationwide state of emergency and designated the municipality of San Vicente in Manabí province as a disaster zone after flash floods and mudslides buried dozens of homes. At least one person remains missing following heavy rainfall in the coastal region. Emergency operations are underway to assist impacted populations.",
+        "verified_figures": [
+          "19 people killed",
+          "1 person missing",
+          "dozens of homes buried"
+        ],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://www.aa.com.tr/en/greenline/climate-change/death-toll-from-el-nino-fueled-rains-mudslide-climbs-to-19-in-ecuador/1832623"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Armed Violence Drives Displacement in Port-au-Prince and Carrefour",
+        "score": 6.0,
+        "body": "Updated tracking data indicates ongoing population displacement resulting from persistent armed violence in Haiti's West Department. According to the International Organization for Migration's Emergency Tracking Tool, heavy violence between late November and late December forced residents to flee their homes across the communes of Carrefour and Port-au-Prince. Escalating insecurity in the capital area continues to restrict civilian movement and exacerbate humanitarian needs for displaced families.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/haiti/haiti-emergency-tracking-tool-ett-1173-update-partial-displacement-figures-following-armed-violence-communes-carrefour-and-port-au-prince-west-department-30-november-23-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "United States — CDC Warns of Domestic Transmission of Mpox Clade Ib",
+        "score": 5.0,
+        "body": "The U.S. Centers for Disease Control and Prevention issued a health alert confirming domestic transmission of clade Ib mpox within the country. Clade Ib, which drove a global outbreak originating in the Democratic Republic of the Congo in 2024, causes painful skin lesions and spreads through direct contact with infected individuals, animals, or contaminated materials. The advisory follows the earlier 2022 clade IIb outbreak, which affected roughly 30,000 people in the United States.",
+        "verified_figures": [
+          "about 30,000 people affected in U.S. during 2022 outbreak"
+        ],
+        "sources": [
+          {
+            "name": "NBC 5 Chicago",
+            "url": "https://www.nbcchicago.com/news/health/cdc-health-alert-mpox-strain-gains-foothold-us/4032405/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Active Ebola Epidemic Exceeds 6,800 Deaths Amid Ongoing Conflict",
+        "score": 9.0,
+        "body": "An ongoing Bundibugyo strain Ebola outbreak in the Democratic Republic of the Congo has become the largest in the country's history, with national health authorities recording 13,709 confirmed cases and 6,879 deaths as of 20 December. The overall case fatality rate has reached 50.2 percent, with the eastern provinces of Ituri and North Kivu accounting for 94.4 percent of all confirmed infections. According to the World Health Organization and aid groups, active armed conflict in eastern DRC is severely hampering containment operations, obstructing patient isolation, contact tracing, and treatment initiatives managed by organizations such as Doctors Without Borders.",
+        "verified_figures": [
+          "13,709 confirmed cases",
+          "6,879 deaths",
+          "50.2% case fatality rate",
+          "94.4% of confirmed infections in Ituri and North Kivu"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/iplayer/episodes/l00598mf/fighting-in-drc-hampering-ebola-outbreak-control-efforts"
+          }
+        ]
+      },
+      {
+        "headline": "Kenya — Ministry of Health Declares End of Ebola Outbreak",
+        "score": 3.0,
+        "body": "Kenya’s Ministry of Health declared the official end of its Bundibugyo strain Ebola outbreak after completing 42 consecutive days without any new confirmed cases, adhering to World Health Organization protocols. The outbreak, which was first confirmed on 6 October 2026, resulted in nine confirmed cases and two fatalities before transmission was successfully halted. While domestic transmission in Kenya has ended, health authorities remain watchful due to the ongoing large-scale Ebola epidemic in the neighbouring Democratic Republic of the Congo.",
+        "verified_figures": [
+          "9 confirmed cases",
+          "2 deaths",
+          "42 consecutive days without new confirmed cases"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Air attacks kill 19 and strike infrastructure prior to Christmas truce",
+        "score": 7.5,
+        "body": "Russian forces launched over 80 missiles and 200 drones across Ukraine, killing at least 19 people and damaging residential areas, a kindergarten, and power infrastructure in Kyiv and Zaporizhzhia. The intense bombardment occurred hours before a negotiated 48-hour Christmas truce took effect late Wednesday. Power outages were reported in parts of Kyiv following the strikes. Both nations agreed to the temporary ceasefire, the first of three planned holiday truces, while warning of immediate retaliation should breaches occur.",
+        "verified_figures": [
+          "at least 19 killed",
+          "over 80 missiles launched",
+          "over 200 drones launched"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Volunteers step up evacuations from front-line cities",
+        "score": 5.0,
+        "body": "Aid workers and volunteers are intensifying civilian evacuations from Sloviansk and Kramatorsk as active fighting remains situated a few kilometers from both cities. Evacuation teams face significant danger operating near the front line to move residents out of harm's way. Despite proximity to active combat, some residents remain hesitant to leave their homes.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxLN2VEY0FPdlNlVFBGRUVaVjlhVGhzcmVRVmlkTFpXVjQ1d2VJTFBQcUl2WmZDUXc2ZmhjOUdNUXJ5bGFRZEdMWWdZRlBnTEM5cVQzSFdINXRCTDdJVXZEcC1GRVQyNWItajkwQ05XUXBmUWpfMWtNQUU5RjM0U1k3VTY3Z0VtelJNYUZmakJzc1JPNGZxaVpVTDhzUVB3NFh2TEpRa2gwZG1wa0pXUkRFZm5qUGRXWmxua0dwLVRRSkE?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      },
+      {
+        "headline": "Serbia — Factory blast kills 20 amid claims of ammunition transfers",
+        "score": 4.5,
+        "body": "An explosion at a Serbian explosives factory earlier this month resulted in at least 20 deaths. The incident has raised diplomatic tensions following allegations of Russian involvement and claims that Serbian suppliers have been covertly transferring munitions to Ukraine through NATO countries.",
+        "verified_figures": [
+          "at least 20 killed"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan/Pakistan — Cross-border airstrikes kill civilians in eastern Afghanistan",
+        "score": 7.5,
+        "body": "Pakistani airstrikes targeted eastern Afghanistan amid escalating cross-border violence between the two nations. Taliban officials reported that 12 people were killed in the strikes, while United Nations reporting indicates at least eight civilians died. Afghan forces reportedly carried out retaliatory strikes against a Pakistani intelligence facility. Cross-border fighting between Pakistan and Afghanistan has resulted in the deaths of hundreds of civilians since October.",
+        "verified_figures": [
+          "8 to 12 killed",
+          "hundreds of civilians killed since October"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/afghanistan-pakistan-kabul-airstrikes-dd9fcdd4d49f620ac556dcf2e74ca467"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Landslide in Mon state leaves 41 dead",
+        "score": 6.5,
+        "body": "A heavy monsoon rain-triggered landslide in Thaton township, Mon state, buried homes and vehicles under mud in a local village. Emergency responders recovered 21 additional bodies, bringing the confirmed death toll to 41. Hundreds of rescue personnel continue search and rescue efforts, though official sources note it remains unclear how many people remain trapped under the debris.",
+        "verified_figures": [
+          "41 killed"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/death-toll-rises-to-41-in-myanmar-landslide-3497890"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Measles outbreak claims 42 lives in Sagaing region",
+        "score": 6.0,
+        "body": "A measles outbreak in the remote Naga Self-Administered Zone of Sagaing region has caused 42 deaths across nine villages. The latest fatality involved a six-year-old child in a mountainous tribal village along the Indian border. The death occurred despite statements from health authorities claiming the outbreak had been contained.",
+        "verified_figures": [
+          "42 dead"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/myanmar-measles-outbreak-claims-another-child-2511056"
+          }
+        ]
+      },
+      {
+        "headline": "Myanmar — Clashes and military operations leave 39 dead in Rakhine state",
+        "score": 5.5,
+        "body": "Myanmar military clearance operations in western Rakhine state resulted in the deaths of 10 more men following attacks on police outposts. The operations in Maungdaw and Yathay Taung townships—areas inhabited predominantly by stateless Rohingya Muslims—have brought the cumulative death toll to 39 people, including nine police officers, four soldiers, and 26 armed men.",
+        "verified_figures": [
+          "39 killed (9 police, 4 soldiers, 26 men)"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/myanmar-military-says-10-armed-men-killed-in-rakhine-2546608"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "South America — Powerful El Niño Flooding Causes Mass Displacement and Traps Miners",
+        "score": 7.0,
+        "body": "Widespread flooding driven by an intense El Niño weather pattern has impacted multiple South American nations. Paraguay declared a climate disaster after heavy rainfall displaced tens of thousands of families. In Bolivia, deadly flash floods inundated a gold mine in Sorata, north of La Paz, trapping between 34 and 36 workers underground. Local officials confirmed at least two fatalities among the trapped miners. Heavy rains and severe flooding have also caused population displacement across regions of Peru.",
+        "verified_figures": [
+          "Tens of thousands of families displaced in Paraguay",
+          "34 to 36 miners trapped in Bolivia",
+          "2 miners confirmed dead in Bolivia"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+          }
+        ]
+      },
+      {
+        "headline": "United States — Hurricane Lowell Brings Risk of Flash Floods to Hawaii",
+        "score": 4.5,
+        "body": "Authorities in Hawaii urged residents and visitors to prepare as Hurricane Lowell approached the western main islands of Kauai and Niihau. The storm weakened to a Category 2 hurricane as it tracked near the state, bringing risks of dangerous winds and heavy rainfall capable of triggering flash floods. Emergency officials warned that the strongest weather impacts were expected between Monday evening and Tuesday morning.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/US/hawaii-braces-hurricane-lowell-amid-risk-dangerous-winds/story?id=136254131"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Ukraine",
+      "score": 7.5,
+      "trigger": "Any breach of the temporary 48-hour Christmas truce could prompt immediate large-scale retaliatory strikes by either side.",
+      "potential_impact": "Renewed heavy bombardment risks causing additional civilian deaths and critical power grid failures during freezing winter conditions.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/russia-launches-heavy-missile-attack-ukraine-hours-before-christmas-ceasefire-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "location": "Afghanistan / Pakistan Border",
+      "score": 7.5,
+      "trigger": "Continued cross-border artillery and military strikes following Afghan retaliation against Pakistani targets.",
+      "potential_impact": "Escalating hostilities could cause widespread civilian displacement and higher casualties in eastern border provinces.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "location": "Bolivia (Sorata)",
+      "score": 7.0,
+      "trigger": "Continued heavy El Niño rains hampering emergency operations at the inundated Sorata gold mine.",
+      "potential_impact": "Rising water levels inside the mine pose severe mortality risks for up to 36 workers remaining trapped underground.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 5
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Yeni Safak English",
+        "count": 3
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "ABC News",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera",
+        "count": 1
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Anadolu Ajansı",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Breaking News, Latest News and Videos",
+        "count": 1
+      },
+      {
+        "name": "France 24",
+        "count": 1
+      },
+      {
+        "name": "Global Issues.org",
+        "count": 1
+      },
+      {
+        "name": "NBC 5 Chicago",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "UN News",
+        "count": 1
+      },
+      {
+        "name": "اسلام تايمز",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "5 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 7/7 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 5/6 region(s) with candidate material generated via Gemini (LLM), 1 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1342,
+      "sources_cited": 17
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
