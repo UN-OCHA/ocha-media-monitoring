@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-25",
+  "printed_time": "6:17 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An unprecedented Ebola outbreak in the eastern Democratic Republic of the Congo has caused 6,800 confirmed deaths as active conflict severely impedes humanitarian containment efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Devastating flash floods in central Nepal have left over 500 people dead and nearly 2,000 missing while damaging critical infrastructure.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 3,
+      "text": "Twin high-magnitude earthquakes struck coastal and north-central Venezuela, resulting in massive destruction, at least 160 confirmed fatalities, and thousands of potential casualties under rubble.",
+      "region": "Americas"
+    },
+    {
+      "rank": 4,
+      "text": "A 7.8 magnitude earthquake in the southern Philippines killed at least 32 people, injured 200 others, and left 12 trapped or missing.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "A suicide bombing at a funeral in Pakistan's northwestern Khyber Pakhtunkhwa province killed at least 27 people and injured dozens more.",
+      "region": "Asia-Pacific"
+    }
+  ],
+  "top_story": {
+    "score": 9.2,
+    "quote": "Ongoing fighting and mass displacement in eastern Democratic Republic of the Congo are severely impeding efforts to contain an unprecedented Ebola epidemic that has recorded 6,800 confirmed deaths.",
+    "label": "AFRICA — DRC Ebola Epidemic and Insecurity"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza Strip — Extreme Winter Weather Kills 22 Civilians Amid Ongoing Restrictions",
+        "score": 7.5,
+        "body": "Severe winter storms and cold exposure have killed at least 22 Palestinians in the Gaza Strip, including five children, according to local emergency authorities. Hundreds of thousands of displaced residents remain highly vulnerable to extreme weather and flooding. Widespread destruction of civilian infrastructure, inadequate shelter, and severe shortages of emergency equipment have worsened the humanitarian crisis. Local officials reported that ongoing restrictions on humanitarian supplies continue to hamper relief efforts and deepen flooding risks, prompting emergency calls for immediate international assistance and shelter support.",
+        "verified_figures": [
+          "22 Palestinians killed",
+          "5 children killed"
+        ],
+        "sources": [
+          {
+            "name": "Muslim Network TV",
+            "url": "https://www.muslimnetwork.tv/winter-storms-kill-22-palestinians-in-gaza-as-israeli-blockade-deepens-flood-crisis/"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Intensifying Conflict Drives Mass Displacement Toward Horn of Africa",
+        "score": 7.5,
+        "body": "The UN refugee agency reported that internal displacement in Yemen has exceeded 400,000 people since August 2026 due to escalating hostilities. Additionally, more than 6,000 Yemenis have crossed into Djibouti and Somalia seeking international protection since early September. UNHCR warned that internal displacement could rise above 800,000 by May 2027 if current conflict conditions persist. The agency urgently requested $61.5 million to sustain life-saving assistance for displaced populations within Yemen and across recipient countries in the Horn of Africa.",
+        "verified_figures": [
+          "More than 400,000 internally displaced since August 2026",
+          "6,000 refugees fled to Djibouti and Somalia",
+          "$61.5 million requested by UNHCR"
+        ],
+        "sources": [
+          {
+            "name": "Yeni Safak English",
+            "url": "https://en.yenisafak.com/world/un-refugee-agency-warns-yemen-displacement-could-exceed-800000-by-may-2027-3727095"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Artillery Shelling and Aerial Bombardment Target Civilians in Taiz and Sana'a",
+        "score": 6.5,
+        "body": "Escalating artillery fire, sniper attacks, and expanding airstrikes across populated areas in Taiz, Sana’a, and surrounding governorates have placed hundreds of thousands of civilians at risk. Local and official sources reported that Houthi-attributed artillery and sniper attacks in Taiz killed at least five civilians and wounded approximately 19 others, including women and children. A tightening siege and repeated strikes on vital infrastructure have threatened basic services and heightened shortages of essential food and medical supplies.",
+        "verified_figures": [
+          "At least 5 civilians killed",
+          "About 19 civilians injured"
+        ],
+        "sources": [
+          {
+            "name": "Countercurrents",
+            "url": "https://countercurrents.org/2026/12/yemen-siege-of-taiz-and-airstrikes-on-sanaa-and-other-areas-demand-urgent-international-action/"
+          }
+        ]
+      },
+      {
+        "headline": "Iraq — Suspected Airstrike Kills Six Militia Members South of Baghdad",
+        "score": 4.5,
+        "body": "At least six members of the Kata’ib Hezbollah militia were killed and several others injured in explosions following a suspected airstrike in Jurf al-Sakhar, Babil province. Security and Popular Mobilization Forces sources attributed the casualties to unidentified aircraft and drone strikes in an area previously targeted by United States military actions. Preliminary reports placed the death toll between five and six fighters, while official investigations into the origin of the strike remain ongoing.",
+        "verified_figures": [
+          "5 to 6 militia members killed",
+          "Several injured"
+        ],
+        "sources": [
+          {
+            "name": "The Media Line",
+            "url": "https://themedialine.org/headlines/6-kataib-hezbollah-members-killed-in-suspected-airstrike-south-of-baghdad/"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Venezuela — Twin Earthquakes Cause Mass Casualties and Destruction",
+        "score": 9.0,
+        "body": "A pair of magnitude 7.2 and 7.5 earthquakes struck north-central and coastal Venezuela, causing widespread destruction. Initial reports indicated over 160 people were killed and nearly 1,000 injured as search and rescue operations began. While official government figures reported 6,509 fatalities, research by consulting firm Anova estimates the actual death toll could reach 34,800. Rescue operations are underway, with international support including United States search and rescue teams being deployed to assist in locating survivors under the rubble.",
+        "verified_figures": [
+          "34,800 estimated deaths",
+          "6,509 official death toll",
+          "over 160 killed",
+          "almost 1,000 injured"
+        ],
+        "sources": [
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/International/victims-deadly-venezuela-earthquakes/story?id=134202867"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Gang Violence Drives Mass Displacement in Carrefour and Port-au-Prince",
+        "score": 8.0,
+        "body": "Escalating fighting between security forces and armed gangs in Carrefour and Port-au-Prince has triggered major displacement and humanitarian need. The United Nations reports that 340,000 people require urgent assistance following an anti-gang offensive, with over 30,000 to 39,000 individuals displaced since late November. UNICEF reports that over 90 percent of Carrefour's 612 public schools are closed. Humanitarian organizations have launched a $60.1 million emergency plan targeting 184,000 people. Additionally, six Salvadoran soldiers deployed in support of multinational security operations have been killed and four remain missing.",
+        "verified_figures": [
+          "340,000 people needing urgent assistance",
+          "39,000 people displaced in Carrefour",
+          "30,421 people displaced since 30 November",
+          "over 90 per cent of 612 public schools closed",
+          "$60.1 million emergency response plan",
+          "6 Salvadoran soldiers dead",
+          "4 Air Force technicians missing"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "United States — CDC Issues Update on Increasing Clade I Mpox Strain",
+        "score": 2.0,
+        "body": "The U.S. Centers for Disease Control and Prevention issued updated health guidance following an increase in clade I mpox cases within the United States. Previously associated with outbreaks in Central and Eastern Africa as well as parts of Western Europe, clade I has become more concentrated in the U.S. in recent months. This marks a shift from the 2022 global outbreak, which was predominantly driven by the clade II strain.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Advocate.com",
+            "url": "https://www.advocate.com/health/mpox-new-strain-cdc-update"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak and Conflict",
+        "score": 9.2,
+        "body": "The World Health Organization has called for humanitarian truces in eastern Democratic Republic of the Congo, warning that ongoing fighting and displacement are severely impeding efforts to contain an unprecedented Ebola outbreak. The epidemic, caused by the Bundibugyo virus across eight provinces, has recorded 13,566 cases and 6,800 confirmed deaths, according to health official data. Senior UN officials warned that the virus is expanding rapidly across remote areas larger than France, with community deaths reaching 75 percent and a case fatality rate of 50.1 percent. Ongoing insecurity and funding shortages continue to hamper contact tracing, isolation, and vaccine delivery.",
+        "verified_figures": [
+          "13,566 recorded cases",
+          "6,800 confirmed deaths",
+          "50.1 percent case fatality rate",
+          "1,036 people admitted or in isolation"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — RSF Detention and Severe Abuse in Darfur",
+        "score": 7.8,
+        "body": "Former detainees held by Sudan's paramilitary Rapid Support Forces (RSF) in Darfur reported severe starvation, torture, and extreme neglect in makeshift detention facilities following the capture of el-Fasher. According to the Darfur Network for Human Rights, at least 10,000 people were detained before and after the October 2025 attack on el-Fasher. Survivors detailed severe physical beatings and being held alongside decomposing bodies when guards refused burials. The accounts highlight grave protection concerns and systematic abuse against civilians suspected of supporting the Sudanese military.",
+        "verified_figures": [
+          "at least 10,000 people detained"
+        ],
+        "sources": [
+          {
+            "name": "Boston Herald",
+            "url": "https://www.bostonherald.com/2026/12/24/sudan-tortured-prisoners/"
+          }
+        ]
+      },
+      {
+        "headline": "South Sudan — Projected Famine and Escalating Displacement",
+        "score": 7.5,
+        "body": "Independent experts project that famine will strike three counties in South Sudan's Jonglei State by the end of March, driven by renewed conflict, prolonged drought, and humanitarian funding shortfalls. According to the International Organization for Migration, conflict and climate factors have already displaced more than two million people across South Sudan, reflecting a more than 17 percent increase since previous tracking. Aid agencies warn that impending famine conditions will further worsen displacement as vulnerable populations are forced to move in search of food.",
+        "verified_figures": [
+          "famine projected in three counties of Jonglei State by end of March",
+          "more than 2,000,000 people displaced",
+          "17 percent increase in IDPs"
+        ],
+        "sources": [
+          {
+            "name": "InfoMigrants",
+            "url": "https://www.infomigrants.net/en/post/75433/will-predicted-famine-in-south-sudan-next-year-worsen-displacement"
+          }
+        ]
+      },
+      {
+        "headline": "Democratic Republic of the Congo — Kinshasa Severe Flooding",
+        "score": 7.0,
+        "body": "Severe flooding in Kinshasa, the capital of the Democratic Republic of the Congo, has killed at least 115 people and displaced over 5,600 residents. The floodwaters caused heavy damage across multiple communities, creating urgent humanitarian needs for emergency shelter, water, and sanitation assistance.",
+        "verified_figures": [
+          "115 lives lost",
+          "over 5,600 displaced"
+        ],
+        "sources": [
+          {
+            "name": "The Avenue Mail",
+            "url": "https://avenuemail.in/deadly-kinshasa-floods-claim-115-lives-over-5600-displaced/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine/Russia — 48-hour Christmas truce begins following deadly pre-ceasefire strikes",
+        "score": 7.0,
+        "body": "A 48-hour Christmas ceasefire between Russia and Ukraine went into effect following a heavy Russian aerial attack involving 240 drones, 36 ballistic missiles, and 40 cruise missiles that killed at least 17 people and injured dozens across Ukraine. Although missile strikes stopped and fighting diminished, both sides alleged truce violations. Ukrainian officials reported Russian drone activity over Zaporizhzhia, gas infrastructure damage in Kramatorsk, and artillery shelling. Separately, local governors inside Russia reported two people were killed in Ukrainian drone strikes.",
+        "verified_figures": [
+          "at least 17 killed in Ukraine",
+          "dozens injured in Ukraine",
+          "240 attack drones launched",
+          "76 missiles launched",
+          "two killed in drone strikes in Russia"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/two-dead-ukrainian-drone-strikes-russia-governors-say-2026-12-24/"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine/Russia — Repatriation of fallen military personnel during holiday truce",
+        "score": 4.0,
+        "body": "Ukraine received the bodies of 251 fallen soldiers in a exchange with Russia, according to the Security Service of Ukraine. In return, Russian authorities reported bringing home 22 military personnel killed in the war. The exchange of remains took place alongside the implementation of a 48-hour Christmas ceasefire.",
+        "verified_figures": [
+          "251 Ukrainian soldiers' bodies returned",
+          "22 Russian military personnel returned"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Philippines — Magnitude 7.8 Earthquake Kills at Least 32",
+        "score": 9.0,
+        "body": "A magnitude 7.8 earthquake struck the southern Philippines, leaving at least 32 people dead, 200 injured, and 12 others missing. Regional civil defense authorities reported that search and rescue operations are ongoing, with concerns that victims remain trapped inside a collapsed school building. Although initial tsunami warnings have largely been lifted, damage assessments across affected communities remain underway.",
+        "verified_figures": [
+          "At least 32 people killed",
+          "200 people injured",
+          "12 people missing"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/powerful-earthquake-shakes-the-philippines/g-77459824"
+          }
+        ]
+      },
+      {
+        "headline": "Pakistan — Suicide Bombing at Funeral Kills 27 in Khyber Pakhtunkhwa",
+        "score": 8.5,
+        "body": "A suicide bomber attacked a funeral in Pakistan's northwestern Khyber Pakhtunkhwa province, killing at least 27 people and injuring dozens more. Security forces in the Afghan border region attributed the attack to cross-border militancy, though the Taliban administration in Afghanistan denied the charge. The Pakistani Taliban (TTP) also denied responsibility for the bombing.",
+        "verified_figures": [
+          "At least 27 people killed",
+          "Dozens injured"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Escalating Political Violence Kills 26 Amid Hasina Return Plans",
+        "score": 5.5,
+        "body": "Political violence across Bangladesh has resulted in at least 26 deaths in clashes since November. Tensions have intensified following reports that ousted former prime minister Sheikh Hasina plans to return to the country from exile in India, despite having been sentenced to death for crimes against humanity.",
+        "verified_figures": [
+          "At least 26 people killed in political clashes since November"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence"
+          }
+        ]
+      },
+      {
+        "headline": "India — Civilian Killed Along Myanmar Border in Manipur",
+        "score": 3.0,
+        "body": "An elderly Kuki-Zo civilian was killed along the India-Myanmar border in Manipur's Kamjong district. The incident occurred on Christmas Eve amid continuing ethnic instability and security concerns in the border region.",
+        "verified_figures": [
+          "1 civilian killed"
+        ],
+        "sources": [
+          {
+            "name": "Northeast Today",
+            "url": "https://northeasttoday.in/northeast/elderly-kuki-zo-civilian-killed-on-christmas-eve-along-india-myanmar-border-in-manipurs-kamjong-district/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Nepal — Flash Floods",
+        "score": 9.0,
+        "body": "Devastating flash floods swept through Rasuwa and central Nepal, killing over 500 people and leaving nearly 2,000 missing. The flooding damaged settlements, bridges, roads, and hydropower infrastructure. Rescue operations involving more than 11,000 security personnel, including over 5,000 Nepal Army members, have evacuated 2,465 stranded individuals, including 163 foreign nationals, while search efforts continue.",
+        "verified_figures": [
+          "over 500 killed",
+          "nearly 2,000 missing",
+          "2,465 people evacuated",
+          "163 foreigners evacuated",
+          "more than 11,000 security personnel mobilised"
+        ],
+        "sources": [
+          {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/nepal-flash-floods-nearly-2500-stranded-people-evacuated-as-rescue-efforts-continue/"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — RSF Detention Abuses in El-Fasher",
+        "score": 7.5,
+        "body": "Former prisoners held by the Rapid Support Forces (RSF) following the fall of el-Fasher in Sudan have described facing severe mistreatment in custody. Detainees reported being subjected to torture and starvation during their imprisonment by the paramilitary force.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/sudan-civil-war-paramilitary-rsf-torture-prisoners-0396ecfbcb0c7c6d3483a715194e57f4"
+          }
+        ]
+      },
+      {
+        "headline": "China/Tibet — 7.0 Magnitude Earthquake",
+        "score": 7.0,
+        "body": "A 7.0 magnitude earthquake struck Tibet at a depth of 173 kilometres below the surface, with an epicentre roughly 400 kilometres from Lhasa. The powerful tremor raises concerns for communities in a region still recovering from devastating flash floods last month. No immediate casualty figures or structural damage reports were confirmed.",
+        "verified_figures": [
+          "7.0 magnitude earthquake",
+          "173 kilometres depth"
+        ],
+        "sources": [
+          {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/7-0-magnitude-earthquake-strikes-tibet-weeks-after-devastating-flash-floods/"
+          }
+        ]
+      },
+      {
+        "headline": "United States/Hawaii — Hurricane Lowell",
+        "score": 4.0,
+        "body": "Officials in Hawaii urged residents and visitors on Kauai and Niihau to prepare for dangerous winds and heavy rainfall as Hurricane Lowell approached the islands. The storm weakened to a Category 2 hurricane, with its trajectory shifting slightly east and peak impacts expected between Monday evening and Tuesday morning.",
+        "verified_figures": [
+          "Category 2 hurricane"
+        ],
+        "sources": [
+          {
+            "name": "Breaking News, Latest News and Videos",
+            "url": "https://abcnews.com/US/hawaii-braces-hurricane-lowell-amid-risk-dangerous-winds/story?id=136254131"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Ukraine",
+      "score": 7.0,
+      "trigger": "Alleged violations of the 48-hour Christmas ceasefire could prompt a swift return to broad aerial bombardments and missile strikes across populated regions.",
+      "potential_impact": "Resumed attacks would increase civilian casualties and further collapse essential heating and energy networks during winter.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/two-dead-ukrainian-drone-strikes-russia-governors-say-2026-12-24/"
+        },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+        }
+      ]
+    },
+    {
+      "location": "United States (Hawaii)",
+      "score": 4.0,
+      "trigger": "Hurricane Lowell making direct landfall or passing closely by Kauai and Niihau as a Category 2 storm.",
+      "potential_impact": "Severe high winds and intense precipitation could trigger widespread flash flooding, power failures, and localized displacement.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/US/hawaii-braces-hurricane-lowell-amid-risk-dangerous-winds/story?id=136254131"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "France 24 English",
+        "count": 3
+      },
+      {
+        "name": "Breaking News, Latest News and Videos",
+        "count": 2
+      },
+      {
+        "name": "DD News",
+        "count": 2
+      },
+      {
+        "name": "DW.com",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "ABC News",
+        "count": 1
+      },
+      {
+        "name": "Advocate.com",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "Boston Herald",
+        "count": 1
+      },
+      {
+        "name": "Countercurrents",
+        "count": 1
+      },
+      {
+        "name": "InfoMigrants",
+        "count": 1
+      },
+      {
+        "name": "Muslim Network TV",
+        "count": 1
+      },
+      {
+        "name": "Northeast Today",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "The Avenue Mail",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "The Media Line",
+        "count": 1
+      },
+      {
+        "name": "Washington Post",
+        "count": 1
+      },
+      {
+        "name": "Yeni Safak English",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "2 item(s) had no extractable figures in available reporting.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1274,
+      "sources_cited": 20
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
