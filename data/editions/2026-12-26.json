@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-26",
+  "printed_time": "6:17 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An unprecedented Ebola outbreak in the Democratic Republic of the Congo has resulted in nearly 7,000 deaths amid ongoing conflict that threatens to make containment impossible.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Twin earthquakes in Venezuela have killed at least 160 people officially and injured nearly 1,000, while an independent estimate indicates the death toll could reach 34,800.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "Israeli airstrikes hit multiple areas in Gaza following evacuation orders, while military records showed weekly humanitarian aid deliveries consistently failed to reach required baselines.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Malnutrition has killed at least 650 people and displaced nearly 94,000 across Sudan's Nuba Mountains amid severe supply shortages and crop failures.",
+      "region": "Africa"
+    },
+    {
+      "rank": 5,
+      "text": "Escalating conflict in Afghanistan resulted in the deaths of at least 27 children and injured 136 others over a 72-hour period across three provinces.",
+      "region": "Asia-Pacific"
+    }
+  ],
+  "top_story": {
+    "score": 9.5,
+    "quote": "An unprecedented Ebola outbreak in the Democratic Republic of the Congo has caused 6,974 deaths among 13,875 confirmed cases, with active conflict in the east severely threatening response operations.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza Strip — Airstrikes and Aid Delivery Restrictions",
+        "score": 8.0,
+        "body": "Israeli airstrikes targeted multiple locations in the Gaza Strip following evacuation orders issued to residents. Concurrently, Israeli military records revealed that humanitarian aid entering Gaza consistently failed to meet required delivery targets. Between May and November, weekly aid entries fell below the baseline of 4,200 trucks—equivalent to 600 trucks daily—agreed upon to supply essential food and commodities to the civilian population.",
+        "verified_figures": [
+          "4,200 trucks weekly required minimum",
+          "600 trucks daily required minimum"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/video/airstrikes-pound-three-locations-in-gaza-after-israel-tells-residents-to-evacuate-2a04cfb2d1a44ba0befd70b90def8b11"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Escalating Measles Outbreak Among Children",
+        "score": 7.0,
+        "body": "Yemen's Ministry of Public Health and Population reported 19,391 measles cases and 111 deaths among children across southern and eastern Yemen during 2026, up from 16,928 cases and 109 deaths recorded in 2025. Health authorities attributed the worsening outbreak to declining vaccination coverage, vaccine hesitancy, and severe health sector collapse. Twelve years of ongoing conflict have forced half of the country's medical facilities to cease operations.",
+        "verified_figures": [
+          "19,391 measles cases in 2026",
+          "111 child deaths in 2026",
+          "16,928 measles cases in 2025",
+          "109 child deaths in 2025",
+          "half of medical facilities non-operational"
+        ],
+        "sources": [
+          {
+            "name": "وكالة أنباء المرأة",
+            "url": "https://jinhaagency.com/en/actual/measles-ravages-yemen-s-children-111-deaths-and-nearly-19-000-cases-during-2026-40906"
+          }
+        ]
+      },
+      {
+        "headline": "Gulf Region — Maritime Attacks and Regional Conflict Escalation",
+        "score": 6.0,
+        "body": "A projectile struck the oil tanker MT Al Tarf off Shinas, Oman, leaving two Indian seafarers missing and three hospitalized, while nine crew members were evacuated ashore. The incident follows wider maritime conflict in the region, including US forces disabling an oil tanker in the Gulf of Oman, reported sea mines, and sustained disruptions to shipping through the Strait of Hormuz.",
+        "verified_figures": [
+          "2 Indian seafarers missing",
+          "3 seafarers hospitalized",
+          "9 seafarers evacuated"
+        ],
+        "sources": [
+          {
+            "name": "The Sunday Guardian",
+            "url": "https://sundayguardianlive.com/world/iran-us-war-live-news-two-indian-sailors-missing-after-projectile-strikes-oil-tanker-off-oman-gulf-of-oman-attack-raises-fresh-fears-over-shipping-security-near-strait-of-hormuz-world-news-340703/"
+          }
+        ]
+      },
+      {
+        "headline": "Iraq — Government Sets 2027 Target to Resolve Internal Displacement",
+        "score": 4.5,
+        "body": "The Iraqi government announced a target to close its internal displacement file by the end of 2027, stepping up efforts to facilitate voluntary family returns by easing security restrictions in previously inaccessible areas. According to International Organization for Migration estimates, nearly one million Iraqis remained internally displaced at the end of 2025 following years of conflict and territorial control by Islamic State forces.",
+        "verified_figures": [
+          "nearly 1 million internally displaced Iraqis at end of 2025"
+        ],
+        "sources": [
+          {
+            "name": "Myanmar International TV",
+            "url": "https://www.myanmaritv.com/news/iraq-sets-end-2027-deadline-close-displacement-file"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Venezuela — Twin Earthquakes Cause Mass Casualties",
+        "score": 9.0,
+        "body": "A pair of powerful earthquakes struck north-central Venezuela, causing heavy casualties and extensive damage. Initial reports confirmed at least 160 people killed and nearly 1,000 injured, with emergency teams searching for survivors beneath rubble. An independent study by consulting firm Anova estimated the disaster may have killed approximately 34,800 people, substantially higher than the official government figure of 6,509 deaths. International search and rescue teams are assisting with relief efforts.",
+        "verified_figures": [
+          "over 160 dead (official count)",
+          "almost 1,000 injured",
+          "6,509 dead acknowledged by government",
+          "34,800 estimated dead (independent study central estimate)"
+        ],
+        "sources": [
+          {
+            "name": "Breaking News, Latest News and Videos",
+            "url": "https://abcnews.com/International/victims-deadly-venezuela-earthquakes/story?id=134202867"
+          }
+        ]
+      },
+      {
+        "headline": "Ecuador — Landslides and Floods Kill 17 in Esmeraldas",
+        "score": 6.0,
+        "body": "Torrential rains linked to El Niño triggered severe flooding and landslides in Ecuador's northern coastal province of Esmeraldas, heavily impacting Esmeraldas and Atacames cantons. Government officials confirmed that at least 17 people were killed. Heavy rainfall blocked several major roads across the province, complicating access as emergency search and rescue operations continue for potential survivors.",
+        "verified_figures": [
+          "at least 17 dead"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Brazil — Retirement Home Fire Kills 13",
+        "score": 4.0,
+        "body": "A fatal fire at a retirement home in southern Brazil resulted in 13 deaths and injured seven people. Emergency responders attended the site to control the fire and treat survivors. Further details regarding the cause of the fire and the condition of the injured remain limited.",
+        "verified_figures": [
+          "13 dead",
+          "7 injured"
+        ],
+        "sources": [
+          {
+            "name": "New Age BD",
+            "url": "https://www.newagebd.net/post/latin-america/328657/13-killed-7-injured-in-fire-at-retirement-home-in-southern-brazil"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola outbreak deaths approach 7,000",
+        "score": 9.5,
+        "body": "An unprecedented Ebola outbreak in the Democratic Republic of the Congo has recorded 13,875 confirmed cases and 6,974 deaths as of 23 December, according to national health authorities. The outbreak, declared in Ituri province in May 2026, involves the Bundibugyo virus species, which currently lacks an approved vaccine or treatment. The World Health Organization warned that ongoing conflict in eastern DRC severely hampers response operations, risking rendering containment nearly impossible. The DRC accounts for over 99 percent of regional cases. In response to the elevated risk of international spread, global public health agencies have initiated screening protocols for travelers departing Central Africa.",
+        "verified_figures": [
+          "13,875 confirmed cases",
+          "6,974 deaths",
+          "50.2 per cent case fatality rate"
+        ],
+        "sources": [
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id=138719658"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Starvation deaths and displacement surge in Nuba Mountains",
+        "score": 8.0,
+        "body": "Malnutrition has caused at least 650 deaths in the Nuba Mountains localities of Kauda, Heiban, and Dibe since the start of Sudan's conflict, according to local civil society leaders. Additionally, nearly 94,000 people have been displaced across the region. Local representatives warn that multiple areas face severe famine risks following a failed agricultural season, steep food price increases, and critical shortages of essential medicines and clean water. While local community reconciliation and ceasefire agreements have led to gradual security improvements in some localities, severe humanitarian needs persist due to restricted supply lines and widespread crop failures.",
+        "verified_figures": [
+          "At least 650 deaths from malnutrition",
+          "Nearly 94,000 people displaced"
+        ],
+        "sources": [
+          {
+            "name": "Dabanga Radio TV Online",
+            "url": "https://www.dabangasudan.org/en/all-news/article/starvation-claims-650-lives-in-sudans-nuba-mountains"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Drone attack hits displacement camp in Blue Nile state",
+        "score": 7.0,
+        "body": "A drone strike targeted the Al-Salam camp for displaced persons in the Baw area of southeastern Sudan's Blue Nile state, killing and wounding several civilians. Local authorities reported the strike on Friday, with the governor of Al-Kurmuk attributing the attack to the paramilitary Rapid Support Forces and the allied Sudan People’s Liberation Movement-North. Specific casualty figures have not yet been confirmed by local officials, and the paramilitary group has not publicly commented on the allegations. The strike occurs amid escalating hostilities and expanding military operations across southeastern Sudan, further heightening protection risks for vulnerable displaced populations.",
+        "verified_figures": [
+          "Several civilians killed and wounded"
+        ],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://www.aa.com.tr/en/middle-east/civilians-killed-wounded-in-drone-strike-against-displacement-camp-in-southeastern-sudan/4171313"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian missile strikes disrupt water and power in Kyiv as ceasefire expires",
+        "score": 7.5,
+        "body": "Russian ballistic missiles struck Kyiv shortly after a 48-hour Christmas ceasefire expired at 11:01 p.m. local time on Friday. Municipal authorities reported that the strikes injured at least 11 people and caused power and water outages across parts of the Ukrainian capital, prompting officials to urge residents to remain in shelters. The ceasefire was the first of three planned holiday pauses, though Moscow rejected Ukrainian and European requests to extend it. Prior to the strikes, both sides had traded allegations of ceasefire violations along the front line.",
+        "verified_figures": [
+          "at least 11 people injured"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+          }
+        ]
+      },
+      {
+        "headline": "Finland — Explosive-laden Russian cruise missile intercepted over territory",
+        "score": 3.0,
+        "body": "Finnish authorities reported that national defenses intercepted and downed a suspected Russian cruise missile carrying explosives over Finland. President Alexander Stubb attributed the incident to the spillover of Russia's war against Ukraine into neighboring territory. Stubb clarified that there was no indication that the missile constituted a deliberate or targeted attack against Finland.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan — UNICEF reports 27 children killed during escalating conflict",
+        "score": 8.0,
+        "body": "The United Nations Children's Fund reported that at least 27 children were killed and 136 others injured over a 72-hour period across Kandahar, Khost, and Paktia provinces. The casualties come amid escalating violence across the country, during which reports indicate more than 1,000 civilians were killed in the past month. The worsening situation coincides with the Taliban taking control of six regional capitals, raising severe protection concerns for vulnerable populations.",
+        "verified_figures": [
+          "at least 27 children killed in 72 hours",
+          "136 children injured across Kandahar, Khost, and Paktia provinces",
+          "more than 1,000 civilians killed in past month",
+          "six regional capitals controlled by Taliban"
+        ],
+        "sources": [
+          {
+            "name": "وكالة أنباء المرأة",
+            "url": "https://jinhaagency.com/en/actual/unicef-at-least-27-children-killed-in-past-72-hours-in-afghanistan-16037?page=465"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Poverty deepens to 28 million people amid returns and drought",
+        "score": 7.5,
+        "body": "A report by the United Nations Development Programme indicates that an estimated 28 million people in Afghanistan lived in poverty in 2025. The country's humanitarian and economic situation continues to deteriorate due to prolonged drought, reductions in international aid, and the return of approximately 2.9 million Afghans over the course of the year. UN data shows these mass returns pushed an additional 1.4 million people into hardship, despite two consecutive years of real GDP growth.",
+        "verified_figures": [
+          "28 million people living in poverty in 2025",
+          "2.9 million Afghans returned during the year",
+          "1.4 million additional people pushed into hardship"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Political clashes claim 26 lives amid tensions over ousted leader",
+        "score": 5.0,
+        "body": "Political violence in Bangladesh has resulted in at least 26 deaths during clashes since November. Tensions have heightened following announcements by the ousted party of former Prime Minister Sheikh Hasina that she plans to return to the country from exile in India. Hasina, who has been in exile for more than two years, was previously sentenced to death for crimes against humanity.",
+        "verified_figures": [
+          "at least 26 people killed in clashes since November"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh"
+          }
+        ]
+      },
+      {
+        "headline": "India — Five workers killed in Meghalaya coal mine explosion",
+        "score": 4.0,
+        "body": "At least five workers were killed following an explosion inside a coal mine in Meghalaya, India, according to local media reports cited by Reuters. Further details regarding the precise cause of the blast or potential additional casualties were not immediately available.",
+        "verified_figures": [
+          "at least five workers killed"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/india/least-five-workers-killed-coal-mine-explosion-indias-meghalaya-local-media-2026-12-25/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Africa — Africa CDC calls for vigilance as Ebola deaths reach 6,959",
+        "score": 8.0,
+        "body": "Africa CDC has urged continued vigilance as an ongoing Ebola outbreak persists past six months. According to official figures, the outbreak has resulted in 6,959 deaths. Health authorities stress the requirement for ongoing monitoring and response interventions to prevent further spread of the virus across affected areas.",
+        "verified_figures": [
+          "6,959 deaths"
+        ],
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/support-the-ap-ebola-letter-000001a28affdc68afba9bff1fa60000"
+          }
+        ]
+      },
+      {
+        "headline": "Paraguay — Record-breaking floods displace more than 200,000 people",
+        "score": 7.5,
+        "body": "Record-breaking floods have swept through Paraguay, causing widespread disruption and forcing more than 200,000 people from their homes. The capital city of Asuncion has been especially severely affected by the rising floodwaters, leading to major humanitarian impact and population displacement.",
+        "verified_figures": [
+          "more than 200,000 people displaced"
+        ],
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://www.facebook.com/deutschewellenews/videos/more-than-200000-people-have-been-displaced-after-record-breaking-floods-swept-t/1634898185339626/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Kyiv, Ukraine",
+      "score": 7.5,
+      "trigger": "Renewed Russian missile strikes against urban centers following the expiration of the 48-hour Christmas ceasefire could intensify infrastructure damage.",
+      "potential_impact": "Widespread disruptions to water and power supplies pose immediate winter survival risks to urban civilian populations.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "location": "Blue Nile State, Sudan",
+      "score": 7.0,
+      "trigger": "Continued escalation of military operations and drone strikes targeting displacement facilities in the Baw area.",
+      "potential_impact": "Direct attacks on displaced populations increase protection risks, civilian casualties, and secondary displacement.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/en/middle-east/civilians-killed-wounded-in-drone-strike-against-displacement-camp-in-southeastern-sudan/4171313"
+        }
+      ]
+    },
+    {
+      "location": "Gulf of Oman / Strait of Hormuz",
+      "score": 6.0,
+      "trigger": "Further attacks on commercial vessels or additional sea mine deployments in shipping lanes.",
+      "potential_impact": "Escalating maritime security threats risk further crew casualties and critical disruptions to international shipping routes.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "The Sunday Guardian",
+          "url": "https://sundayguardianlive.com/world/iran-us-war-live-news-two-indian-sailors-missing-after-projectile-strikes-oil-tanker-off-oman-gulf-of-oman-attack-raises-fresh-fears-over-shipping-security-near-strait-of-hormuz-world-news-340703/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "AP News",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 2
+      },
+      {
+        "name": "Anadolu Ajansı",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "The Sunday Guardian",
+        "count": 2
+      },
+      {
+        "name": "وكالة أنباء المرأة",
+        "count": 2
+      },
+      {
+        "name": "ABC News",
+        "count": 1
+      },
+      {
+        "name": "AP News",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Breaking News, Latest News and Videos",
+        "count": 1
+      },
+      {
+        "name": "Dabanga Radio TV Online",
+        "count": 1
+      },
+      {
+        "name": "Facebook",
+        "count": 1
+      },
+      {
+        "name": "Myanmar International TV",
+        "count": 1
+      },
+      {
+        "name": "New Age BD",
+        "count": 1
+      },
+      {
+        "name": "Reuters",
+        "count": 1
+      },
+      {
+        "name": "The Guardian",
+        "count": 1
+      },
+      {
+        "name": "Washington Post",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1105,
+      "sources_cited": 18
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
