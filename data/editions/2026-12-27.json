@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-27",
+  "printed_time": "6:13 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The death toll from the Democratic Republic of the Congo's record Ebola epidemic has surpassed 7,000 as armed conflict in the east severely hinders medical response efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "A Houthi drone strike on a school hosting displaced civilians in Taiz, Yemen, killed seven people and injured 60 amid an intensified military offensive.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Torrential rains and mudslides linked to El Niño have killed at least 73 people in Peru and 17 in Ecuador while threatening low-lying communities across South America.",
+      "region": "Americas"
+    },
+    {
+      "rank": 4,
+      "text": "Renewed Israeli strikes across Gaza killed at least 11 Palestinians, aggravating humanitarian hardship amid severe food insecurity and harsh winter weather.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Russian missile and drone strikes resumed across Ukraine following a temporary Christmas truce, killing at least four people and damaging residential infrastructure in Kyiv.",
+      "region": "Europe"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "The Ebola epidemic in the Democratic Republic of the Congo has claimed over 7,000 lives, with ongoing violence in North Kivu and Ituri severely restricting humanitarian access and containment efforts.",
+    "label": "AFRICA — DR Congo Ebola Death Toll Surpasses 7,000"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen — Houthi Drone Strike Hits Displacement Shelter in Taiz",
+        "score": 7.5,
+        "body": "Yemeni government authorities reported that a Houthi drone strike on Saturday struck a school hosting displaced people in the city of Taiz, killing seven civilians and injuring 60 others. The attack occurred as Houthi forces seized control of Mount al-Arous, a strategic height overlooking the city, and shelled residential areas. The military escalation and renewed bombardment forced families to flee overnight as hostilities intensified across the province.",
+        "verified_figures": [
+          "7 civilians killed",
+          "60 civilians wounded"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza/OPT — Israeli Strikes Kill At Least 11 Palestinians",
+        "score": 7.0,
+        "body": "Israeli military strikes in Gaza on Saturday killed at least 11 people, including a child, according to local health authorities. The deaths bring the overall number of Palestinians killed in Gaza to at least 78 since a new Israeli administration took office on 10 December. Hostilities continue to inflict casualties across the enclave alongside acute winter conditions and severe food insecurity.",
+        "verified_figures": [
+          "at least 11 people killed",
+          "at least 78 Palestinians killed since 10 December"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/"
+          }
+        ]
+      },
+      {
+        "headline": "Lebanon — Israeli Airstrike Kills Senior Hezbollah Commander Near Beirut",
+        "score": 5.5,
+        "body": "An Israeli airstrike in the Mount Lebanon region south of Beirut killed Hezbollah top military commander Abu Issa, the group stated on Sunday. The strike is the first targeting a senior Hezbollah commander under Israel's new leadership and represents the closest military action to Beirut since a US-brokered ceasefire was established in June.",
+        "verified_figures": [
+          "1 Hezbollah commander killed"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+          }
+        ]
+      },
+      {
+        "headline": "Syria — Israeli Airstrike Targets Individual in South",
+        "score": 4.0,
+        "body": "The Israeli military released footage on Sunday documenting a deadly airstrike conducted in southern Syria. According to military statements, the operation targeted and killed one individual in the area.",
+        "verified_figures": [
+          "1 person killed"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "South America — El Niño floods and landslides kill dozens in Peru and Ecuador",
+        "score": 7.5,
+        "body": "Heavy rains and weather disasters linked to the El Niño phenomenon have caused severe damage across South America. In northwestern Ecuador's Esmeraldas region and surrounding areas, torrential rainfall triggered floods and landslides that killed at least 17 people. In neighboring Peru, the death toll from weather-induced mudslides has reached 73. Extreme rainfall has also driven the Paraguay River to record levels near Asunción. Officials note that current El Niño conditions are among the strongest in decades, causing devastating floods in some regions while driving severe heat, droughts, and wildfires in others.",
+        "verified_figures": [
+          "At least 17 people killed in landslides and floods in Ecuador",
+          "73 people killed in Peru mudslides"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/video/watch/idRW763326122026RP1/"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/es/node/3859632"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuela — Protests erupt in Caracas amid hyperinflation and economic hardship",
+        "score": 4.5,
+        "body": "Demonstrators including teachers, retirees, union members, and caregivers marched in Caracas to demand living wages and increased pensions amid an escalating social and economic crisis in Venezuela. Protesters expressed anger over worsening living conditions driven by triple-digit inflation and substantial national debt. Elderly residents reported that current pension benefits are insufficient to cover basic living expenses, compounding vulnerability among low-income households.",
+        "verified_figures": [
+          "Triple-digit inflation in Venezuela"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/venezuelans-protest-starvation-wages-low-pensions/g-80051817"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola death toll surpasses 7,000 amid response challenges",
+        "score": 9.0,
+        "body": "According to government data, the death toll from the Democratic Republic of the Congo's ongoing Ebola outbreak has exceeded 7,000, reaching 7,021 fatalities out of 13,946 confirmed cases. The epidemic, declared on May 15 in eastern Ituri province, is caused by the rare Bundibugyo strain of the Ebola virus, for which no approved vaccine or specific treatment currently exists. North Kivu province currently accounts for most new infections, while ongoing violence and access restrictions continue to hinder response efforts and patient access to medical care. Official figures indicate 3,921 people have recovered, while over 870 patients remain isolated or under treatment.",
+        "verified_figures": [
+          "7,021 fatalities",
+          "13,946 confirmed cases",
+          "3,921 recoveries",
+          "more than 870 patients in isolation or under treatment"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5&hl=en-US&gl=US&ceid=US:en"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/congo-ebola-outbreak-d5c75fa14b524ec7af9db9d58806757c"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian strikes resume after holiday ceasefire",
+        "score": 7.0,
+        "body": "Following the conclusion of a 48-hour Christmas ceasefire, Russian ballistic missiles and drones launched renewed strikes across Ukraine, targeting Kyiv, Zaporizhzhia, and Odesa. Local authorities reported damage to residential apartment buildings in the capital. Across the country, at least four people have been killed and 25 others injured since the temporary truce ended, including at least one fatality and 13 injuries in Kyiv. Ukrainian President Volodymyr Zelensky warned of potential further large-scale Russian attacks ahead of any future ceasefire discussions.",
+        "verified_figures": [
+          "At least 4 killed across Ukraine",
+          "25 injured across Ukraine",
+          "At least 1 killed in Kyiv",
+          "13 injured in Kyiv"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/video/watch/idRW766126122026RP1/"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Finland — Explosive-laden Russian cruise missile downed in Finnish airspace",
+        "score": 4.0,
+        "body": "Finnish authorities intercepted and downed a suspected Russian cruise missile carrying explosives. Finnish President Alexander Stubb attributed the incident to spillover from Russia's war against Ukraine, adding that there was no indication the missile was a targeted attack against Finland. The event highlights growing regional security concerns and cross-border risks associated with the ongoing war in Ukraine.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Pakistan — Government closes Al Jazeera bureau over coverage of deadly attack",
+        "score": 4.0,
+        "body": "The Pakistani government has shut down Al Jazeera's bureau in Islamabad and banned the Qatari-owned broadcaster from operating in the country. The action followed government objections to the network's coverage of a recent separatist attack targeting a mining project that killed eight people. Pakistani security officers entered the bureau to enforce the shutdown order.",
+        "verified_figures": [
+          "8 killed in separatist attack"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Magnitude 5.5 earthquake strikes Sulawesi region",
+        "score": 2.0,
+        "body": "A magnitude 5.5 earthquake struck the Minahasa Peninsula on Indonesia's Sulawesi Island at a depth of 35 kilometers, according to the European-Mediterranean Seismological Centre. The epicenter was located approximately 346 kilometers northeast of Samarinda. Local authorities reported no casualties or significant structural damage, and no tsunami warnings were issued.",
+        "verified_figures": [
+          "Depth of 35 kilometers"
+        ],
+        "sources": [
+          {
+            "name": "AzerNews",
+            "url": "https://www.azernews.az/region/269934.html"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Death Toll Exceeds 7,000",
+        "score": 9.0,
+        "body": "Government data shows that the death toll from the Democratic Republic of the Congo's 17th Ebola outbreak has surpassed 7,000 people as the disease outpaces containment efforts. Declared on 15 May, this outbreak is the worst in the country's history. Official data indicates the epidemic is caused by the Bundibugyo species of Ebola, for which there is currently no approved vaccine or treatment.",
+        "verified_figures": [
+          "Over 7,000 deaths"
+        ],
+        "sources": [
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+          }
+        ]
+      },
+      {
+        "headline": "Paraguay — El Niño Floods Displace Tens of Thousands",
+        "score": 6.5,
+        "body": "Severe flooding fueled by El Niño has triggered evacuations across Latin America, including a town of 7,500 people in Paraguay. The Paraguay River reached a historic 43-year record level of 9.03 meters. Flooding in Asunción has resulted in 28 deaths and displaced 41,000 residents.",
+        "verified_figures": [
+          "7,500 people evacuated in single town",
+          "Paraguay River height of 9.03 meters",
+          "28 deaths",
+          "41,000 displaced in Asunción"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
+          }
+        ]
+      },
+      {
+        "headline": "United States — Record Fatalities in Immigration Detention",
+        "score": 4.5,
+        "body": "Data from Immigration and Customs Enforcement indicates that 33 people died in United States immigration custody between 1 January and 26 December, making 2026 the deadliest year on record for federal immigration detention. The total follows three deaths in custody within a four-day span in mid-December, including Wilmer Omar Rivera Yáñez and Ricardo Rojas Morales on 18 December, and Silvestre León Mateo on 21 December.",
+        "verified_figures": [
+          "33 deaths in immigration custody in 2026",
+          "3 deaths in custody over four days in December"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Lebanon",
+      "score": 5.5,
+      "trigger": "The targeted killing of Hezbollah's top military commander near Beirut could trigger retaliatory cross-border strikes against Israel.",
+      "potential_impact": "A resumption of heavy cross-border hostilities could breach the June ceasefire agreement, causing civilian casualties and renewed displacement across southern Lebanon.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "location": "Paraguay",
+      "score": 6.5,
+      "trigger": "Continued El Niño-induced torrential rainfall pushing the Paraguay River further past its record 9.03-meter height over the coming days.",
+      "potential_impact": "Rising waters threaten to inundate additional residential sectors in Asunción, driving emergency displacement beyond the 41,000 residents already evacuated.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 8
+      },
+      {
+        "name": "AFP",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 3
+      },
+      {
+        "name": "BBC",
+        "count": 3
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Washington Post",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "AzerNews",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "France 24",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Corroboration check added 4 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 8/8 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1304,
+      "sources_cited": 11
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
