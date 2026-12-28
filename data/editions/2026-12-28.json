@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-28",
+  "printed_time": "6:24 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The ongoing Ebola outbreak centered in the Democratic Republic of the Congo has surpassed 7,000 fatalities amid persistent armed conflict and severe health facility disruptions.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 2,
+      "text": "Extreme weather driven by El Niño has caused 13 heatwave deaths in Bolivia and forced the evacuation of 7,500 residents threatened by rising river levels in Paraguay.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 3,
+      "text": "A suspected cholera outbreak in Nigeria's Nasarawa State has killed seven people and left 121 others hospitalized across three affected communities.",
+      "region": "Global / Cross-Cutting"
+    },
+    {
+      "rank": 4,
+      "text": "Widespread flash flooding and severe landslides across Nepal and China have left hundreds of people dead or missing.",
+      "region": "Asia-Pacific"
+    },
+    {
+      "rank": 5,
+      "text": "Israeli military strikes across the Gaza Strip killed at least five Palestinians, including two children, while Al-Ahli Arab Hospital faces critical shortages of medical supplies.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "The global Ebola epidemic centered in the Democratic Republic of the Congo has surpassed 7,000 deaths, driven by high fatality rates in conflict-affected areas where violence severely hinders healthcare delivery.",
+    "label": "GLOBAL / CROSS-CUTTING — Record Ebola Mortality"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Occupied Palestinian Territory — Fatal strikes and hospital supply shortages in Gaza",
+        "score": 7.5,
+        "body": "Israeli military strikes across the Gaza Strip killed at least five Palestinians, including two children, according to medical sources and local reports. In eastern Gaza City’s Zaytoun neighborhood, a drone strike killed a 16-year-old boy and injured several civilians, while a separate incident east of Deir al-Balah in central Gaza resulted in the death of a girl. Casualties were transported to Al-Ahli Arab Hospital, which is operating under severe shortages of medical supplies. Palestinian medical sources reported that total fatalities in Gaza are approaching 75,000 since the conflict began.",
+        "verified_figures": [
+          "At least 5 Palestinians killed",
+          "2 children killed",
+          "Nearly 75,000 total death toll reported in Gaza"
+        ],
+        "sources": [
+          {
+            "name": "Roya News English",
+            "url": "https://en.royanews.tv/news/77663/Child-killed%2C-several-injured-in-%E2%80%98Israeli%E2%80%99-strike-on-Gaza-City"
+          }
+        ]
+      },
+      {
+        "headline": "Lebanon — Escalation of Israeli airstrikes and evacuation warnings",
+        "score": 6.5,
+        "body": "Israel launched airstrikes across Lebanon, including an attack south of Beirut that killed Hezbollah’s top military commander, Bilal Abu Issa. Hezbollah confirmed his death. The Israeli military subsequently conducted a wave of airstrikes targeting facilities in the eastern Bekaa region, including the village of Nabi Chit. Ahead of the Bekaa strikes, the Israeli military issued an evacuation warning ordering residents to move at least 300 meters away from targeted facilities, marking the first such evacuation warning issued in Lebanon since early September.",
+        "verified_figures": [
+          "1 Hezbollah commander killed"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+          }
+        ]
+      },
+      {
+        "headline": "Saudi Arabia — Fatalities and injuries from intercepted Houthi missile debris",
+        "score": 5.0,
+        "body": "Falling debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, Saudi authorities reported. The strike represents the first fatalities in the Saudi capital resulting from hostilities with the Yemen-based Houthi movement since October, causing localized damage and casualties within the city.",
+        "verified_figures": [
+          "2 women killed",
+          "24 people injured"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "headline": "Syrian Arab Republic — Gunman killed following engagement near military post",
+        "score": 3.0,
+        "body": "The Israeli military reported that an air force strike killed an armed gunman who opened fire on an Israeli military position in southern Syria. Following reported gunfire near the post, troops from the 210th Division launched search operations in the surrounding area to ensure no additional threats remained.",
+        "verified_figures": [
+          "1 gunman killed"
+        ],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/middle-east/15030"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Ecuador — Boat Capsizes Off Coast Amid Severe El Niño Rains",
+        "score": 5.0,
+        "body": "At least six people have died and three others remain missing after a boat capsized off the coast of Ecuador. The maritime incident occurred as heavy rainfall linked to the El Niño climate phenomenon continues to lash the country's coastal regions, creating dangerous waters and localized disruptions.",
+        "verified_figures": [
+          "at least 6 killed",
+          "3 missing"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/ecuador-el-nino-rains-boat-capsize-138c48e208b6eb7d3f000722a7a5308c"
+          }
+        ]
+      },
+      {
+        "headline": "United States — CDC Warns of Domestic Clade Ib Mpox Spread",
+        "score": 5.0,
+        "body": "The US Centers for Disease Control and Prevention has issued a health advisory warning that the clade Ib mpox strain is spreading within the country and overtaking clade IIb. More than 360 laboratory-confirmed cases of clade Ib have been identified across 31 states and Puerto Rico since November 2024, with over 300 of those reported since June. The advisory targets healthcare facilities and public health departments to raise awareness and response capacity.",
+        "verified_figures": [
+          "more than 360 laboratory-confirmed cases",
+          "31 states and Puerto Rico affected",
+          "more than 300 cases since June 2024"
+        ],
+        "sources": [
+          {
+            "name": "Bushwick Daily",
+            "url": "https://bushwickdaily.com/news/cdc-warns-new-clade-ib-mpox-strain-is-now-spreading-inside-the-us/"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Ivory Coast Deploys 750 Troops for International Security Support",
+        "score": 6.0,
+        "body": "Ivory Coast has dispatched 750 troops to Haiti in its first military deployment outside of Africa. The deployment comes amidst ongoing efforts to bolster security forces against widespread criminal gang control, extortion, and toll collection along critical transit corridors throughout the country.",
+        "verified_figures": [
+          "750 troops deployed"
+        ],
+        "sources": [
+          {
+            "name": "The Defense Post",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXZfNTMtc084S3F0UVlSa0ZoWERrYkJMTkwycy0xUlNnQUxjZTdocXJwZlBvcll2UERYY3lXV2VJVTA6dHpDSUJYZG1hMUhCaEZBUTFQNDVhWmJ1U2ZPWTFNRTg5akFaNG9DLWFwZ3FNVHhyNDRQdC1lQUNZWGJ3M1J2UFNnMlJaVHQzRDdyU1BucmlDaHd3V3FpaHQ3NWZmNDU4akg4QUk5ZTJ4UTd6cw?oc=5&hl=en-US&gl=US&ceid=US:en"
+          }
+        ]
+      },
+      {
+        "headline": "Venezuela — Recovery Credit Extended to Over 20,000 Earthquake-Affected Families",
+        "score": 4.0,
+        "body": "Financial assistance has been provided to 20,571 families in Venezuela as part of post-earthquake recovery initiatives. The emergency credit distribution aims to support affected households in addressing immediate rehabilitation and economic recovery needs following recent seismic impacts.",
+        "verified_figures": [
+          "20,571 families received vital credit"
+        ],
+        "sources": [
+          {
+            "name": "teleSUR English",
+            "url": "https://www.telesurenglish.net/venezuela-earthquake-recovery-2/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Surpasses 7,000 Deaths Amid Ongoing Conflict",
+        "score": 9.0,
+        "body": "The Ebola outbreak in the Democratic Republic of the Congo has surpassed 7,000 deaths, with official data recording up to 7,066 fatalities among nearly 14,000 confirmed cases across eight provinces. The epidemic, caused by the Bundibugyo virus strain, is the second-deadliest Ebola outbreak on record globally. Active transmission persists, with the national case fatality rate exceeding 50 percent and reaching over 60 percent in heavily affected areas of North Kivu. Containment and healthcare delivery remain severely disrupted by violence in eastern DRC, where over 130 attacks on health facilities have occurred since the outbreak was declared in May, and more than 60 percent of deaths continue to occur outside treatment centers.",
+        "verified_figures": [
+          "7,021 to 7,066 deaths",
+          "13,946 to 14,001 confirmed cases",
+          "50.3% case fatality rate",
+          "Over 130 attacks on health facilities",
+          "More than 60% of deaths occurring outside treatment centers"
+        ],
+        "sources": [
+          {
+            "name": "Channel Africa",
+            "url": "https://www.channelafrica.co.za/channelafrica/news/ebola-outbreak-death-toll-tops-7-000/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian Strikes Kill 12; Drones Crash in Poland and Moldova",
+        "score": 7.0,
+        "body": "Russian aerial strikes across Ukraine killed at least 12 people, including at least one person in Kyiv shortly after a 48-hour Christmas ceasefire ended. Both Moscow and Kyiv are increasingly relying on long-range aerial attacks as movement along the front line remains stagnant. The intensifying bombardment caused regional security concerns after neighbouring Poland and Moldova reported drones crashing on their territory.",
+        "verified_figures": [
+          "at least 12 people killed"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Operational Deployment of Domestic Ballistic and Cruise Missiles",
+        "score": 4.5,
+        "body": "Ukrainian President Volodymyr Zelensky confirmed that Ukraine executed a strike inside Russia using exclusively domestically manufactured ballistic and cruise missiles for the first time. The operation achieves Kyiv's stated goal of deploying its home-made missile technology into operational use before the end of the year, reflecting an expanded reliance on long-range strikes.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/aerospace-defense/ukraine-strikes-russia-using-only-domestic-missiles-first-time-zelenskiy-says-2026-12-27/"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Nepal/China — Severe Flooding and Landslides Cause Mass Casualties",
+        "score": 8.5,
+        "body": "Flash floods and severe landslides impacting regions across Nepal and China have reportedly left hundreds of people dead or missing, according to media reports. The sudden natural disaster has triggered significant casualties and search operations across affected areas in both countries.",
+        "verified_figures": [
+          "hundreds killed or missing"
+        ],
+        "sources": [
+          {
+            "name": "The Bangladesh Monitor",
+            "url": "https://www.bangladeshmonitor.com.bd/en/flash-floods-landslides-leave-hundreds-killed-missing-in-nepal-china"
+          }
+        ]
+      },
+      {
+        "headline": "Afghanistan — Record Acute Malnutrition and Food Insecurity Reported",
+        "score": 7.5,
+        "body": "Afghanistan is experiencing its highest recorded acute malnutrition levels alongside a deterioration in acute food insecurity, according to an IPC analysis spanning September 2026 to September 2027. Despite improved rainfall and agricultural production, household food access remains constrained by economic pressure, declining purchasing power, inflation, trade disruptions, border tensions with Pakistan, large-scale returnees, and rising input costs linked to Middle East conflict. Declining international humanitarian assistance is further eroding household coping capacities.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/afghanistan/afghanistan-ipc-acute-food-insecurity-analysis-september-2026-september-2027-published-25-november-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Pakistan — Country Ranked Sixth Globally in Conflict Severity Index",
+        "score": 4.5,
+        "body": "Pakistan has risen four places to become the sixth most conflict-affected country in the world, according to the 2026 Conflict Index published by the Armed Conflict Location and Event Data project (ACLED). The index evaluated conflict severity from December 2025 to November 2026 based on deadliness and threats to civilians, placing Pakistan among ten territories facing extreme conflict levels alongside Myanmar, Nigeria, Yemen, Palestine, and Cameroon.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Defence.in",
+            "url": "https://defence.in/threads/global-monitor-ranks-pakistan-sixth-in-2026-conflict-index-amid-rising-militancy-and-deadly-attacks.19401/#post-89032"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Police Officer Killed in Targeted District Attacks",
+        "score": 3.5,
+        "body": "A police detective sub-inspector was killed and dozens of officers were injured in separate attacks in Bangladesh's Jashore and Faridpur districts. Armed assailants opened fire and hurled crude explosive devices at a police post. Police sources attributed the violence to supporters of the ousted Awami League political party.",
+        "verified_figures": [
+          "1 police officer killed",
+          "dozens injured"
+        ],
+        "sources": [
+          {
+            "name": "Muslim Network TV",
+            "url": "https://www.muslimnetwork.tv/bangladeshi-police-officer-killed-dozens-injured-in-attacks-blamed-on-awami-league-supporters/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Ebola outbreak, 27 Dec 2026: 14,032 confirmed, 7,070 deaths",
+        "score": 10.0,
+        "body": "Ebola outbreak, 27 Dec 2026: 14,032 confirmed, 7,070 deaths 14,032 confirmed cases and 7,070 deaths, a case-fatality rate of about 50%. Since our last email, which reported figures as of 20 December: +435 confirmed, +266 deaths. Nearly all of the rise is in North Kivu (+295) and Ituri (+132). DR Congo accounts for 14,001 cases and 7,066 deaths, as of 25 December (INSP SitRep N°225). Elsewhere the counts are unchanged: Uganda 20 (outbreak declared over), Kenya 9 (outbreak declared over 23 December), Nigeria 1 and France 1. Know someone following the outbreak? Forward this email. Anyone can sign up at https://www.liveebolamap.com/#subscribe",
+        "verified_figures": [
+          "7,070 deaths",
+          "266 deaths",
+          "14,001 cases"
+        ],
+        "sources": [
+          {
+            "name": "Buttondown",
+            "url": "https://buttondown.com/liveebolamap/archive/ebola-outbreak-27-dec-2026-14032-confirmed-7070/"
+          }
+        ]
+      },
+      {
+        "headline": "Ebola outbreak death toll tops 7 000",
+        "score": 10.0,
+        "body": "The death toll from the Ebola outbreak in the Democratic Republic of Congo (DRC) has surpassed 7 000, according to government figures reported by Reuters. Data released on Saturday shows 7 021 people have now died out of nearly 14 000 confirmed cases across eight provinces, up from 6 635 deaths and 13 278 cases recorded on December 15. It is the world’s second-deadliest Ebola outbreak on record, behind only the 2014–2016 West African epidemic that killed more than 11 000 people. The case fatality ratio has climbed past 50% nationwide, meaning more than half of those infected have died. In North Kivu province, which now accounts for most new infections, fatality rates exceed 60 percent in har",
+        "verified_figures": [
+          "60 percent",
+          "021 people",
+          "635 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Channel Africa",
+            "url": "https://www.channelafrica.co.za/channelafrica/news/ebola-outbreak-death-toll-tops-7-000/"
+          }
+        ]
+      },
+      {
+        "headline": "El Nino to persist well into 2027",
+        "score": 10.0,
+        "body": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenomenon. Elsewhere in South America, El Niño has been associated with heavy rainfall and flooding. In Paraguay, authorities announced on Saturday the evacuation of a town of 7,500 residents threatened with being cut off by rising waters from the Paraguay River. Liza Kaminov reports on the impact of the extreme weather across the region.",
+        "verified_figures": [
+          "13 people"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
+          }
+        ]
+      },
+      {
+        "headline": "Seven people died, 121 hospitalised after cholera outbreak in Nasarawa communities: Off...",
+        "score": 9.0,
+        "body": "Seven people died, 121 hospitalised after cholera outbreak in Nasarawa communities: Official A suspected cholera outbreak has claimed seven lives and left 121 persons hospitalised in three communities in Doma Local Government Area (LGA) of Nasarawa State. Director of Public Health, Nasarawa State Ministry of Health, Dr Peter Attah, stated this during an interview on Sunday in Lafia. Mr Attah said that the affected communities were Yelwa Ediya, Alagye and Doma town, with Yelwa Ediya recording the highest number of fatalities. He said that Yelwa Ediya recorded five deaths, while Doma town and Alagye each recorded one death. The director said both adults and children were among those affected,",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Peoples Gazette Nigeria",
+            "url": "https://gazettengr.com/seven-people-died-121-hospitalised-after-cholera-outbreak-in-nasarawa-communities-official/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Lebanon (Bekaa Valley & Beirut)",
+      "score": 6.5,
+      "trigger": "Continued Israeli airstrikes following evacuation orders in the Bekaa region after the targeted killing of a senior Hezbollah military commander.",
+      "potential_impact": "Mass civilian displacement across eastern Lebanon and further destruction of essential infrastructure.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+        }
+      ]
+    },
+    {
+      "location": "Ukraine and neighboring NATO airspace",
+      "score": 7.0,
+      "trigger": "Escalating long-range aerial bombardment following reports of stray Russian attack drones crashing in neighboring Poland and Moldova.",
+      "potential_impact": "Wider regional security spillover and increased civilian casualties across Ukrainian population centers.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com/article/russia-ukraine-war-poland-drone-attack-9fd306598d2b106ded121d8a7ce0b11c"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 4
+      },
+      {
+        "name": "Associated Press",
+        "count": 3
+      },
+      {
+        "name": "Reuters",
+        "count": 3
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Channel Africa",
+        "count": 2
+      },
+      {
+        "name": "Bushwick Daily",
+        "count": 1
+      },
+      {
+        "name": "Buttondown",
+        "count": 1
+      },
+      {
+        "name": "Defence.in",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "Muslim Network TV",
+        "count": 1
+      },
+      {
+        "name": "Peoples Gazette Nigeria",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "Roya News English",
+        "count": 1
+      },
+      {
+        "name": "The Bangladesh Monitor",
+        "count": 1
+      },
+      {
+        "name": "The Defense Post",
+        "count": 1
+      },
+      {
+        "name": "Yemen Online",
+        "count": 1
+      },
+      {
+        "name": "teleSUR English",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "4 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 6/6 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 5/6 region(s) with candidate material generated via Gemini (LLM), 1 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1098,
+      "sources_cited": 17
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
