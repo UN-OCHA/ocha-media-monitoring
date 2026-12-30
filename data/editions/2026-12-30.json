@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-30",
+  "printed_time": "6:17 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "The Democratic Republic of the Congo is facing its fastest-growing Ebola outbreak, with 14,001 confirmed cases and 7,066 deaths as ongoing conflict obstructs response efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Gaza's reported death toll has surpassed 75,000 since 2023, while severe winter storm flooding places an estimated 230,000 displaced families at immediate risk.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Russian aerial attacks across Ukraine killed at least five people and further damaged critical energy infrastructure ahead of a proposed 48-hour ceasefire.",
+      "region": "Europe"
+    },
+    {
+      "rank": 4,
+      "text": "The World Food Programme warned that 69% of newly displaced people in Yemen's southern governorates of Aden and Lahj face high levels of food insecurity.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Escalating gang violence in Haiti's capital has forced over 39,000 people to flee Carrefour, placing extreme strain on host communities in the south.",
+      "region": "Americas"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "The Democratic Republic of the Congo is confronting a severe public health crisis as a rapidly spreading Ebola outbreak has claimed over 7,000 lives while active conflict hampers containment and humanitarian operations.",
+    "label": "AFRICA — DRC Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Gaza/OPT — Health Ministry Reports Death Toll Exceeds 75,000",
+        "score": 9.0,
+        "body": "According to Gaza's Health Ministry, the total death toll in Gaza has surpassed 75,000 since 2023. Over 1,850 people have been killed since Israel and Hamas agreed to a ceasefire deal in October 2025. Health officials reported that approximately 85 Palestinians have been killed in airstrikes, bombardments, and shootings since 10 December, with the latest recorded victim being a 10-year-old girl killed by gunfire in northern Gaza.",
+        "verified_figures": [
+          "Over 75,000 Palestinians killed since 2023",
+          "More than 1,850 killed since October 2025 ceasefire deal",
+          "About 85 killed since 10 December"
+        ],
+        "sources": [
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+          }
+        ]
+      },
+      {
+        "headline": "Gaza/OPT — Winter Storm Floods Displaced Camps, Putting 230,000 Families at Risk",
+        "score": 7.5,
+        "body": "A winter low-pressure system bringing heavy rainfall has flooded tents and damaged makeshift shelters housing displaced Palestinians across Gaza, particularly in the northwest. According to local reporting, the extreme weather conditions put an estimated 230,000 displaced families at severe risk of flooding, exposure to cold weather, and further physical suffering amid deteriorating camp conditions.",
+        "verified_figures": [
+          "230,000 families at risk of flooding"
+        ],
+        "sources": [
+          {
+            "name": "NewsCord",
+            "url": "https://newscord.org/article/rain-floods-displaced-palestinians-tents-in-northwest-gaza--Story_20261229_Rainwaterfloodsdispla2a7a5d8"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — WFP Warns 69% of Newly Displaced People Face Food Insecurity",
+        "score": 7.0,
+        "body": "The United Nations World Food Programme (WFP) warned that 69% of newly displaced people in Yemen's southern governorates of Aden and Lahj face high levels of food insecurity. According to WFP’s Emergency Food Security Assessment, ongoing armed conflict, deteriorating economic conditions, and rising food prices are compounding risks for displaced families, worsening the country's broader humanitarian crisis.",
+        "verified_figures": [
+          "69% of newly displaced people in Aden and Lahj face high levels of food insecurity"
+        ],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/index.php/special-reports/14943"
+          }
+        ]
+      },
+      {
+        "headline": "Lebanon — UN Report Alleges War Crimes by Israel and Hezbollah",
+        "score": 6.5,
+        "body": "A report by the Office of the United Nations High Commissioner for Human Rights (OHCHR) found reasonable grounds to believe Israel committed war crimes and potential crimes against humanity in Lebanon. The report, based on interviews with more than 350 victims and witnesses, examined military conduct between March and June 2026 alongside ongoing attacks in southern Lebanon. It also held Hezbollah responsible for war crimes over attacks targeting civilians in northern Israel.",
+        "verified_figures": [
+          "More than 350 victims and witnesses interviewed"
+        ],
+        "sources": [
+          {
+            "name": "Centro di Ateneo per i Diritti Umani",
+            "url": "https://unipd-centrodirittiumani.it/en/news/office-of-the-united-nations-high-commissioner-for-human-rights-report-on-civilian-casualties-and-displacement-during-the-conflict-in-lebanon"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Cuba — US Strikes Military and Shipyard Targets in Havana",
+        "score": 6.0,
+        "body": "The United States launched predawn airstrikes on a military facility and a naval shipyard in Cuba's capital, Havana. US officials stated the strikes targeted a missile and drone program that posed a direct security threat, a claim presented without supporting evidence. The military action marks a significant escalation in regional conflict dynamics, adding to severe domestic socio-economic strain and widespread poverty linked to long-standing economic blockades. No casualty figures have been officially confirmed.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/c6p99y8k31xgo"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/29/photographer-recounts-extreme-poverty-he-witnessed-cuba/"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Armed Violence Displaces Over 39,000 People in Carrefour",
+        "score": 6.5,
+        "body": "Escalating armed violence concentrated in metropolitan Port-au-Prince has forced more than 39,000 people to flee Carrefour and surrounding areas. The influx of internally displaced persons is severely straining host communities and basic services in southern Haiti. Humanitarian access restrictions remain a major impediment to aid delivery. On 28 December, the UN-managed Haiti Humanitarian Fund allocated 7.5 million USD to assist displaced families, trapped residents, and host communities.",
+        "verified_figures": [
+          "more than 39,000 people forced from their homes in Carrefour and surrounding areas",
+          "US$7.5 million allocated by UN-managed Haiti Humanitarian Fund"
+        ],
+        "sources": [
+          {
+            "name": "razonysaber.com",
+            "url": "https://www.razonysaber.com/en/2026/haiti/haiti-75-million-humanitarian-fund-carrefour-displacement/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "Democratic Republic of the Congo — Ebola Outbreak and Regional Impact",
+        "score": 9.0,
+        "body": "The Democratic Republic of the Congo is battling its fastest-growing Ebola outbreak, caused by the Bundibugyo strain first confirmed in May. As of late December, the country has recorded 14,001 confirmed cases and 7,066 confirmed deaths. Ongoing conflict and insecurity continue to hamper containment efforts and restrict safe access for health workers, according to the World Health Organization. While earlier regional spillovers reported 20 cases and two deaths in Uganda, and nine cases and two deaths in Kenya, both neighboring countries have officially declared their outbreaks over. Authorities in Uganda recently arrested two individuals for defying public health restrictions by holding a border gathering involving over 2,000 attendees.",
+        "verified_figures": [
+          "14,001 confirmed EVD cases in DRC",
+          "7,066 confirmed EVD deaths in DRC",
+          "20 confirmed EVD cases in Uganda",
+          "2 EVD deaths in Uganda",
+          "9 EVD cases in Kenya",
+          "2 EVD deaths in Kenya",
+          "1 EVD case in Nigeria",
+          "2,000-plus concert attendees at Uganda border"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Russian Strikes Kill Five and Damage Energy Infrastructure Ahead of Ceasefire",
+        "score": 7.0,
+        "body": "Russian aerial attacks struck multiple Ukrainian cities ahead of a planned 48-hour US-brokered New Year ceasefire. In Zaporizhzhia, drone and rocket strikes killed at least five people, according to regional Governor Mykhailo Semikin. Additional missile strikes targeted the capital, Kyiv, damaging buildings and further impairing the nation's energy and heating infrastructure during winter weather. The attacks followed warnings from Ukrainian officials regarding an imminent Russian bombardment and occurred alongside planned exchanges of prisoners of war between the two nations.",
+        "verified_figures": [
+          "at least 5 people killed"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/least-five-people-killed-russian-strikes-ukraines-zaporizhzhia-governor-says-2026-12-29/"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+          }
+        ]
+      },
+      {
+        "headline": "Russia/Japan — Offshore 7.1 Magnitude Earthquake Triggers Temporary Tsunami Alert",
+        "score": 4.0,
+        "body": "A powerful magnitude 7.1 earthquake struck offshore near the Russian-controlled Kuril Islands, located approximately 46 miles northeast of Shikotan Island and 112 miles from Nemuro in Hokkaido, Japan. The USGS estimated the depth at 79.7 kilometers, while the Japan Meteorological Agency recorded a magnitude of 7.2 at a depth of 40 kilometers. A tsunami warning issued by the U.S. Tsunami Warning System following the seismic event was subsequently cancelled.",
+        "verified_figures": [
+          "7.1 magnitude (USGS)",
+          "7.2 preliminary magnitude (JMA)"
+        ],
+        "sources": [
+          {
+            "name": "The Business Standard",
+            "url": "https://www.tbsnews.net/world/magnitude-71-earthquake-felt-russia-japan-1636811"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Myanmar — Armed conflict displaces nearly 60,000 people in Kachin State",
+        "score": 6.5,
+        "body": "Nearly 60,000 people displaced by armed conflict in Kachin State are currently taking shelter in Myitkyina Township, according to local administrative officials. The displaced population comprises more than 10,000 households residing in 112 displacement camps and temporary shelter sites across the township. Local authorities reported that efforts are being made on humanitarian grounds to facilitate safe returns, noting that some displaced residents have already resettled in areas such as Sut Ngai Yang and Maw Wan.",
+        "verified_figures": [
+          "nearly 60,000 displaced people",
+          "more than 10,000 households",
+          "112 displacement camps and temporary shelter sites"
+        ],
+        "sources": [
+          {
+            "name": "The Star",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/nearly-60000-displaced-people-shelter-in-myanmar039s-myitkyina-township"
+          }
+        ]
+      },
+      {
+        "headline": "Strait of Hormuz — Indian seafarer killed in drone attack on commercial vessel",
+        "score": 4.0,
+        "body": "An Indian seafarer died following a drone strike on the Antigua and Barbuda-flagged commercial vessel MV Ocean Freedom in the Strait of Hormuz on December 28. India's Ministry of External Affairs confirmed 17 Indian seafarers were on board, with 16 surviving crew members reported safe and diverted to the United Arab Emirates. India strongly condemned the strike, emphasizing that attacks on merchant shipping must end and safe passage must be restored, while coordinating with local authorities to repatriate the deceased sailor's remains.",
+        "verified_figures": [
+          "1 seafarer killed",
+          "16 surviving crew members"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/world/439258/indian-sailor-killed-in-strait-of-hormuz-as-drone-attack-on-commercial-vessel-sparks-fresh-shipping-safety-fears"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/drone-attack-kills-indian-seafarer-antigua-barbuda-flagged-vessel-2026-12-29/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Democratic Republic of the Congo — Regional Bundibugyo Ebola Virus Disease Outbreak Triggers Response",
+        "score": 7.0,
+        "body": "An outbreak of Bundibugyo Ebola virus disease originating in the Democratic Republic of the Congo and Uganda has prompted a multi-country public health response across affected and priority countries. The International Organization for Migration has supported disease surveillance, border health screening, and infection control measures across 294 points of entry and control. Between 14 and 20 December, health personnel conducted more than 4.08 million screenings, bringing the cumulative total to nearly 98.8 million health screenings since the outbreak began.",
+        "verified_figures": [
+          "4,081,838 health screenings between 14-20 December",
+          "nearly 98.8 million cumulative screenings"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Mozambique — Cholera Outbreak Kills Nine in Nampula Province",
+        "score": 5.0,
+        "body": "A cholera outbreak in Nampula province in northern Mozambique resulted in 722 cumulative cases and nine deaths between 20 November and 28 December. Seven of the deaths occurred in community settings, while two were recorded at health facilities. As of late December, 52 patients remained hospitalized in treatment centers across the districts of Nampula, Monapo, and Mossuril. Children under five years old and adults over 15 each account for 36 percent of all recorded cases.",
+        "verified_figures": [
+          "722 cumulative cholera cases",
+          "9 deaths",
+          "52 hospitalized patients"
+        ],
+        "sources": [
+          {
+            "name": "Club of Mozambique",
+            "url": "https://clubofmozambique.com/news/mozambique-cholera-outbreak-in-nampula-has-already-caused-nine-deaths/"
+          }
+        ]
+      },
+      {
+        "headline": "Nigeria — Fatal Cholera Outbreaks Reported in Nasarawa State and Abuja",
+        "score": 5.0,
+        "body": "A cholera outbreak in Nasarawa State's Doma council area killed seven people and left 201 hospitalised across the communities of Yelwa Ediya, Alagye, and Doma town. Concurrently, health authorities in the Federal Capital Territory are investigating a suspected cholera outbreak in Abuja's Wuse District, where 21 suspected cases and three deaths were recorded. The suspected Abuja outbreak is concentrated in Wuse Zone 6 and the Police Barracks Estate following reports of severe diarrhoea and potential water contamination.",
+        "verified_figures": [
+          "7 killed in Nasarawa",
+          "201 hospitalised in Nasarawa",
+          "21 suspected cases in Abuja",
+          "3 deaths in Abuja"
+        ],
+        "sources": [
+          {
+            "name": "Peoples Gazette Nigeria",
+            "url": "https://gazettengr.com/seven-killed-201-hospitalised-as-cholera-outbreak-hits-nasarawa/"
+          }
+        ]
+      },
+      {
+        "headline": "United States — Severe Storms Cause Three Deaths on East Coast",
+        "score": 2.0,
+        "body": "A severe nor'easter brought heavy rainfall, strong winds, and mountain snowfall across the eastern United States, causing power outages and three reported fatalities. In Virginia's Rockbridge County, two people clearing a roadway were killed by a falling tree, while another man died in New York state when a tree fell onto his vehicle. Additionally, weather forecasts warned of potential flooding across parts of the U.S. west coast.",
+        "verified_figures": [
+          "3 killed"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Ukraine",
+      "score": 7.0,
+      "trigger": "Continued Russian strikes targeting major urban centers could disrupt the implementation of a planned 48-hour New Year ceasefire and derail scheduled prisoner exchanges.",
+      "potential_impact": "A collapse of the temporary truce would exacerbate severe winter heating shortages and leave vulnerable civilian populations exposed to further missile and drone attacks.",
+      "confidence": "Medium",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/europe/least-five-people-killed-russian-strikes-ukraines-zaporizhzhia-governor-says-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "location": "Cuba",
+      "score": 6.0,
+      "trigger": "Further US military action or potential retaliatory responses following predawn strikes on Havana shipyard and military facilities could trigger broader regional confrontation.",
+      "potential_impact": "Heightened military tensions risk worsening severe socio-economic distress and supply disruptions for vulnerable civilian populations.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6p99y8k31xgo"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 3
+      },
+      {
+        "name": "BBC",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "Washington Post",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Centro di Ateneo per i Diritti Umani",
+        "count": 1
+      },
+      {
+        "name": "Club of Mozambique",
+        "count": 1
+      },
+      {
+        "name": "NewsCord",
+        "count": 1
+      },
+      {
+        "name": "Peoples Gazette Nigeria",
+        "count": 1
+      },
+      {
+        "name": "The Business Standard",
+        "count": 1
+      },
+      {
+        "name": "The Eastleigh Voice",
+        "count": 1
+      },
+      {
+        "name": "The Star",
+        "count": 1
+      },
+      {
+        "name": "Yemen Online",
+        "count": 1
+      },
+      {
+        "name": "razonysaber.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "1 item(s) had no extractable figures in available reporting.",
+      "Corroboration check added 1 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 1/1 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1367,
+      "sources_cited": 16
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
