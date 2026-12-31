@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-31",
+  "printed_time": "6:17 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "An Ebola outbreak in the Democratic Republic of the Congo has killed over 7,100 people, with insecurity and healthcare worker attacks severely hampering response efforts.",
+      "region": "Africa"
+    },
+    {
+      "rank": 2,
+      "text": "Twin earthquakes measuring 7.1 and 7.5 magnitude struck north-central Venezuela, killing more than 6,500 people and causing major structural destruction.",
+      "region": "Americas"
+    },
+    {
+      "rank": 3,
+      "text": "Over three years of armed conflict in Sudan have left 33.7 million people in need of humanitarian assistance and nearly 8.7 million internally displaced.",
+      "region": "Africa"
+    },
+    {
+      "rank": 4,
+      "text": "Widespread gang violence in Haiti has displaced 1.5 million people and left 5.8 million facing acute food shortages, prompting emergency UN funding allocations.",
+      "region": "Americas"
+    },
+    {
+      "rank": 5,
+      "text": "Heavy winter rainfall has flooded displacement camps in Gaza amid ongoing artillery shelling and active military operations, worsening civilian protection concerns.",
+      "region": "Middle East"
+    }
+  ],
+  "top_story": {
+    "score": 9.0,
+    "quote": "An ongoing Ebola outbreak in the Democratic Republic of the Congo has killed over 7,100 people across eight provinces, with containment efforts severely threatened by ongoing insecurity, displacement, and attacks on treatment facilities.",
+    "label": "AFRICA — DR Congo Ebola Outbreak"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen — Displacement Surpasses 450,000 Amid Renewed Fighting",
+        "score": 7.0,
+        "body": "More than 450,000 people have been displaced in Yemen since early August following renewed conflict between government forces and Houthi opposition forces, according to United Nations updates. The International Organization for Migration reported an increase of over 53,000 displaced persons over a three-week period. Nearly 90 percent of those recently displaced are staying in Taiz, Lahj, and Aden governorates, with nearly 70 percent living in displacement sites. UN data indicates that over 1,100 civilians have been killed or injured during this period, severely straining local resources and host communities.",
+        "verified_figures": [
+          "Over 450,000 people displaced since early August",
+          "53,000 displaced in three weeks",
+          "5.2 million total internally displaced by mid-2026",
+          "Over 1,100 civilians killed or injured"
+        ],
+        "sources": [
+          {
+            "name": "سانا",
+            "url": "https://sana.sy/en/middle-east/2372612/"
+          }
+        ]
+      },
+      {
+        "headline": "Occupied Palestinian Territory — Severe Weather Floods Gaza Displacement Camps Amid Ongoing Shelling",
+        "score": 7.5,
+        "body": "Heavy rainfall and winter storms have flooded displacement camps across Gaza, worsening living conditions and essential supply shortages, according to United Nations warnings. Active Israeli military operations, including artillery shelling and gunfire in eastern Gaza City and southern areas, are compelling additional families to flee toward already overcrowded western sections of the territory. The convergence of severe flooding and continued conflict is compounding protection concerns and access restrictions for affected populations.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Vartha Bharati",
+            "url": "https://english.varthabharati.in/india/heavy-rains-flood-displacement-camps-in-gaza-as-un-warns-of-worsening-humanitarian-crisis-2302853"
+          }
+        ]
+      },
+      {
+        "headline": "Iran — United States Considers Military Action Amid Regional Escalation Concerns",
+        "score": 5.5,
+        "body": "United States President Donald Trump is reportedly evaluating potential military strikes against Iran. Reports indicate national security officials convened at Mar-a-Lago to discuss regional options, following discussions between United States representatives and an Israeli national security delegation in Ohio. The security deliberations follow recent United States military actions and ongoing tensions across the region.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Venezuela — Mass Casualties Following Devastating Twin Earthquakes",
+        "score": 9.0,
+        "body": "Twin earthquakes measuring 7.1 and 7.5 magnitude struck north-central Venezuela on 24 June, killing more than 6,500 people and levelling buildings in Carabobo and La Guaira. The major disaster caused severe destruction of infrastructure and widespread displacement, marking one of the deadliest natural calamities of the year.",
+        "verified_figures": [
+          "more than 6,500 killed",
+          "7.1 and 7.5 magnitude twin earthquakes"
+        ],
+        "sources": [
+          {
+            "name": "of this Land, for its People",
+            "url": "https://www.sentinelassam.com/breakingnews/major-natural-disasters-of-2026-earthquakes-floods-and-heatwaves-batter-the-globe"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti — Acute Food Insecurity Deepens as Gang Violence Displaces 1.5 Million",
+        "score": 8.5,
+        "body": "Humanitarian conditions in Haiti continue to deteriorate, with 1.5 million people displaced from their homes and 5.8 million facing acute food shortages. In response to escalating gang violence in Carrefour, UN OCHA released $7.5 million from the Haiti Humanitarian Fund to aid displaced families and host communities across Sud, Grand’Anse, Southeast, and Nippes departments. Security operations remain complex, with Salvadoran troop personnel reaching 2,500.",
+        "verified_figures": [
+          "1.5 million displaced",
+          "5.8 million facing acute food shortages",
+          "$7.5 million allocated by UN OCHA",
+          "2,500 Salvadoran troops deployed"
+        ],
+        "sources": [
+          {
+            "name": "The Haitian Times",
+            "url": "https://haitiantimes.com/2026/12/30/un-releases-7-5-million-for-carrefour-displaced-host-communities/"
+          }
+        ]
+      },
+      {
+        "headline": "Cuba / United States — Military Airstrikes in Havana Trigger Security Escalation",
+        "score": 6.0,
+        "body": "Tensions between the United States and Cuba escalated after US forces bombed a naval shipyard in Havana on 28 December, targeting facilities allegedly linked to drone and weapons development. Cuba condemned the strikes, denied possessing offensive weapons intended to target US territory, and accused Washington of violating its sovereignty. Amid fears of military escalation, Florida-based Grey Bull Rescue positioned maritime and air assets to assist in evacuating stranded American citizens.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Pulse Kenya",
+            "url": "https://www.pulse.co.ke/story/cuba-us-crisis-deepens-after-havana-airstrikes-2026123013314800989"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Guerrilla Violence Leaves 20 Dead Amid Earthquake Recovery",
+        "score": 5.0,
+        "body": "Surging guerrilla violence in Colombia has left 20 people dead. Concurrently, international relief efforts remain underway to address the impacts of a severe earthquake that struck the country on 10 August, with emergency humanitarian aid from India arriving in Bogota to assist local recovery operations.",
+        "verified_figures": [
+          "20 dead in guerrilla violence"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/es/node/3857852"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Ebola Outbreak Surpasses 7,000 Deaths",
+        "score": 9.0,
+        "body": "Health authorities in the Democratic Republic of the Congo reported that an ongoing Ebola outbreak caused by the Bundibugyo strain has surpassed 14,000 confirmed cases and 7,184 deaths across eight provinces. Outbreak containment efforts face major obstacles, including ongoing insecurity, population displacement, healthcare worker strikes, and resistance to treatment facility transfers. At least 297 frontline health workers have been infected. Recent monitoring indicates a significant proportion of Ebola deaths are occurring outside medical treatment centers, while health facilities in North Kivu province have faced vandalism and security incidents amid community protests.",
+        "verified_figures": [
+          "14,000 confirmed cases",
+          "7,184 deaths",
+          "297 frontline health workers infected"
+        ],
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/12/1169090"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — Humanitarian Crisis Deepens Amid Drone Strikes and Mass Displacement",
+        "score": 9.0,
+        "body": "An estimated 33.7 million people in Sudan require humanitarian assistance, with nearly 8.7 million remaining internally displaced as fighting between the Sudanese military and the Rapid Support Forces enters its fourth year. Armed conflict, agricultural disruption, and high food prices continue to drive severe food insecurity. Drone attacks are causing increasing numbers of civilian casualties; an Al Jazeera cameraman, Al-Tayeb Hassan, was killed in a drone strike on a hotel in Gedaref city during a series of explosions across the area.",
+        "verified_figures": [
+          "33.7 million people requiring humanitarian assistance",
+          "nearly 8.7 million internally displaced",
+          "1 journalist killed"
+        ],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Russia — Ukrainian drone strike kills 18 in Kursk region",
+        "score": 7.0,
+        "body": "According to the regional governor, a Ukrainian drone attack killed 18 people in Russia's border region of Kursk on Wednesday. The incident took place during a period of intensified reciprocal aerial bombardments between Russian and Ukrainian forces, occurring just hours prior to the scheduled implementation of a temporary holiday ceasefire.",
+        "verified_figures": [
+          "18 killed"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/ten-people-killed-ukrainian-attack-russias-kursk-region-governor-says-2026-12-30/"
+          }
+        ]
+      },
+      {
+        "headline": "Ukraine — Massive Russian strikes cause power and water outages ahead of truce",
+        "score": 7.5,
+        "body": "Russian forces launched a major aerial bombardment targeting energy and military infrastructure across multiple regions of Ukraine, including Kyiv and Odesa, hours before a scheduled truce. Ukrainian President Volodymyr Zelensky stated that Moscow launched more than 50 missiles and approximately 350 drones, damaging electricity and water networks. In Kyiv, at least one person was killed and several others were injured, including a 14-year-old girl. The strikes preceded a 48-hour New Year ceasefire scheduled to run until the evening of 1 January.",
+        "verified_figures": [
+          "More than 50 missiles launched",
+          "Around 350 drones launched",
+          "At least 1 person killed"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/russia-ukraine-exchange-deadly-strikes-hours-new-year-truce"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+          }
+        ]
+      },
+      {
+        "headline": "Russia/Ukraine — Bilateral exchange of 700 prisoners of war conducted in Belarus",
+        "score": 5.0,
+        "body": "Russia and Ukraine completed a major prisoner-of-war exchange on Wednesday in Belarus, with each side handing over 350 detainees. According to the Russian Defence Ministry, the swap took place amidst heavy mutual bombardments and immediately prior to the start of a 48-hour New Year ceasefire. Official sources indicated that additional prisoner exchanges between the two nations are expected to follow on Thursday.",
+        "verified_figures": [
+          "350 prisoners of war exchanged by each side"
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Afghanistan & Bangladesh — WFP Highlights Sharp Deterioration in Food Insecurity",
+        "score": 7.0,
+        "body": "A World Food Programme report indicates that Afghanistan and Bangladesh experienced some of the sharpest increases in people facing acute food insecurity between 2025 and 2026. Global acute food insecurity remains at very high levels, driven primarily by conflict and insecurity. The WFP warned that rising transportation, fuel, and fertilizer costs, alongside risks associated with a potentially severe El Niño event, are further worsening the outlook for vulnerable populations in these nations.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Khaama Press",
+            "url": "https://www.khaama.com/afghanistan-food-insecurity-rise-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Magnitude 6.1 Earthquake South of Java Damages Buildings",
+        "score": 5.0,
+        "body": "A magnitude 6.1 earthquake struck south of Indonesia's Java island, causing tremors that damaged buildings in East Java. According to the German Research Centre for Geosciences, the seismic activity occurred off the southern coast. Regional monitoring agencies noted no tsunami threat to Sri Lanka or broader coastal communities. Authorities have not reported any immediate casualties following the event.",
+        "verified_figures": [
+          "Magnitude 6.1 earthquake"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/earthquake-magnitude-61-strikes-south-indonesias-java-gfz-says-2026-12-31/"
+          }
+        ]
+      },
+      {
+        "headline": "Strait of Hormuz — Indian Seafarer Killed in Drone Attack on Merchant Vessel",
+        "score": 4.0,
+        "body": "An Indian seafarer was killed following a drone attack on the Antigua and Barbuda-flagged merchant ship MV Ocean Freedom in the Strait of Hormuz on December 28. The vessel, which was carrying 17 Indian crew members, was diverted to Khor Fakkan in the United Arab Emirates following the strike. India's Ministry of External Affairs confirmed the remaining 16 crew members are safe, with arrangements underway to repatriate the victim's mortal remains.",
+        "verified_figures": [
+          "1 seafarer killed",
+          "17 Indian crew members on board",
+          "16 surviving crew members safe"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/world/439258/indian-sailor-killed-in-strait-of-hormuz-as-drone-attack-on-commercial-vessel-sparks-fresh-shipping-safety-fears"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Mozambique — Cholera outbreak in Nampula province kills nine",
+        "score": 6.5,
+        "body": "A cholera outbreak in northern Mozambique's Nampula province killed nine people and infected over 700 between 20 November and 28 December, according to official government data. Active transmission remains concentrated in Monapo and Mossuril districts, as well as the provincial capital, Nampula city. Nampula city reported 232 cases, Monapo registered 505 cases, and Mossuril recorded 29 cases. At least 52 patients remain admitted across local cholera treatment centres as health authorities attempt to contain the spread.",
+        "verified_figures": [
+          "9 dead",
+          "Over 700 infected",
+          "232 cases in Nampula city",
+          "505 cases in Monapo district",
+          "29 cases in Mossuril district",
+          "52 patients in treatment centres"
+        ],
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/mozambique-cholera-outbreak-nine-dead-5f57231cd875ead21177aafaf40d87bb"
+          }
+        ]
+      },
+      {
+        "headline": "South America — El Niño triggers deadly mudslides and record flooding",
+        "score": 7.0,
+        "body": "Severe weather driven by the El Niño phenomenon is causing widespread disruption across South America and the Pacific region. In Peru, a mudslide killed more than 70 people, with dozens remaining unaccounted for. In southern Paraguay, rising floodwaters along the Paraguay River reached record levels, forcing authorities to order evacuations for residents. Global temperatures have returned to more than 2°C above pre-industrial levels, escalating extreme flooding in the eastern Pacific alongside severe droughts in the west.",
+        "verified_figures": [
+          "More than 70 people killed in Peru mudslide",
+          "Dozens missing in Peru"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/el-nino-batters-latin-america"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Iran / Middle East",
+      "score": 5.5,
+      "trigger": "Potential United States military strikes against Iranian targets following high-level national security meetings.",
+      "potential_impact": "Direct military strikes could precipitate broader regional conflict, increasing civilian casualties and disrupting critical supply chains.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+        }
+      ]
+    },
+    {
+      "location": "Cuba",
+      "score": 6.0,
+      "trigger": "Further military strikes or defensive retaliation following United States bombardment of a Havana naval shipyard.",
+      "potential_impact": "Heightened armed friction risks expanded emergency citizen evacuations and localized disruption to maritime transport.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Pulse Kenya",
+          "url": "https://www.pulse.co.ke/story/cuba-us-crisis-deepens-after-havana-airstrikes-2026123013314800989"
+        }
+      ]
+    },
+    {
+      "location": "Ukraine / Russia",
+      "score": 7.5,
+      "trigger": "The end or violation of a temporary 48-hour New Year truce following intensive drone and missile attacks.",
+      "potential_impact": "Resumed mass aerial bombardments threaten further civilian casualties and critical power and water grid failures.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "AFP",
+          "url": "https://www.afp.com/en/russia-ukraine-exchange-deadly-strikes-hours-new-year-truce"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "AP News",
+      "BBC",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "The Guardian",
+        "count": 5
+      },
+      {
+        "name": "AFP",
+        "count": 3
+      },
+      {
+        "name": "Pulse Kenya",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "AP News",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "BBC",
+        "count": 1
+      },
+      {
+        "name": "France 24 English",
+        "count": 1
+      },
+      {
+        "name": "Khaama Press",
+        "count": 1
+      },
+      {
+        "name": "The Eastleigh Voice",
+        "count": 1
+      },
+      {
+        "name": "The Haitian Times",
+        "count": 1
+      },
+      {
+        "name": "UN News",
+        "count": 1
+      },
+      {
+        "name": "Vartha Bharati",
+        "count": 1
+      },
+      {
+        "name": "of this Land, for its People",
+        "count": 1
+      },
+      {
+        "name": "سانا",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "4 item(s) had no extractable figures in available reporting.",
+      "Published-source links: 2/2 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 6/6 region(s) with candidate material generated via Gemini (LLM), 0 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): llm."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1241,
+      "sources_cited": 15
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
