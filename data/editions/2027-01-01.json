@@ -1,0 +1,566 @@
+{
+  "date": "2027-01-01",
+  "printed_time": "6:19 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Airstrikes hit multiple Houthi positions overnight amid intensifying clashes with government forces, raising fears of a worsening humanitarian crisis in Taiz and beyond.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 2,
+      "text": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz Local authorities report 3 ballistic missile launches in under 24 hours; death toll from Wednesday’s attack rises to 3 Mohammed Sami, Ikram Kouachi and Sahin Demir 31 December 2026•Update: 31 December 2026 ISTANBUL The Yemeni army said Thursday that its warplanes killed at least 142 Houthi fighters, including several commanders, and wounded many others in airstrikes across the southwestern province of Taiz on Wednesday.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "Congolese health authorities reported 55 new confirmed cases and 43 deaths on December 28, as insecurity, population displacement and resistance to treatment continue to undermine efforts to contain the outbreak.",
+      "region": "Africa"
+    },
+    {
+      "rank": 5,
+      "text": "Ebola cases in the Democratic Republic of the Congo (DRC) have surpassed 14,000 cases, with 7,184 deaths have been recorded across eight provinces since the latest outbreak of the virus according to the Congolese health authorities.",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "Airstrikes hit multiple Houthi positions overnight amid intensifying clashes with government forces, raising fears of a worsening humanitarian crisis in Taiz and beyond.",
+    "label": "MIDDLE EAST — Yemen : Airstrikes Target Houthis as UN Warns of Mass Displacement in Taiz"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Yemen : Airstrikes Target Houthis as UN Warns of Mass Displacement in Taiz",
+        "score": 10.0,
+        "body": "Airstrikes hit multiple Houthi positions overnight amid intensifying clashes with government forces, raising fears of a worsening humanitarian crisis in Taiz and beyond. Yemeni sources reported three air raids striking Houthi gatherings in Jabal Dabbas, in Hodeidah province, and in Maqbanah district, west of Taiz. Additional strikes targeted Houthi camps across Al-Bayda province, while raids also hit positions in Al-Jubah district of Marib. Heavy fighting over the past 24 hours left dozens of fighters from both sides dead along the western coast and in Taiz’s battlefronts, according to local reports. On the humanitarian front, UN Humanitarian Coordinator Laurent Bukera voiced deep concern ov",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Yemen Online",
+            "url": "https://yemenonline.info/index.php/special-reports/13683"
+          }
+        ]
+      },
+      {
+        "headline": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz",
+        "score": 10.0,
+        "body": "Yemeni army says airstrikes killed at least 142 Houthi fighters in Taiz Local authorities report 3 ballistic missile launches in under 24 hours; death toll from Wednesday’s attack rises to 3 Mohammed Sami, Ikram Kouachi and Sahin Demir 31 December 2026•Update: 31 December 2026 ISTANBUL The Yemeni army said Thursday that its warplanes killed at least 142 Houthi fighters, including several commanders, and wounded many others in airstrikes across the southwestern province of Taiz on Wednesday. “At least 142 members of the Houthi terrorist militia, including leaders, were killed, while many others were wounded,” the army’s Taiz Military Axis said in a statement. The army said it carried out more",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-airstrikes-killed-at-least-142-houthi-fighters-in-taiz/4176881"
+          }
+        ]
+      },
+      {
+        "headline": "Palestinian-American goes on hunger strike in Israeli detention",
+        "score": 10.0,
+        "body": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem Mohtaseb, a Palestinian community leader and solar project manager from California, was returning to the US from East Jerusalem on Sunday when Israeli forces detained him at the Allenby Bridge border crossing. Continue reading...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
+          }
+        ]
+      },
+      {
+        "headline": "Displaced Palestinians in Gaza face New Year amid fears of flooding, sewage",
+        "score": 9.0,
+        "body": "Displaced Palestinians in Gaza face New Year amid fears of flooding, sewage Families sheltering in worn-out tents along Khan Younis coast fear further storms, seawater and sewage flooding Husni Nadim, Ikram Kouachi 31 December 2026•Update: 31 December 2026 While people around the world prepare to welcome 2027 with celebrations and fireworks, displaced Palestinians sheltering along the coast of Khan Younis in southern Gaza are facing the New Year amid deteriorating living conditions, with worn-out tents exposed to seawater, sewage and approaching winter storms. In narrow sandy passageways separating rows of tents, water hoses stretch across the ground amid stagnant pools, scattered waste and",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://www.aa.com.tr/en/middle-east/displaced-palestinians-in-gaza-face-new-year-amid-fears-of-flooding-sewage-/4176674"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti: UN chief condemns Haiti attack that killed 47",
+        "score": 8.5,
+        "body": "At least 47 people, including at least five children, were killed and more than 50 others kidnapped by armed men in Haiti on Sunday, the United Nations confirmed on Tuesday. The incident, which took place in Kenscoff on the outskirts of the capital, Port-au-Prince, is believed to be one of the largest mass kidnappings in the troubled Caribbean country in recent years. In a video posted on social media, a gang leader threatened to murder hostages if Haiti's National Police kill any of his men in an attempt to rescue people. \"If any of our soldiers are hurt, I will kill all of them,\" he said.",
+        "verified_figures": [
+          "47 people"
+        ],
+        "sources": [
+          {
+            "name": "DW.com",
+            "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635"
+          }
+        ]
+      },
+      {
+        "headline": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation r...",
+        "score": 7.0,
+        "body": "ore than 39,000 people (10,855 households) had been displaced as of 23 December, according to the International Organization for Migration (IOM). Humanitarian access to Carrefour remains severely restricted. The US$60.1 million Emergency Response Plan targets 184,000 affected people. In support, the Haiti Humanitarian Fund (HHF) has allocated $7.5 million, with priority given to national and local organizations. The World Food Programme (WFP) has mobilized about 46.6 tons of food for the Economic and Social Assistance Fund (FAES) to provide nearly 105,000 hot meals in the southern corridor. Mouvman Fanm Vizyonè Dayiti (MOFAVIDA) and IOM, the Alliance for International Medical Action (ALIMA)",
+        "verified_figures": [
+          "60.1 million Emergency Response Plan",
+          "7.5 million",
+          "39,000 people"
+        ],
+        "sources": [
+          {
+            "name": "ReliefWeb",
+            "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026"
+          }
+        ]
+      },
+      {
+        "headline": "Twice as many U.S. troops killed in action in 2026 as previous four years combined",
+        "score": 7.0,
+        "body": "Twice as many U.S. troops killed in action in 2026 as previous four years combined. Eleven U.S. service members were killed in hostile action in connection with the ongoing Iran war, Pentagon data shows.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
+          }
+        ]
+      },
+      {
+        "headline": "Reckless Airstrikes and Tariff Wars: A Year Overshadowed by Trump",
+        "score": 6.5,
+        "body": "Reckless Airstrikes and Tariff Wars: A Year Overshadowed by Trump The entire year of 2026 was consumed from start to finish by President Trump's wars. From military operations stretching across Venezuela, Iran, and Cuba, to a relentless tariff war that spared not even long-standing allies, moves to expand U.S. influence only deepened fractures in the international order, ultimately culminating in a crushing defeat in the midterm elections. Reporter Kim Young-a has the story. [Reporter] The year 2026 began with a surprise U.S. military attack on Venezuela. U.S. forces infiltrated a safe house in the capital of Caracas, arresting President Maduro and his wife and bringing them back to the Unit",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "SBS 뉴스",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008918862"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DRC Ebola death toll reaches 7 184 as conflict hampers outbreak response",
+        "score": 10.0,
+        "body": "Congolese health authorities reported 55 new confirmed cases and 43 deaths on December 28, as insecurity, population displacement and resistance to treatment continue to undermine efforts to contain the outbreak. The latest figures indicate that approximately half of those infected with the Bundibugyo strain of Ebola have died, while 297 frontline healthcare workers have contracted the virus since the outbreak began. According to the latest epidemiological report, all new infections were recorded in Ituri and North Kivu provinces, which remain the main centres of transmission. North Kivu reported 37 new cases, while Ituri recorded 18. The authorities also identified Kamango, a health zone in",
+        "verified_figures": [
+          "43 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Channel Africa",
+            "url": "https://www.channelafrica.co.za/channelafrica/news/drc-ebola-death-toll-reaches-7-184-as-conflict-hampers-outbreak-response/"
+          }
+        ]
+      },
+      {
+        "headline": "DRC Ebola outbreak surpasses 14,000 cases as deaths rise to 7,184",
+        "score": 10.0,
+        "body": "Ebola cases in the Democratic Republic of the Congo (DRC) have surpassed 14,000 cases, with 7,184 deaths have been recorded across eight provinces since the latest outbreak of the virus according to the Congolese health authorities. Since the most recent outbreak began in April this year, 297 frontline health workers have also been infected with the Bundibugyo strain of the virus. According to the recent epidemiological report by Congolese authorities, the outbreak response continues to face several challenges, including insecurity, population displacement, strikes by healthcare workers and resistance among patients to being transferred to Ebola treatment centres. “The main challenges shared",
+        "verified_figures": [
+          "14,000 cases",
+          "7,184 deaths"
+        ],
+        "sources": [
+          {
+            "name": "KBC Digital",
+            "url": "https://www.kbc.co.ke/drc-ebola-outbreak-surpasses-14000-cases-as-deaths-rise-to-7184/"
+          }
+        ]
+      },
+      {
+        "headline": "Why Congo Is Struggling to Contain Its Deadliest Ebola Epidemic",
+        "score": 10.0,
+        "body": "Editor’s Note: Dear Readers, GlobalPost will be taking a short break for New Year’s Day on Friday, Jan. 1. We’ll be back in your inbox bright and early Monday morning, Jan. 4. We wish you all a happy, healthy and peaceful New Year! Your GlobalPost Team Why Congo Is Struggling to Contain Its Deadliest Ebola Epidemic DEMOCRATIC REPUBLIC OF THE CONGO At an Ebola treatment center in Oicha, a city in the eastern Democratic Republic of the Congo (DRC), Mireille Kahambu cares for children of patients battling the disease that killed her husband and two sons. She began working there two days after being discharged as an Ebola patient. But some in her community no longer visit her.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "globalpost.com",
+            "url": "https://globalpost.com/2026/12/31/why-congo-is-struggling-to-contain-its-deadliest-ebola-epidemic/"
+          }
+        ]
+      },
+      {
+        "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "score": 10.0,
+        "body": "Al Jazeera cameraman killed in drone strike on hotel in Sudan. Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "She fled a deadly siege in Ukraine. Then Russia gave her home to a stranger.",
+        "score": 10.0,
+        "body": "She fled a deadly siege in Ukraine. Then Russia gave her home to a stranger.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/ukraine-russia-war/she-fled-deadly-siege-ukraine-then-russia-gave-her-home-stranger-2026-12-31/"
+          }
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+        "score": 9.0,
+        "body": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-prisoner-exchange-bd174b4676c52a669054ea42af13f14a"
+          }
+        ]
+      },
+      {
+        "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims o...",
+        "score": 8.0,
+        "body": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations. The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+          }
+        ]
+      },
+      {
+        "headline": "Russia Says Ukrainian Attack Killed 18 in Kursk Region Town",
+        "score": 7.0,
+        "body": "A Russian governor has said Ukrainian strikes on the town of Lgov in the Kursk border region killed 18 people and injured 40, hours before a US-brokered New Year truce. Kursk Governor Alexander Khinshtein said the dead included a four-year-old girl and her mother who were buying food for the holiday in a grocery store packed with shoppers. He said strikes hit the store, a bus station, and two police buildings, killing three store workers and six people under the rubble of the police department, mostly officers, including its chief. The figures come from Russian officials and could not be independently verified, and no comment from Ukraine’s military could be found. Defense Capability Exchang",
+        "verified_figures": [
+          "18 people"
+        ],
+        "sources": [
+          {
+            "name": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/31/russia-says-ukrainian-attack-killed-18-in-kursk-region-town/"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "Magnitude 6.0 earthquake strikes off Indonesia’s Java island",
+        "score": 8.0,
+        "body": "Magnitude 6.0 earthquake strikes off Indonesia’s Java island.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Sun Malaysia",
+            "url": "https://thesun.my/news/magnitude-6-0-earthquake-strikes-off-indonesias-java-island/"
+          }
+        ]
+      },
+      {
+        "headline": "'Tremors got stronger and stronger': Magnitude 6 earthquake strikes Indonesia, building...",
+        "score": 8.0,
+        "body": "Team Udayavani A magnitude 6 earthquake struck off the coast of Indonesia's East Java province on Thursday, damaging several buildings. However, no casualties have been reported, according to the local disaster management agency. The US Geological Survey (USGS) initially recorded the earthquake at magnitude 6.1 but later revised it to 6.0. The tremor originated at a depth of 67 kilometres. \"I was sitting in the living room having coffee when suddenly I felt something like a shaking. Then the shaking got stronger and stronger. In the end, everyone ran out of the house,\" said 39-year-old Norma Widayati, a resident of Tulungagung in East Java. According to the USGS, the earthquake's epicentre w",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Udayavani",
+            "url": "https://udayavani.com/international/tremors-got-stronger-and-stronger-magnitude-6-earthquake-strikes-indonesia-buildings-damaged-326684?lang=en"
+          }
+        ]
+      },
+      {
+        "headline": "28 Million in Poverty as Afghanistan Crisis Deepens Amid Returns, Drought and Aid Cuts",
+        "score": 7.5,
+        "body": "The Kabul Tribune (KT) — The United Nations says Afghanistan’s humanitarian and economic crisis is worsening, with millions facing deepening poverty due to mass population returns, prolonged drought and declining international assistance. According to a new report by the United Nations Development Programme, an estimated 28 million people were living in poverty in Afghanistan in 2025. The situation has been compounded by the return of approximately 2.9 million Afghans during the year, pushing an additional 1.4 million people into hardship. The report, titled Afghanistan Socioeconomic Review, notes that while the country recorded a second consecutive year of economic growth, real GDP expanded",
+        "verified_figures": [
+          "28 Million in Poverty as",
+          "28 million people were living",
+          "2.9 million Afghans during the"
+        ],
+        "sources": [
+          {
+            "name": "thekabultribune.com",
+            "url": "https://thekabultribune.com/en/0008660"
+          }
+        ]
+      },
+      {
+        "headline": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+        "score": 7.5,
+        "body": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a century. Many houses in the village of Gund Gul Sheikh, access ⁠to which has been cut off for a week after heavy snowfall, are likely to have been buried under the avalanche, officials said. Twenty-eight bodies have been recovered. Continue reading...",
+        "verified_figures": [
+          "65 people"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Northern Mozambique cholera outbreak leaves nine dead",
+        "score": 10.0,
+        "body": "Northern Mozambique cholera outbreak leaves nine dead Authorities report more than 700 cases in Nampula province, with UNICEF supporting safe-water and sanitation interventions. Health teams in northern Mozambique are responding to a widening cholera outbreak in Nampula province, where authorities have recorded nine deaths and more than 700 cases since the outbreak was declared on 20 November. A government disease bulletin covering the period to 28 December, reported by the Associated Press on Wednesday, identified continuing transmission in Monapo and Mossuril districts and in Nampula city. Fifty-two patients were receiving care in the three affected areas, according to the reported figures",
+        "verified_figures": [
+          "700 cases"
+        ],
+        "sources": [
+          {
+            "name": "NewsGhana",
+            "url": "https://newsghana.com.gh/mozambique-nampula-cholera-outbreak-december-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water ...",
+        "score": 10.0,
+        "body": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident . Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday. Continue reading...",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb"
+          }
+        ]
+      },
+      {
+        "headline": "Yearender 2026: Ebola, Cholera and Funding Gaps Test Africa’s Health Systems",
+        "score": 9.0,
+        "body": "Africa’s health sector faced a challenging year in 2026, as disease outbreaks, persistent healthcare inequalities and funding constraints tested governments’ ability to protect public health. While the continent made progress in vaccination, disease surveillance and regional cooperation, recurring epidemics exposed weaknesses in healthcare infrastructure and emergency preparedness. The Democratic Republic of the Congo (DRC) faced one of the year’s most serious health emergencies, with an outbreak of Ebola disease caused by the Bundibugyo virus spreading across several provinces. According to the World Health Organization (WHO), the DRC had recorded 13,392 confirmed cases and 6,710 deaths as",
+        "verified_figures": [
+          "6,710 deaths"
+        ],
+        "sources": [
+          {
+            "name": "DNE Africa",
+            "url": "https://africa.dailynewsegypt.com/yearender-2026-ebola-cholera-and-funding-gaps-test-africas-health-systems/"
+          }
+        ]
+      },
+      {
+        "headline": "Land use violation root of cholera outbreak in Abuja (I)",
+        "score": 9.0,
+        "body": "At the beginning of this week, the nation was confronted with a very disturbing and unfortunate information, that there is a cholera outbreak in Abuja, as disclosed by Dr Ade Dolapo Fasawe, the FCTA Mandate Secretary for Health Services and Environment. The administration stated that, “preliminary investigations identified 21 suspected cholera cases, including three reported deaths, predominantly in Wuse Zone 6 and the adjoining Police Barracks Estate”, as it intensifies efforts to contain its further spread. Meanwhile, as at Wednesday morning, the residents put the death at five. Meaning, the cases are on the increase, or, perhaps, there was a suppression of the actual figure. The administr",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Daily Trust",
+            "url": "https://dailytrust.com/land-use-violation-root-of-cholera-outbreak-in-abuja-i/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Why Congo Is Struggling to Contain Its Deadliest Ebola Epide",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "globalpost.com",
+          "url": "https://globalpost.com/2026/12/31/why-congo-is-struggling-to-contain-its-deadliest-ebola-epidemic/"
+        }
+      ]
+    },
+    {
+      "location": "Al Jazeera cameraman killed in drone strike on hotel in Suda",
+      "score": 10.0,
+      "trigger": "Continued armed clashes, strikes, or offensive operations in the area.",
+      "potential_impact": "Further civilian harm and infrastructure damage could deepen humanitarian needs.",
+      "confidence": "High",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+        },
+        {
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "location": "She fled a deadly siege in Ukraine. Then Russia gave her hom",
+      "score": 10.0,
+      "trigger": "Renewed fighting or access denial forcing further population movement.",
+      "potential_impact": "Additional large-scale displacement could strain shelter, food and protection services.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/ukraine-russia-war/she-fled-deadly-siege-ukraine-then-russia-gave-her-home-stranger-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "location": "Northern Mozambique cholera outbreak leaves nine dead",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "NewsGhana",
+          "url": "https://newsghana.com.gh/mozambique-nampula-cholera-outbreak-december-2026/"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "Associated Press",
+      "BBC",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian",
+      "Washington Post"
+    ],
+    "all_sources": [
+      {
+        "name": "BBC",
+        "count": 4
+      },
+      {
+        "name": "The Guardian",
+        "count": 3
+      },
+      {
+        "name": "Al Jazeera",
+        "count": 2
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 2
+      },
+      {
+        "name": "Anadolu Ajansı",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "NewsGhana",
+        "count": 2
+      },
+      {
+        "name": "Reuters",
+        "count": 2
+      },
+      {
+        "name": "Washington Post",
+        "count": 2
+      },
+      {
+        "name": "globalpost.com",
+        "count": 2
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "Channel Africa",
+        "count": 1
+      },
+      {
+        "name": "DNE Africa",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "Daily Trust",
+        "count": 1
+      },
+      {
+        "name": "KBC Digital",
+        "count": 1
+      },
+      {
+        "name": "ReliefWeb",
+        "count": 1
+      },
+      {
+        "name": "SBS 뉴스",
+        "count": 1
+      },
+      {
+        "name": "The Defense Post",
+        "count": 1
+      },
+      {
+        "name": "The Sun Malaysia",
+        "count": 1
+      },
+      {
+        "name": "Udayavani",
+        "count": 1
+      },
+      {
+        "name": "Yemen Online",
+        "count": 1
+      },
+      {
+        "name": "thekabultribune.com",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "15 item(s) had no extractable figures in available reporting.",
+      "4 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Corroboration check added 3 additional priority-source citation(s) to already-selected items, found by re-scanning material already fetched this run (no new network calls) — restricted to outlets in the source hierarchy.",
+      "Published-source links: 18/18 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 0/6 region(s) with candidate material generated via Gemini (LLM), 6 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): rule-based."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1273,
+      "sources_cited": 23
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
