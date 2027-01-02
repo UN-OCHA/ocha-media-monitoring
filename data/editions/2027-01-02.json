@@ -1,0 +1,475 @@
+{
+  "date": "2027-01-02",
+  "printed_time": "6:15 AM UTC",
+  "top_five": [
+    {
+      "rank": 1,
+      "text": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 2,
+      "text": "Israeli strikes kill 14 Palestinians; 17 others killed in Yemen airstrikes.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 3,
+      "text": "Fresh strikes underscored the fragility of regional ceasefires on January 1, 2027, as Israeli operations in Gaza killed at least 14 people—including children and a mayor’s son—while an attack on a northwestern Yemeni port left at least six dead, with Houthi authorities blaming Saudi Arabia.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 4,
+      "text": "1182 days in Gaza: Massacre, starvation, forced displacement, and destruction The updated death toll of the genocide war shows that, in addition to mass casualties, Israel has largely destroyed Gaza's healthcare, education, housing, and food production infrastructure.",
+      "region": "Middle East"
+    },
+    {
+      "rank": 5,
+      "text": "Become an Independent member to bookmark this article Want to bookmark your favourite articles and stories to read or reference later?",
+      "region": "Africa"
+    }
+  ],
+  "top_story": {
+    "score": 10.0,
+    "quote": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa.",
+    "label": "MIDDLE EAST — Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sana"
+  },
+  "sections": {
+    "Middle East": [
+      {
+        "headline": "Iran — US and Israeli military operations escalate with heavy ordnance strikes",
+        "score": 8.5,
+        "body": "The United States and Israel launched joint airstrikes targeting sites across Iran, with unconfirmed reports indicating Iran's supreme leader Mojtaba Khamenei was targeted. The US military confirmed deploying a GBU-43 Massive Ordnance Air Blast munition—its most powerful non-nuclear bomb—on an island in the Strait of Hormuz. The strikes mark a significant escalation in regional hostilities, prompting calls from incoming US Senate leadership for an immediate end to the military campaign.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+          }
+        ]
+      },
+      {
+        "headline": "Occupied Palestinian Territory — Israeli strikes kill at least 14 Palestinians across Gaza",
+        "score": 7.5,
+        "body": "Israeli military strikes across the Gaza Strip killed at least 14 Palestinians, including children, according to Palestinian medical and local officials. In central Gaza, a strike in Deir al-Balah killed the son of the local mayor alongside two other individuals. In northern Gaza City, staff at Shifa Hospital reported seven members of a single family killed, including two children. Reporting indicates over 75,000 Palestinians have been killed in Gaza since 7 October 2023.",
+        "verified_figures": [
+          "at least 14 Palestinians killed in Gaza",
+          "7 family members killed including 2 children in Gaza City",
+          "more than 75,000 Palestinians killed in Gaza since October 7, 2023"
+        ],
+        "sources": [
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Heavy casualties reported in Taiz ground fighting amid siege-lifting efforts",
+        "score": 7.0,
+        "body": "The Yemeni army announced that at least 120 Houthi fighters were killed and more than 165 wounded during intense clashes in southwestern Taiz province over a 24-hour period. The military escalation occurred as government forces conducted operations aimed at breaking the ongoing siege of Taiz city. Clashes also resulted in the deaths of five sports club members. The fighting coincided with high-level talks in Riyadh between Yemeni and Saudi military officials regarding strategic support.",
+        "verified_figures": [
+          "at least 120 Houthi fighters killed",
+          "more than 165 Houthi fighters wounded",
+          "5 sports club members killed"
+        ],
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://aa.com.tr/en/middle-east/yemeni-army-says-at-least-120-houthi-fighters-killed-in-taiz-amid-efforts-to-lift-siege/4177937"
+          }
+        ]
+      },
+      {
+        "headline": "Yemen — Airstrikes reported in Sanaa and northwestern port",
+        "score": 6.0,
+        "body": "Houthi-run Al Masirah TV reported that 11 people were killed in a Saudi airstrike in an area north of the Yemeni capital, Sanaa. Separately, an attack targeting a port in northwestern Yemen left at least six people dead, with local Houthi authorities attributing the action to Saudi forces. The aerial strikes underscore the continued vulnerability of regional security and civilian safety despite fragile ceasefire arrangements.",
+        "verified_figures": [
+          "11 killed north of Sanaa",
+          "at least 6 killed in port attack"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa-2027-01-01/"
+          }
+        ]
+      }
+    ],
+    "Americas": [
+      {
+        "headline": "Haiti — Mass displacement and international force deployment amid anti-gang operations",
+        "score": 7.0,
+        "body": "Security operations against armed gangs in Carrefour, near Port-au-Prince, have displaced over 47,000 people, according to the UN Office for the Coordination of Humanitarian Affairs. The exodus marks Haiti's largest mass displacement event since March 2025. In response to the crisis, Ivory Coast deployed over 300 soldiers on 31 December to support the Haitian National Police, marking its first military mission outside Africa. The Ivorian contingent is expected to scale up to over 700 personnel following two weeks of operational training. Meanwhile, separate UN reporting indicates that approximately 340,000 people in Haiti require urgent humanitarian assistance.",
+        "verified_figures": [
+          "over 47,000 people displaced",
+          "more than 300 soldiers deployed",
+          "340,000 people requiring urgent assistance"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/es/node/3859401"
+          }
+        ]
+      },
+      {
+        "headline": "Colombia — Government airstrike kills at least 31 members of armed group",
+        "score": 4.5,
+        "body": "A Colombian military aerial operation targeting an illegal armed group resulted in the deaths of at least 31 members, according to statements by the Colombian president. The military bombing represents a major lethal operation in the ongoing conflict between state security forces and non-state armed groups. Initial official communications did not specify the precise geographic location of the bombardment or indicate whether any civilian casualties occurred during the strike.",
+        "verified_figures": [
+          "at least 31 members of armed group killed"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/least-29-members-colombia-armed-group-killed-bombing-president-says-2027-01-01/"
+          }
+        ]
+      }
+    ],
+    "Africa": [
+      {
+        "headline": "DR Congo — Exponential Spread of Ebola Outbreak Threatens Regional Health Security",
+        "score": 9.0,
+        "body": "The Ebola disease outbreak in the Democratic Republic of the Congo has expanded across multiple provinces. United Nations officials reported that the epidemic is growing faster than containment efforts due to active conflict, mass displacement, severe aid funding reductions, and broad geographic spread. World Health Organization data indicates the outbreak has recorded 13,392 confirmed cases and 6,710 deaths. UN representatives cautioned that half of recent recorded fatalities occurred within a 20-day window, raising concerns over potential cross-border transmission if containment resources and aid delivery are not urgently scaled up.",
+        "verified_figures": [
+          "13,392 confirmed cases",
+          "6,710 deaths",
+          "more than 2,500 deaths",
+          "over 5,000 infections"
+        ],
+        "sources": [
+          {
+            "name": "DNE Africa",
+            "url": "https://africa.dailynewsegypt.com/yearender-2026-ebola-cholera-and-funding-gaps-test-africas-health-systems/"
+          }
+        ]
+      },
+      {
+        "headline": "Sudan — RSF Attacks in Agricultural Zones Threaten Severe Food Crisis",
+        "score": 7.0,
+        "body": "Sudanese officials warned that ongoing attacks by the Rapid Support Forces in vital agricultural regions risk triggering a severe food crisis. Farmers fleeing active violence have abandoned cultivation in major food-producing areas, compounding existing production challenges linked to climate change. Additionally, reports indicate that over 69 detainees have died within RSF-controlled detention facilities, while escalating border clashes between Sudan and Ethiopia heighten concerns over wider regional conflict.",
+        "verified_figures": [
+          "Over 69 detainees die in RSF-controlled Sudan prisons"
+        ],
+        "sources": [
+          {
+            "name": "The Eastleigh Voice",
+            "url": "https://eastleighvoice.co.ke/sudan/439879/sudan-warns-rsf-attacks-in-key-farming-region-could-trigger-food-crisis-as-farmers-flee-for-safety"
+          }
+        ]
+      },
+      {
+        "headline": "Somalia — U.S. Remittance Ban Threatens Food Security for Five Million",
+        "score": 6.5,
+        "body": "Somalia's Ministry of Foreign Affairs warned that a United States executive order prohibiting financial transfers to the country could exacerbate severe food insecurity. The policy blocks members of the Somali diaspora in the U.S. from sending remittances to family members. Government officials stated that halting these transfers deprives vulnerable households of essential support required to buy basic foodstuffs, threatening up to five million people with deepened economic hardship.",
+        "verified_figures": [
+          "five million people"
+        ],
+        "sources": [
+          {
+            "name": "Peoples Gazette Nigeria",
+            "url": "https://gazettengr.com/somalia-warns-u-s-remittance-ban-could-worsen-food-insecurity-among-five-million-people/?tztc=1"
+          }
+        ]
+      },
+      {
+        "headline": "Kenya — Containment of Bundibugyo Ebola Outbreak Confirmed",
+        "score": 3.0,
+        "body": "Kenyan health authorities announced the successful containment of an outbreak of the Bundibugyo Ebola virus. The Kenya National Public Health Institute attributed the successful management of the public health emergency to rapid response measures, transparent reporting under International Health Regulations, and close diplomatic coordination, which allowed neighboring countries to accurately assess risks and prevent broader domestic transmission.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "KBC Digital",
+            "url": "https://www.kbc.co.ke/transparency-preparedness-key-to-kenyas-successful-containment-of-ebola-outbreak/"
+          }
+        ]
+      }
+    ],
+    "Europe": [
+      {
+        "headline": "Ukraine — Casualties and renewed strikes reported alongside holiday ceasefire and prisoner exchange",
+        "score": 6.0,
+        "body": "Ukraine and Russia traded accusations of violating a temporary 48-hour New Year ceasefire, with Ukrainian authorities stating Russian attacks killed six civilians during the truce. Despite mutual claims of localized drone strikes and shelling, the pause largely held without major airstrikes, allowing for an exchange of hundreds of prisoners. Following the expiration of the ceasefire, nationwide missile alerts were issued across Ukraine, accompanied by reports of Russian ballistic missile strikes targeting Kyiv and additional strikes in Zaporizhzhia. A third temporary ceasefire is scheduled for 6–8 January.",
+        "verified_figures": [
+          "6 civilians killed"
+        ],
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/pt/node/3859238"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+          },
+          {
+            "name": "France 24 English",
+            "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
+          }
+        ]
+      }
+    ],
+    "Asia-Pacific": [
+      {
+        "headline": "India — Avalanches Kill at Least 72 People in Kashmir",
+        "score": 8.0,
+        "body": "Rescue operations are struggling against deep snow and freezing temperatures in Indian-administered Kashmir following devastating avalanches in the Himalayan Gurez valley. Local police report that at least 72 people have died, including victims in the buried village of Gund Gul Sheikh. At least 10 people remain missing as extreme weather conditions continue to impede search efforts in the remote mountainous area.",
+        "verified_figures": [
+          "72 killed",
+          "At least 10 missing"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Dengue and Measles Outbreaks Cause Over 2,000 Deaths",
+        "score": 7.5,
+        "body": "Repeated disease outbreaks across Bangladesh led to over 2,000 deaths from dengue and confirmed or suspected measles, placing severe strain on the national healthcare system. A measles outbreak early in the year primarily impacted children under five, while a subsequent surge in dengue cases further overwhelmed health infrastructure. The public health crisis has been compounded by rising medicine prices, essential medical shortages, increasing HIV infections, and antimicrobial resistance.",
+        "verified_figures": [
+          "Over 2,000 deaths"
+        ],
+        "sources": [
+          {
+            "name": "Social News XYZ",
+            "url": "https://www.socialnews.xyz/2027/01/01/bangladesh-over-2000-deaths-from-dengue-measles-outbreak-in-2026-exposes-severe-gaps-in-health-care-system/"
+          }
+        ]
+      },
+      {
+        "headline": "Indonesia — Flash Flooding in Central Sulawesi Leaves Four Dead",
+        "score": 4.5,
+        "body": "Flash floods have struck Indonesia's Central Sulawesi province, causing fatalities and leaving multiple individuals unaccounted for. According to news reports, at least four people have been confirmed dead and 14 others remain missing following the rapid inundation. Search and rescue responses are underway as authorities assess the damage in affected communities.",
+        "verified_figures": [
+          "4 killed",
+          "14 missing"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/four-dead-14-missing-after-flash-flood-indonesias-central-sulawesi-2027-01-01/"
+          }
+        ]
+      },
+      {
+        "headline": "Bangladesh — Violence Leaves Six Dead and Dozens Injured",
+        "score": 4.0,
+        "body": "At least six people have been killed and dozens of others injured during violent incidents in Bangladesh, according to local media reports. Details regarding the specific locations and direct triggers of the violence remain limited, but the casualties highlight ongoing public safety and civilian protection concerns in the country.",
+        "verified_figures": [
+          "At least 6 killed",
+          "Dozens injured"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/least-six-killed-dozens-injured-bangladesh-violence-local-media-says-2027-01-02/"
+          }
+        ]
+      }
+    ],
+    "Global / Cross-Cutting": [
+      {
+        "headline": "Cholera Outbreak in Mozambique's Nampula Province Reaches 766 Cases and Nine Deaths",
+        "score": 10.0,
+        "body": "MAPUTO, Mozambique (Garowe Online) — A cholera outbreak in Mozambique's northern Nampula province had reached 766 cases and nine deaths by December 30, according to the health sector's daily bulletin, with most of the deaths occurring in communities rather than in health facilities. Seven of the nine people who died did so outside a health facility, a pattern also seen earlier in 2026, when most cholera deaths in the area happened away from treatment. Cholera causes acute watery diarrhoea and can kill within hours if it is not treated, but most patients recover if they receive oral rehydration promptly. The totals are cumulative since November 20 and cover three areas: the district of Monapo",
+        "verified_figures": [
+          "766 Cases",
+          "766 cases"
+        ],
+        "sources": [
+          {
+            "name": "Garowe Online",
+            "url": "https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths"
+          }
+        ]
+      },
+      {
+        "headline": "Health Review: HIV financing, Ebola containment, cholera outbreak, other developments t...",
+        "score": 10.0,
+        "body": "Health Review: HIV financing, Ebola containment, cholera outbreak, other developments that shaped December. Verifying you are human This happens automatically and takes a moment.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Premium Times Nigeria",
+            "url": "https://www.premiumtimesng.com/health/health-news/936200-health-review-hiv-financing-ebola-containment-cholera-outbreak-other-developments-that-shaped-december.html"
+          }
+        ]
+      },
+      {
+        "headline": "2026 Marked by Nepal Floods, Climate Disasters and Ebola Outbreak, Parent Coach Urges L...",
+        "score": 10.0,
+        "body": "2026 Marked by Nepal Floods, Climate Disasters and Ebola Outbreak, Parent Coach Urges Lessons for Children in 2027.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "Mumbai Mirror",
+            "url": "https://www.mumbaimirror.com/opinion/another-year-another-chance-2067597"
+          }
+        ]
+      },
+      {
+        "headline": "Yearender 2026: Ebola, Cholera and Funding Gaps Test Africa’s Health Systems",
+        "score": 9.0,
+        "body": "Yearender 2026: Ebola, Cholera and Funding Gaps Test Africa’s Health Systems.",
+        "verified_figures": [],
+        "sources": [
+          {
+            "name": "DNE Africa",
+            "url": "https://africa.dailynewsegypt.com/yearender-2026-ebola-cholera-and-funding-gaps-test-africas-health-systems/"
+          }
+        ]
+      }
+    ]
+  },
+  "escalation_risks": [
+    {
+      "location": "Cholera Outbreak in Mozambique's Nampula Province Reaches 76",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Garowe Online",
+          "url": "https://www.garoweonline.com/en/health/cholera-outbreak-in-mozambiques-nampula-province-reaches-766-cases-and-nine-deaths"
+        }
+      ]
+    },
+    {
+      "location": "Health Review: HIV financing, Ebola containment, cholera out",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Premium Times Nigeria",
+          "url": "https://www.premiumtimesng.com/health/health-news/936200-health-review-hiv-financing-ebola-containment-cholera-outbreak-other-developments-that-shaped-december.html"
+        }
+      ]
+    },
+    {
+      "location": "2026 Marked by Nepal Floods, Climate Disasters and Ebola Out",
+      "score": 10.0,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "Mumbai Mirror",
+          "url": "https://www.mumbaimirror.com/opinion/another-year-another-chance-2067597"
+        }
+      ]
+    },
+    {
+      "location": "DRC Ebola outbreak 'growing exponentially,' UN says",
+      "score": 9.5,
+      "trigger": "Continued transmission and gaps in surveillance or treatment capacity in the area.",
+      "potential_impact": "Further spread could overwhelm treatment capacity and increase fatalities.",
+      "confidence": "Low",
+      "sources": [
+        {
+          "name": "DW.com",
+          "url": "https://www.dw.com/en/congo-ebola-spread-vaccine/a-78457248"
+        }
+      ]
+    }
+  ],
+  "source_notes": {
+    "strongest_sources": [
+      "Reuters",
+      "AFP",
+      "Associated Press",
+      "Al Jazeera English",
+      "France 24 English",
+      "The Guardian"
+    ],
+    "all_sources": [
+      {
+        "name": "Reuters",
+        "count": 4
+      },
+      {
+        "name": "AFP",
+        "count": 2
+      },
+      {
+        "name": "DNE Africa",
+        "count": 2
+      },
+      {
+        "name": "France 24 English",
+        "count": 2
+      },
+      {
+        "name": "Garowe Online",
+        "count": 2
+      },
+      {
+        "name": "Mumbai Mirror",
+        "count": 2
+      },
+      {
+        "name": "Premium Times Nigeria",
+        "count": 2
+      },
+      {
+        "name": "The Guardian",
+        "count": 2
+      },
+      {
+        "name": "Al Jazeera English",
+        "count": 1
+      },
+      {
+        "name": "Anadolu Ajansı",
+        "count": 1
+      },
+      {
+        "name": "Associated Press",
+        "count": 1
+      },
+      {
+        "name": "DW.com",
+        "count": 1
+      },
+      {
+        "name": "KBC Digital",
+        "count": 1
+      },
+      {
+        "name": "Peoples Gazette Nigeria",
+        "count": 1
+      },
+      {
+        "name": "Social News XYZ",
+        "count": 1
+      },
+      {
+        "name": "The Eastleigh Voice",
+        "count": 1
+      }
+    ],
+    "limitations": [
+      "5 item(s) had no extractable figures in available reporting.",
+      "3 item(s) fell back to rule-based generation with little real summary text available from source feeds — body text for these is limited to the headline.",
+      "Published-source links: 5/5 Google News-derived link(s) resolved to a stable publisher URL.",
+      "Regional analysis and writing: 5/6 region(s) with candidate material generated via Gemini (LLM), 1 fell back to rule-based generation. Cross-region synthesis (top five / top story / escalation risks): rule-based."
+    ],
+    "coverage_snapshot": {
+      "outlets_reviewed": 19,
+      "themes_searched": 36,
+      "items_considered": 1045,
+      "sources_cited": 16
+    },
+    "internal_sources_confirmation": "Confirmed: no internal emails, internal files, or internal media monitoring products were used in this edition. All material was drawn from Google News RSS."
+  }
+}
